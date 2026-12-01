@@ -3,11 +3,13 @@ name: negative-watch
 # 信用リスク監視ページ（docs/negative/）の更新。株のランキング（daily-update）とは別の仕組みです。
 on:
   schedule:
-    # 1日1回。日本時間 月〜金の朝7:30（= UTC 日〜木 22:30）。
-    # 前日夕方〜夜の適時開示（決算の多くは15:30以降）と夜間のニュースがそろったあとで、7:10の株ランキングの更新・7:15のドル円の
-    # 更新が終わってから動き、取引時間（9:00〜15:30）より前に終わります。月曜の朝は、金曜の夜〜週末の分も15日分に含まれます。
-    - cron: "30 22 * * 0-4"
-  workflow_dispatch:      # 手動実行（Run workflow）
+    # 毎日、朝8時までに更新するため、GitHubの遅れ（最大1〜2時間）を見込んで早めに3回予約します（日本時間 5:37 / 6:07 / 6:47）。
+    # 2回目以降は、その日の更新が済んでいれば何もしません。夜間の開示・ニュースは5:37までに出そろっています。
+    # （Google Apps Script の時刻トリガー apps_script/Triggers.gs を設定すると、6:00ちょうどに直接起動できます）
+    - cron: "37 20 * * *"
+    - cron: "7 21 * * *"
+    - cron: "47 21 * * *"
+  workflow_dispatch:      # 手動実行（Run workflow）。常に実行します
 
 permissions:
   contents: write
@@ -28,7 +30,12 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: 信用リスク監視ページを生成
-        run: python -m src.negative
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python -m src.negative --skip-if-done
+          else
+            python -m src.negative
+          fi
       - name: 結果を保存（コミット）
         run: |
           git config user.name "github-actions[bot]"
