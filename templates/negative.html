@@ -46,7 +46,7 @@
   </section>
 
   {% for r in rows %}
-  <article class="card neg {{ r.band }}" data-cats="{{ r.labels|join('|') }}">
+  <article class="card negcard {{ r.band }}" data-cats="{{ r.labels|join('|') }}">
     <header class="stock-head">
       <div class="neg-score {{ r.band }}"><b>{{ r.score }}</b><small>{{ r.band_label }}</small></div>
       <div class="ident">
@@ -56,6 +56,11 @@
     </header>
     <p class="neg-short {{ r.short.key if r.short else 'unknown' }}">🏦 信用取引：<b>{{ r.short.label if r.short else '不明' }}</b>{% if r.short and r.short.notes %}<br><small>{{ r.short.notes|join(' ／ ') }}</small>{% endif %}</p>
     {% if r.stats or r.size %}<p class="neg-stats">{% if r.stats %}直近5日 {{ '%+.1f'|format(r.stats.ret5) if r.stats.ret5 is not none else '—' }}%　出来高 {{ r.stats.vol_ratio if r.stats.vol_ratio else '—' }}倍（直近3日÷その前）　売買代金 約{{ ((r.stats.turnover or 0)/1e8)|round(1) }}億円/日　{% endif %}{% if r.size %}時価総額 {{ ((r.size.market_cap or 0)/1e8)|round|int if r.size.market_cap else '不明' }}億円　売上高 {{ ((r.size.revenue or 0)/1e8)|round|int if r.size.revenue else '不明' }}億円{% endif %}</p>{% endif %}
+    {% if r.trend %}<div class="neg-trend">
+      <div class="neg-trend-h"><b>ピックアップ後の株価</b>　<span class="{{ 'neg' if r.trend.last < 0 else 'pos' }}">{{ '%+.1f'|format(r.trend.last) }}%</span>
+        <small>（基準：検出日 {{ r.detected }} の前営業日終値 {{ r.trend.base }}円／最安 {{ '%+.1f'|format(r.trend.low) }}%・最高 {{ '%+.1f'|format(r.trend.high) }}%／{{ r.trend.days }}営業日）</small></div>
+      {% if r.trend.svg %}{{ r.trend.svg|safe }}{% else %}<small>まだ推移はありません（本日検出）</small>{% endif %}
+    </div>{% endif %}
     <p class="neg-tags">{% for l in r.labels %}<span class="ntag">{{ l }}</span>{% endfor %}</p>
     <p class="neg-sum"><b>要約</b>　{{ r.summary }}</p>
     <p class="neg-dates">検出日 {{ r.detected }}　／　最新の公表日 {{ r.latest }}{% if not r.official %}　<span class="neg-un">※報道のみ（公式開示は未確認）</span>{% endif %}</p>
@@ -118,7 +123,7 @@ btn.addEventListener('click',function(){var n=isDark()?'light':'dark';document.d
 document.querySelectorAll('.neg-chips .chip').forEach(function(b){b.addEventListener('click',function(){
   var c=b.getAttribute('data-cat');
   document.querySelectorAll('.neg-chips .chip').forEach(function(x){x.classList.toggle('on',x===b);});
-  document.querySelectorAll('article.neg').forEach(function(a){a.hidden=!!c&&(a.getAttribute('data-cats')||'').split('|').indexOf(c)<0;});});});
+  document.querySelectorAll('article.negcard').forEach(function(a){a.hidden=!!c&&(a.getAttribute('data-cats')||'').split('|').indexOf(c)<0;});});});
 </script>
 </body>
 </html>

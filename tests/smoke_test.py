@@ -1068,6 +1068,18 @@ def test_negative():
     assert N.resolve_code(it_ok, pairs2, info2) == "5555" and N.resolve_code(it_ng, pairs2, info2) is None and N.resolve_code(it_other, pairs2, info2) is None
     assert N.resolve_code(N.Item("TDnet", ago(1), "1111", "エイト", "下方修正", "", "official"), pairs2, info2) == "1111", "TDnetは銘柄コードが付いているのでそのまま"
     print("ok  ㉗ 売買できない銘柄の除外・信用売り可否・動いていない銘柄・規模・新着順")
+    # ピックアップ後の株価の推移
+    idx9 = pd.bdate_range(end=pd.Timestamp(today), periods=10)
+    px = pd.DataFrame({"Close": [100, 100, 100, 100, 100, 98, 95, 93, 90, 88.0]}, index=idx9)
+    picked = idx9[5].date().isoformat()                       # 5番目の日の朝に検出 → 基準は4番目の日の終値(100)
+    tr = N.price_trend(px, picked, today)
+    assert tr["base"] == 100.0 and tr["base_date"] == idx9[4].date().isoformat() and tr["points"][0][1] == 0.0
+    assert tr["last"] == -12.0 and tr["low"] == -12.0 and tr["days"] == 5 and "<polyline" in tr["svg"] and "var(--red)" in tr["svg"]
+    assert N.price_trend(px, idx9[0].date().isoformat(), today) is None, "基準になる前営業日の終値がなければ出さない"
+    assert N.price_trend(None, picked, today) is None and N.sparkline([0.0]) == ""
+    rws = [{"code": "1111", "score": 70, "detected": picked}, {"code": "2222", "score": 40, "detected": picked}]
+    assert N.attach_trends(rws, today, cfg, lambda codes, period: {c: px for c in codes}) == 1 and "trend" in rws[0] and "trend" not in rws[1], "警戒（60点）以上だけに付ける"
+    assert N.attach_trends(rws, today, cfg, lambda codes, period: (_ for _ in ()).throw(RuntimeError("x"))) == 0
     # 予備の自動実行：今日すでに更新済みなら何もしない
     with tempfile.TemporaryDirectory() as td3:
         od3 = Path(td3)

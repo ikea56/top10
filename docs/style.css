@@ -413,9 +413,9 @@ figure{margin:10px 0}figcaption{font-size:.82rem;color:var(--sub);margin-bottom:
 .neg-chips{display:flex;flex-wrap:wrap;gap:.4em;margin-top:.6em}
 .neg-chips .chip{padding:.25em .8em;border-radius:999px;border:1px solid var(--line,#ccc);background:transparent;color:inherit;font-size:.82rem;cursor:pointer}
 .neg-chips .chip.on{background:var(--text,#222);color:var(--bg,#fff)}
-article.neg{border-left:6px solid var(--line,#ccc)}
-article.neg.critical{border-left-color:var(--red)}article.neg.warn{border-left-color:var(--yellow)}
-article.neg[hidden]{display:none}
+article.negcard{border-left:6px solid var(--line,#ccc)}
+article.negcard.critical{border-left-color:var(--red)}article.negcard.warn{border-left-color:var(--yellow)}
+article.negcard[hidden]{display:none}
 .neg-score{min-width:3.4em;padding:.3em .4em;border-radius:12px;border:2px solid var(--line,#ccc);text-align:center;line-height:1.1}
 .neg-score b{display:block;font-size:1.5rem}.neg-score small{font-size:.72rem}
 .neg-tags{display:flex;flex-wrap:wrap;gap:.3em;margin:.5em 0}
@@ -427,3 +427,4 @@ article.neg[hidden]{display:none}
 .neg-src{list-style:none;padding:0;margin:.5em 0}.neg-src li{padding:.5em 0;border-bottom:1px solid var(--line,#ddd);font-size:.9rem}.neg-src .dim{opacity:.65}
 .neg-note2{background:var(--card,transparent);border:1px solid var(--line,#ccc)}.neg-ex{padding-left:1.1em;font-size:.88rem}.neg-ex li{margin:.5em 0}
 .ntag.new{background:var(--red-bg);color:var(--red);border-color:var(--red)}.neg-short{margin:.4em 0;font-size:.88rem}.neg-short.ok b{color:var(--green)}.neg-short.ok_warn b,.neg-short.unknown b{color:var(--yellow)}.neg-stats{font-size:.8rem;color:var(--muted,#777)}
+.neg-trend{margin:.5em 0;padding:.4em .6em;border:1px dashed var(--line,#ccc);border-radius:10px}.neg-trend .spark{width:100%;height:64px;display:block;color:var(--text)}.neg-trend .neg{color:var(--red);font-weight:700}.neg-trend .pos{color:var(--green);font-weight:700}.neg-trend-h{font-size:.85rem}

@@ -916,14 +916,14 @@ def apply_size(rows: list[dict[str, Any]], sizes: dict[str, dict[str, Any]], cfg
     return keep, out
 
 
-def download_prices(codes: list[str]) -> dict[str, Any]:
+def download_prices(codes: list[str], period: str = "40d") -> dict[str, Any]:
     import yfinance as yf
 
     out: dict[str, Any] = {}
     for i in range(0, len(codes), 60):
         part = [c + ".T" for c in codes[i:i + 60]]
         try:
-            raw = yf.download(part, period="40d", interval="1d", auto_adjust=False, progress=False, group_by="ticker", threads=True)
+            raw = yf.download(part, period=period, interval="1d", auto_adjust=False, progress=False, group_by="ticker", threads=True)
         except Exception as e:  # noqa: BLE001
             log.warning("株価の取得に失敗（%s…）: %s", part[0], e)
             continue
@@ -953,6 +953,66 @@ def load_manual_excludes() -> set[str]:
         return {ln.split("#")[0].strip() for ln in p.read_text(encoding="utf-8").splitlines() if ln.split("#")[0].strip()}
     except OSError:
         return set()
+
+
+# ---------------------------------------------------------------- ピックアップ後の株価の推移（重大なものだけ）
+def price_trend(df: Any, picked: str, today: date) -> dict[str, Any] | None:
+    """ピックアップ日（検出日）の『前営業日の終値』を基準（0%）にして、その後の終値の騰落率の推移。
+    検出は朝なので、基準はその日の寄り付き前の終値（＝ピックアップ時点で買えた/売れた価格に近い）。"""
+    try:
+        d = df.dropna(subset=["Close"])
+    except Exception:  # noqa: BLE001
+        return None
+    if d.empty:
+        return None
+    pd_ = date.fromisoformat(picked)
+    before = d[[x.date() < pd_ for x in d.index]]
+    after = d[[x.date() >= pd_ for x in d.index]]
+    if before.empty:
+        return None
+    base = float(before["Close"].iloc[-1])
+    if base <= 0:
+        return None
+    pts = [(before.index[-1].date().isoformat(), 0.0)] + [(i.date().isoformat(), round(float(c) / base * 100 - 100, 2)) for i, c in zip(after.index, after["Close"])]
+    vals = [v for _, v in pts]
+    return {"base": round(base, 1), "base_date": pts[0][0], "points": pts, "last": vals[-1], "low": min(vals), "high": max(vals), "days": len(pts) - 1,
+            "svg": sparkline([v for _, v in pts])}
+
+
+def sparkline(vals: list[float], w: int = 300, h: int = 64, pad: int = 6) -> str:
+    """基準（0%）に点線、推移を折れ線にしたSVG（ライブラリ不要）。下がっていれば赤、上がっていれば緑。"""
+    if len(vals) < 2:
+        return ""
+    lo, hi = min(vals + [0.0]), max(vals + [0.0])
+    span = (hi - lo) or 1.0
+    x = lambda i: pad + (w - 2 * pad) * i / (len(vals) - 1)          # noqa: E731
+    y = lambda v: pad + (h - 2 * pad) * (1 - (v - lo) / span)         # noqa: E731
+    pts = " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vals))
+    col = "var(--red)" if vals[-1] < 0 else "var(--green)"
+    return (f'<svg class="spark" viewBox="0 0 {w} {h}" role="img" aria-label="ピックアップ後の株価の推移（{vals[-1]:+.1f}%）" preserveAspectRatio="none">'
+            f'<line x1="{pad}" x2="{w - pad}" y1="{y(0):.1f}" y2="{y(0):.1f}" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="4 3"/>'
+            f'<polyline fill="none" stroke="{col}" stroke-width="2.2" stroke-linejoin="round" points="{pts}"/>'
+            f'<circle cx="{x(len(vals) - 1):.1f}" cy="{y(vals[-1]):.1f}" r="3.2" fill="{col}"/></svg>')
+
+
+def attach_trends(rows: list[dict[str, Any]], today: date, cfg: Config, fetch: Callable[[list[str], str], dict[str, Any]] | None = None) -> int:
+    """警戒以上（trend.min_score点以上）の銘柄だけに、ピックアップ後の株価の推移を付ける。"""
+    tc = cfg["negative"]["trend"]
+    targets = [r for r in rows if r["score"] >= int(tc["min_score"])][: int(tc["max_rows"])]
+    if not targets:
+        return 0
+    try:
+        data = (fetch or download_prices)([r["code"] for r in targets], tc["period"])
+    except Exception as e:  # noqa: BLE001
+        log.warning("株価の推移を取得できません: %s", e)
+        return 0
+    n = 0
+    for r in targets:
+        t = price_trend(data.get(r["code"]), r["detected"], today)
+        if t:
+            r["trend"] = t
+            n += 1
+    return n
 
 
 def build_rows(res: dict[str, dict[str, Any]], info: dict[str, dict], seen: dict[str, str], today: date, cfg: Config, limit: int | None = None) -> list[dict[str, Any]]:
@@ -1110,6 +1170,13 @@ def run(demo: bool = False, out_dir: Path | None = None, skip_if_done: bool = Fa
         excluded += ex3
         check["size_known"] = len(sizes)
     rows = rows[: int(cfg["negative"]["max_rows"])]
+    if demo:
+        for r in rows:
+            if r["score"] >= int(cfg["negative"]["trend"]["min_score"]):
+                v = [0, -1.2, -3.5, -2.8, -6.1, -8.4, -7.2, -9.9]
+                r["trend"] = {"base": 1000.0, "base_date": (today - timedelta(days=8)).isoformat(), "points": [], "last": v[-1], "low": min(v), "high": max(v), "days": 7, "svg": sparkline(v)}
+    else:
+        log.info("株価の推移を付けた銘柄: %d", attach_trends(rows, today, cfg))
     log.info("売買できない等で対象外にした銘柄: %d件（残り %d銘柄）", len(excluded), len(rows))
     ctx = page_context(rows, status, now, cfg, demo, excluded, check)
     path = write_page(ctx, (out_dir or ROOT / "docs") / "negative")
