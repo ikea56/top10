@@ -1023,10 +1023,22 @@ def write_page(ctx: dict[str, Any], out_dir: Path) -> Path:
     return out_dir / "index.html"
 
 
-def run(demo: bool = False, out_dir: Path | None = None) -> Path:
+def already_done_today(out_dir: Path, today: date) -> bool:
+    """今日（日本時間）すでにページを更新済みか。予備の自動実行が重複して動かないための確認。"""
+    try:
+        d = json.loads((out_dir / "negative.json").read_text(encoding="utf-8"))
+        return datetime.fromisoformat(d["generated_at"]).astimezone(JST).date() == today
+    except (OSError, ValueError, KeyError):
+        return False
+
+
+def run(demo: bool = False, out_dir: Path | None = None, skip_if_done: bool = False) -> Path:
     cfg = load_config()
     now = datetime.now(JST)
     today = now.date()
+    if skip_if_done and not demo and already_done_today(out_dir or ROOT / "docs", today):
+        log.info("今日の更新は済んでいるため、この予備の実行は何もしません")
+        return (out_dir or ROOT / "docs") / "negative" / "index.html"
     if demo:
         info, pairs, items, status = demo_data(today)
     else:
@@ -1141,4 +1153,4 @@ def demo_data(today: date):
 
 
 if __name__ == "__main__":
-    run(demo="--demo" in sys.argv)
+    run(demo="--demo" in sys.argv, skip_if_done="--skip-if-done" in sys.argv)

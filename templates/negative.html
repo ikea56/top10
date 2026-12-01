@@ -25,6 +25,7 @@
 </header>
 
 <main class="wrap">
+  <div class="banner danger" id="staleWarn" data-gen="{{ generated_iso }}" hidden></div>
   {% if demo %}<div class="banner warn">⚠️ <b>デモ表示です。</b>架空の会社・架空のニュースです。</div>{% endif %}
   <div class="banner neg-note"><b>このページは「信用リスクの監視」用です。空売りの推奨ではありません。</b>
     点数は売買の指示ではなく、<b>原文を確認する優先度</b>です。ニュースには誤報・古い情報・同名他社の混同が含まれることがあります。最終判断はご自身で。</div>
@@ -108,6 +109,9 @@
 </main>
 <footer class="foot"><p>情報提供のみを目的とし、投資の勧誘・助言・空売りの推奨ではありません。投資判断は自己責任でお願いします。</p></footer>
 <script>
+(function(){var el=document.getElementById('staleWarn');if(!el)return;var g=new Date(el.getAttribute('data-gen'));if(isNaN(g))return;
+  var h=(Date.now()-g.getTime())/3600000;
+  if(h>=30){el.innerHTML='⚠️ <b>このページの更新が止まっています。</b>最終更新は '+Math.floor(h/24)+'日'+Math.floor(h%24)+'時間前です。GitHubの Actions で negative-watch が動いているか確認してください（Run workflow で手動更新できます）。';el.hidden=false;}})();
 var btn=document.getElementById('themeBtn');
 function isDark(){var t=document.documentElement.getAttribute('data-theme');if(t)return t==='dark';return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;}
 btn.addEventListener('click',function(){var n=isDark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});

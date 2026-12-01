@@ -1068,6 +1068,14 @@ def test_negative():
     assert N.resolve_code(it_ok, pairs2, info2) == "5555" and N.resolve_code(it_ng, pairs2, info2) is None and N.resolve_code(it_other, pairs2, info2) is None
     assert N.resolve_code(N.Item("TDnet", ago(1), "1111", "エイト", "下方修正", "", "official"), pairs2, info2) == "1111", "TDnetは銘柄コードが付いているのでそのまま"
     print("ok  ㉗ 売買できない銘柄の除外・信用売り可否・動いていない銘柄・規模・新着順")
+    # 予備の自動実行：今日すでに更新済みなら何もしない
+    with tempfile.TemporaryDirectory() as td3:
+        od3 = Path(td3)
+        assert not N.already_done_today(od3, today)
+        (od3 / "negative.json").write_text(json.dumps({"generated_at": "2026-11-24T06:10:00+09:00"}), encoding="utf-8")
+        assert N.already_done_today(od3, today) and not N.already_done_today(od3, today + timedelta(days=1))
+        (od3 / "negative.json").write_text(json.dumps({"generated_at": "2026-11-23T21:10:00+00:00"}), encoding="utf-8")      # UTC表記でも日本時間で判定
+        assert N.already_done_today(od3, today)
     print("ok  ㉗ 信用リスク監視（17分類・誤検出の除外・点数・社名結びつけ・RSS/TDnet解析・検出日・ページ）")
 
 
