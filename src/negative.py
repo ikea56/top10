@@ -1015,6 +1015,53 @@ def attach_trends(rows: list[dict[str, Any]], today: date, cfg: Config, fetch: C
     return n
 
 
+# ---------------------------------------------------------------- 「同じ方向に進みやすい（続落しやすい）」順への調整
+def continuation(row: dict[str, Any], cfg: Config) -> dict[str, Any]:
+    """順位づけ用の調整点（＋で上位、−で下位）と理由を返す。
+    ① 不祥事の種類：会計不正・粉飾・継続企業の疑いなど『会社の信用が長く傷つく種類』は＋、リコール・障害・情報漏洩など『一時的になりやすい種類』は−。
+    ② 検出後の株価：まだ織り込まれていない／下げが続いている＝＋、すでに大きく下げた（織り込み済み）／反発している／上がっている＝−。
+    これは過去の一般的な傾向にもとづく仮説で、株価の予想ではありません。"""
+    c = cfg["negative"]["continuation"]
+    adj, why = 0.0, []
+    k = row.get("top_key")
+    kv = c["by_type"].get(k)
+    if kv:
+        adj += float(kv)
+        why.append(f"種類（{LABELS.get(k, k)}）{float(kv):+.0f}")
+    t = row.get("trend")
+    if t and t.get("days", 0) >= 1:
+        last, low = float(t["last"]), float(t["low"])
+        p = c["price"]
+        if last >= float(p["rising_pct"]):
+            v, m = -float(p["rising_pen"]), f"検出後に上がっている（{last:+.1f}%）"
+        elif last <= -float(p["crashed_pct"]):
+            v, m = -float(p["crashed_pen"]), f"すでに大きく下げた（{last:+.1f}%）＝織り込み済みの可能性"
+        elif last - low >= float(p["rebound_pt"]):
+            v, m = -float(p["rebound_pen"]), f"安値から反発（最安{low:+.1f}%→{last:+.1f}%）"
+        elif last <= -float(p["falling_pct"]) and last - low < float(p["at_low_pt"]):
+            v, m = float(p["falling_bonus"]), f"下げが続いている（{last:+.1f}%・安値圏）"
+        elif abs(last) < float(p["flat_pct"]):
+            v, m = float(p["flat_bonus"]), f"まだ大きく動いていない（{last:+.1f}%）"
+        else:
+            v, m = 0.0, ""
+        if m:
+            adj += v
+            why.append(f"{m} {v:+.0f}")
+    return {"adj": round(adj, 1), "why": why}
+
+
+def apply_continuation(rows: list[dict[str, Any]], cfg: Config) -> list[dict[str, Any]]:
+    """順位用の点 = 点数 + 新着ボーナス + 続落のしやすさ。点数そのもの（確認の優先度）は変えない。"""
+    if not cfg["negative"]["continuation"].get("enabled", True):
+        return rows
+    for r in rows:
+        co = continuation(r, cfg)
+        r["cont"] = co
+        r["rank_score"] = round(r.get("base_rank", r["score"]) + co["adj"], 1)
+    rows.sort(key=lambda x: (-x["rank_score"], -x["score"], x["fresh_age"], x["code"]))
+    return rows
+
+
 def build_rows(res: dict[str, dict[str, Any]], info: dict[str, dict], seen: dict[str, str], today: date, cfg: Config, limit: int | None = None) -> list[dict[str, Any]]:
     n = cfg["negative"]
     rows = []
@@ -1045,7 +1092,8 @@ def build_rows(res: dict[str, dict[str, Any]], info: dict[str, dict], seen: dict
         bonus = fr["d1"] if fresh_age <= 1 else fr["d3"] if fresh_age <= 3 else fr["d7"] if fresh_age <= 7 else 0
         rows.append({"code": code, "name": info[code]["name"], "market": info[code]["market"], "sector": info[code]["sector"],
                      "score": r["score"], "band": cls, "band_label": blabel, "labels": labels,
-                     "fresh_age": fresh_age, "rank_score": r["score"] + bonus, "is_new": fresh_age <= 1,
+                     "fresh_age": fresh_age, "rank_score": r["score"] + bonus, "base_rank": r["score"] + bonus, "is_new": fresh_age <= 1,
+                     "top_key": r["parts"][0]["key"] if r["parts"] else None,
                      "summary": summarize(info[code]["name"], r["parts"]),
                      "events": dedup[:8], "n_events": len(dedup),
                      "detected": min((d["detected"] for d in dedup), default=today.isoformat()),
@@ -1169,7 +1217,6 @@ def run(demo: bool = False, out_dir: Path | None = None, skip_if_done: bool = Fa
         rows, ex3 = apply_size(rows, sizes, cfg)
         excluded += ex3
         check["size_known"] = len(sizes)
-    rows = rows[: int(cfg["negative"]["max_rows"])]
     if demo:
         for r in rows:
             if r["score"] >= int(cfg["negative"]["trend"]["min_score"]):
@@ -1177,6 +1224,7 @@ def run(demo: bool = False, out_dir: Path | None = None, skip_if_done: bool = Fa
                 r["trend"] = {"base": 1000.0, "base_date": (today - timedelta(days=8)).isoformat(), "points": [], "last": v[-1], "low": min(v), "high": max(v), "days": 7, "svg": sparkline(v)}
     else:
         log.info("株価の推移を付けた銘柄: %d", attach_trends(rows, today, cfg))
+    rows = apply_continuation(rows, cfg)[: int(cfg["negative"]["max_rows"])]
     log.info("売買できない等で対象外にした銘柄: %d件（残り %d銘柄）", len(excluded), len(rows))
     ctx = page_context(rows, status, now, cfg, demo, excluded, check)
     path = write_page(ctx, (out_dir or ROOT / "docs") / "negative")

@@ -1081,6 +1081,16 @@ def test_negative():
     rws = [{"code": "1111", "score": 70, "detected": picked}, {"code": "2222", "score": 40, "detected": picked}]
     assert N.attach_trends(rws, today, cfg, lambda codes, period: {c: px for c in codes}) == 1 and "trend" in rws[0] and "trend" not in rws[1], "警戒（60点）以上だけに付ける"
     assert N.attach_trends(rws, today, cfg, lambda codes, period: (_ for _ in ()).throw(RuntimeError("x"))) == 0
+    # 続落しやすさの調整
+    mk = lambda k, last, low, days=3: {"top_key": k, "score": 70, "base_rank": 70.0, "fresh_age": 1, "code": k, "trend": {"last": last, "low": low, "days": days}}   # noqa: E731
+    assert N.continuation(mk("accounting", -6, -7), cfg)["adj"] == 10 + 8, "会計問題＋下げ続き"
+    assert N.continuation(mk("recall", -30, -30), cfg)["adj"] == -5 - 10, "一時的な種類＋すでに大きく下げた"
+    assert N.continuation(mk("accounting", -12, -20), cfg)["adj"] == 10 - 8, "安値から反発"
+    assert N.continuation(mk("accounting", 4, -1), cfg)["adj"] == 10 - 10, "上がっている"
+    assert N.continuation(mk("accounting", -1, -1), cfg)["adj"] == 10 + 6, "まだ動いていない"
+    assert N.continuation({"top_key": "accounting", "score": 70}, cfg)["adj"] == 10, "株価が無ければ種類だけ"
+    rk = N.apply_continuation([mk("recall", -30, -30), mk("accounting", -6, -7)], cfg)
+    assert [r["code"] for r in rk] == ["accounting", "recall"] and rk[0]["cont"]["why"] and rk[0]["score"] == 70, "続落しやすい方が上位／点数は変えない"
     # 予備の自動実行：今日すでに更新済みなら何もしない
     with tempfile.TemporaryDirectory() as td3:
         od3 = Path(td3)

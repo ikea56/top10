@@ -514,6 +514,40 @@ negative:
     margin_page: "https://www.jpx.co.jp/listing/others/margin/index.html"          # 制度信用・貸借銘柄一覧（毎月第1営業日更新のExcel）
     regulation_page: "https://www.jpx.co.jp/markets/equities/margin-reg/index.html"  # 信用取引規制中の銘柄（増担保など）
     jsf_page: "http://www.taisyaku.jp/brand/"                                        # 日本証券金融：貸借取引の停止・注意喚起（形式未確認）
+  # 「同じ方向に進みやすい（続落しやすい）」順への調整：順位用の点 = 点数 + 新着ボーナス + この調整。点数そのものは変えない。過去の一般的な傾向にもとづく仮説です
+  continuation:
+    enabled: true
+    by_type:                   # 不祥事の種類別（＋＝長引きやすい、−＝一時的で戻りやすい）
+      window_dressing: 10
+      accounting: 10
+      going_concern: 10
+      quality_fraud: 6
+      inspection_fraud: 6
+      continuing_loss: 6
+      kanri: 5
+      delisting: 5
+      downward_revision: 4
+      loss_turn: 3
+      deterioration: 2
+      dividend_cut: 2
+      admin_action: 0
+      seiri: 0
+      litigation: -3
+      data_leak: -5
+      recall: -5
+      outage: -8
+    price:                     # 検出後の株価（基準は検出日の前営業日の終値）
+      flat_pct: 3              # ±3%未満＝まだ織り込まれていない → ボーナス
+      flat_bonus: 6
+      falling_pct: 3           # 3%以上下げ、かつ安値圏（安値から at_low_pt ポイント未満の戻り）＝下げ続き → ボーナス
+      at_low_pt: 3
+      falling_bonus: 8
+      crashed_pct: 25          # 25%以上下げた＝織り込み済みの可能性 → 減点
+      crashed_pen: 10
+      rebound_pt: 6            # 安値から6ポイント以上戻した＝反発 → 減点
+      rebound_pen: 8
+      rising_pct: 2            # 検出後に上がっている → 減点
+      rising_pen: 10
   candidates: 250              # 売買できるかの確認（TDnet履歴180日・株価）をする候補数（点数の高い順）
   seen_file: data/negative/seen.json   # 「検出日」（初めてこのシステムが見つけた日）の記録
   bands: {critical: 80, warn: 60, caution: 40}   # 重大／警戒／注意（これ未満は軽微）
