@@ -19,136 +19,233 @@
       <h1>🛡️ 信用リスク監視</h1>
       <button id="themeBtn" class="icon-btn" type="button" aria-label="ライト／ダーク表示を切り替え">🌓</button>
     </div>
-    <p class="meta"><span>最終更新：2026-12-02 16:23</span><span>直近15日のイベント</span></p>
+    <p class="meta"><span>最終更新：2026-12-02 16:30</span><span>直近15日のイベント</span></p>
     <p class="meta"><a class="back" href="../index.html">← 株ランキングに戻る</a></p>
     <p class="meta"><button id="refreshBtn" class="icon-btn refresh" type="button" data-endpoint="https://script.google.com/macros/s/AKfycbzjG548aNKEbuxKhw784JmIlhL8q8KwvxMiKgoQVo5fRyRrPVaS7HRSD8xXPv1Ll0PXfQ/exec">🔄 今すぐ更新</button> <span id="refreshMsg" class="refresh-msg" role="status"></span></p>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="banner danger" id="staleWarn" data-gen="2026-12-02T16:23:14.118301+09:00" hidden></div>
+  <div class="banner danger" id="staleWarn" data-gen="2026-12-02T16:30:47.164600+09:00" hidden></div>
   <noscript><div class="banner warn">JavaScriptが無効のため、更新ボタンは使えません。</div></noscript>
-  <div class="banner warn">⚠️ <b>デモ表示です。</b>架空の会社・架空のニュースです。</div>
+  
   <div class="banner neg-note"><b>このページは「信用リスクの監視」用です。空売りの推奨ではありません。</b>
     点数は売買の指示ではなく、<b>原文を確認する優先度</b>です。ニュースには誤報・古い情報・同名他社の混同が含まれることがあります。最終判断はご自身で。</div>
   <div class="banner neg-note2">対象は<b>「いま普通に売買でき、信用売りができる状態の銘柄」</b>だけです。次の銘柄は除外しています：TOB・買収が決まった銘柄／上場廃止・法的整理が決まった銘柄／チャートが動いていない銘柄（売買代金が少ない・値幅がほぼ無い）／売上高・時価総額が小さすぎる銘柄／貸借銘柄でない（制度信用で売れない）銘柄・貸借取引停止の銘柄。<br><b>並び順</b>：点数に「新着ボーナス」を加えた順です（最新のイベントが1日以内＋20、3日以内＋12、7日以内＋5）。出たばかりの不祥事ほど上に来ます。さらに<b>「続落しやすさ」の調整</b>（±）を加えます：会計不正・粉飾など長引きやすい種類は＋、リコール・障害など一時的になりやすい種類は−。検出後の株価が、まだ動いていない／下げ続きなら＋、すでに大きく下げた・反発・上昇なら−です（これは過去の一般的な傾向にもとづく仮説で、株価の予想ではありません）。</div>
   
 
   <section class="card">
-    <h2>いま注意が必要な銘柄 <small>3銘柄（20点以上）</small></h2>
+    <h2>いま注意が必要な銘柄 <small>7銘柄（20点以上）</small></h2>
     <div class="neg-bands">
-      <span class="nb critical">重大 2</span><span class="nb warn">警戒 0</span>
-      <span class="nb caution">注意 0</span><span class="nb minor">軽微 1</span>
+      <span class="nb critical">重大 0</span><span class="nb warn">警戒 0</span>
+      <span class="nb caution">注意 4</span><span class="nb minor">軽微 3</span>
     </div>
     <div class="neg-chips" role="group" aria-label="イベントの種類で絞り込み">
       <button type="button" class="chip on" data-cat="">すべて</button>
-      <button type="button" class="chip" data-cat="粉飾疑惑">粉飾疑惑 1</button><button type="button" class="chip" data-cat="会計問題">会計問題 1</button><button type="button" class="chip" data-cat="赤字転落">赤字転落 1</button><button type="button" class="chip" data-cat="下方修正">下方修正 1</button><button type="button" class="chip" data-cat="減配">減配 1</button><button type="button" class="chip" data-cat="リコール">リコール 1</button>
+      <button type="button" class="chip" data-cat="会計問題">会計問題 1</button><button type="button" class="chip" data-cat="下方修正">下方修正 1</button><button type="button" class="chip" data-cat="情報漏洩">情報漏洩 2</button><button type="button" class="chip" data-cat="訴訟">訴訟 2</button><button type="button" class="chip" data-cat="業績悪化">業績悪化 2</button>
     </div>
     
   </section>
 
   
-  <article class="card negcard critical" data-cats="粉飾疑惑|会計問題">
+  <article class="card negcard caution" data-cats="会計問題">
     <header class="stock-head">
-      <div class="neg-score critical"><b>86</b><small>重大</small></div>
+      <div class="neg-score caution"><b>56</b><small>注意</small></div>
       <div class="ident">
-        <h3>サンプル電機</h3>
-        <p class="sub">9002 ・ プライム ・ 電気機器</p>
-      </div>
-    </header>
-    <p class="neg-short ok_warn">🏦 信用取引：<b>売り可（貸借）・注意あり</b><br><small>信用取引規制中：新規売り・新規買いの委託保証金率50%以上</small></p>
-    <p class="neg-stats">直近5日 -3.1%　出来高 1.2倍（直近3日÷その前）　売買代金 約3.2億円/日　時価総額 800億円　売上高 520億円</p>
-    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>+18</b>：種類（粉飾疑惑）+10 ／ 下げが続いている（-9.9%・安値圏） +8</small></p>
-    <div class="neg-trend">
-      <div class="neg-trend-h"><b>ピックアップ後の株価</b>　<span class="neg">-9.9%</span>
-        <small>（基準：検出日 2026-12-02 の前営業日終値 1000.0円／最安 -9.9%・最高 +0.0%／7営業日）</small></div>
-      <svg class="spark" viewBox="0 0 300 64" role="img" aria-label="ピックアップ後の株価の推移（-9.9%）" preserveAspectRatio="none"><line x1="6" x2="294" y1="6.0" y2="6.0" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="4 3"/><polyline fill="none" stroke="var(--red)" stroke-width="2.2" stroke-linejoin="round" points="6.0,6.0 47.1,12.3 88.3,24.4 129.4,20.7 170.6,38.0 211.7,50.1 252.9,43.8 294.0,58.0"/><circle cx="294.0" cy="58.0" r="3.2" fill="var(--red)"/></svg>
-    </div>
-    <p class="neg-tags"><span class="ntag">粉飾疑惑</span><span class="ntag">会計問題</span></p>
-    <p class="neg-sum"><b>要約</b>　粉飾疑惑：【報道】に粉飾の疑い、検察が家宅捜索（Googleニュース 11/29） ／ 会計問題：不適切な会計処理に関する第三者委員会の設置の（TDnet 11/28）</p>
-    <p class="neg-dates">検出日 2026-12-02　／　最新の公表日 2026-11-29</p>
-    <details>
-      <summary>検出イベントの詳細（3件）・点数の内訳</summary>
-      <ul class="neg-ev">
-        
-        <li><span class="ntag">粉飾疑惑</span> サンプル電機に粉飾の疑い、検察が家宅捜索 - 日刊デモ
-          <small>（Googleニュース・公表 2026-11-29・検出 2026-12-02）</small></li>
-        
-        <li><span class="ntag">会計問題</span> 不適切な会計処理に関する第三者委員会の設置のお知らせ
-          <small>（TDnet・公表 2026-11-28・検出 2026-12-02）</small></li>
-        
-        <li><span class="ntag">会計問題</span> 決算発表の延期に関するお知らせ
-          <small>（TDnet・公表 2026-11-23・検出 2026-12-02）</small></li>
-        
-      </ul>
-      <p class="hint">内訳：粉飾疑惑 63.2点（Googleニュース）、会計問題 63.0点（TDnet）　→ 合成して 86点</p>
-    </details>
-  </article>
-  
-  <article class="card negcard critical" data-cats="赤字転落|下方修正|減配">
-    <header class="stock-head">
-      <div class="neg-score critical"><b>81</b><small>重大</small></div>
-      <div class="ident">
-        <h3>架空製作所 <span class="ntag new">🆕 新着</span></h3>
-        <p class="sub">9001 ・ プライム ・ 機械</p>
+        <h3>タマホーム</h3>
+        <p class="sub">1419 ・ プライム ・ 建設業</p>
       </div>
     </header>
     <p class="neg-short ok">🏦 信用取引：<b>売り可（貸借銘柄）</b></p>
-    <p class="neg-stats">直近5日 -12.5%　出来高 3.4倍（直近3日÷その前）　売買代金 約3.2億円/日　時価総額 800億円　売上高 520億円</p>
-    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>+12</b>：種類（下方修正）+4 ／ 下げが続いている（-9.9%・安値圏） +8</small></p>
-    <div class="neg-trend">
-      <div class="neg-trend-h"><b>ピックアップ後の株価</b>　<span class="neg">-9.9%</span>
-        <small>（基準：検出日 2026-12-02 の前営業日終値 1000.0円／最安 -9.9%・最高 +0.0%／7営業日）</small></div>
-      <svg class="spark" viewBox="0 0 300 64" role="img" aria-label="ピックアップ後の株価の推移（-9.9%）" preserveAspectRatio="none"><line x1="6" x2="294" y1="6.0" y2="6.0" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="4 3"/><polyline fill="none" stroke="var(--red)" stroke-width="2.2" stroke-linejoin="round" points="6.0,6.0 47.1,12.3 88.3,24.4 129.4,20.7 170.6,38.0 211.7,50.1 252.9,43.8 294.0,58.0"/><circle cx="294.0" cy="58.0" r="3.2" fill="var(--red)"/></svg>
-    </div>
-    <p class="neg-tags"><span class="ntag">赤字転落</span><span class="ntag">下方修正</span><span class="ntag">減配</span></p>
-    <p class="neg-sum"><b>要約</b>　下方修正：通期連結業績予想の下方修正（TDnet 11/30） ／ 減配：配当予想の修正(減配)（TDnet 11/30） ／ 赤字転落：【報道】最終赤字に転落へ 通期予想を下方修正（Googleニュース 12/1）</p>
-    <p class="neg-dates">検出日 2026-12-02　／　最新の公表日 2026-12-01</p>
-    <details>
-      <summary>検出イベントの詳細（4件）・点数の内訳</summary>
-      <ul class="neg-ev">
-        
-        <li><span class="ntag">下方修正</span> 通期連結業績予想の下方修正に関するお知らせ
-          <small>（TDnet・公表 2026-11-30・検出 2026-12-02）</small></li>
-        
-        <li><span class="ntag">減配</span> 配当予想の修正（減配）に関するお知らせ
-          <small>（TDnet・公表 2026-11-30・検出 2026-12-02）</small></li>
-        
-        <li><span class="ntag">赤字転落</span> 架空製作所、最終赤字に転落へ 通期予想を下方修正 - 経済新聞（デモ）
-          <small>（Googleニュース・公表 2026-12-01・検出 2026-12-02）</small></li>
-        
-        <li><span class="ntag">下方修正</span> 架空製作所、最終赤字に転落へ 通期予想を下方修正 - 経済新聞（デモ）
-          <small>（Googleニュース・公表 2026-12-01・検出 2026-12-02）</small></li>
-        
-      </ul>
-      <p class="hint">内訳：下方修正 49.5点（Googleニュース・TDnet）、減配 40.0点（TDnet）、赤字転落 38.5点（Googleニュース）　→ 合成して 81点</p>
-    </details>
-  </article>
-  
-  <article class="card negcard minor" data-cats="リコール">
-    <header class="stock-head">
-      <div class="neg-score minor"><b>22</b><small>軽微</small></div>
-      <div class="ident">
-        <h3>テスト化学</h3>
-        <p class="sub">9004 ・ プライム ・ 化学</p>
-      </div>
-    </header>
-    <p class="neg-short ok">🏦 信用取引：<b>売り可（貸借銘柄）</b></p>
-    <p class="neg-stats">直近5日 -3.1%　出来高 1.2倍（直近3日÷その前）　売買代金 約3.2億円/日　時価総額 800億円　売上高 520億円</p>
-    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>-5</b>：種類（リコール）-5</small></p>
+    <p class="neg-stats">直近5日 -11.8%　出来高 1.29倍（直近3日÷その前）　売買代金 約5.6億円/日　時価総額 685億円　売上高 1977億円</p>
+    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>+10</b>：種類（会計問題）+10</small></p>
     
-    <p class="neg-tags"><span class="ntag">リコール</span></p>
-    <p class="neg-sum"><b>要約</b>　リコール：当社製品の自主回収(リコール)（TDnet 11/20）</p>
-    <p class="neg-dates">検出日 2026-12-02　／　最新の公表日 2026-11-20</p>
+    <p class="neg-tags"><span class="ntag">会計問題</span></p>
+    <p class="neg-sum"><b>要約</b>　会計問題：特別調査委員会設置（TDnet 11/26）</p>
+    <p class="neg-dates">検出日 2026-11-27　／　最新の公表日 2026-11-26</p>
     <details>
       <summary>検出イベントの詳細（1件）・点数の内訳</summary>
       <ul class="neg-ev">
         
-        <li><span class="ntag">リコール</span> 当社製品の自主回収（リコール）に関するお知らせ
-          <small>（TDnet・公表 2026-11-20・検出 2026-12-02）</small></li>
+        <li><span class="ntag">会計問題</span> <a href="https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261126586701.pdf" target="_blank" rel="noopener noreferrer">特別調査委員会設置に関するお知らせ</a>
+          <small>（TDnet・公表 2026-11-26・検出 2026-11-27）</small></li>
         
       </ul>
-      <p class="hint">内訳：リコール 22.5点（TDnet）　→ 合成して 22点</p>
+      <p class="hint">内訳：会計問題 56.0点（TDnet）　→ 合成して 56点</p>
+    </details>
+  </article>
+  
+  <article class="card negcard caution" data-cats="情報漏洩">
+    <header class="stock-head">
+      <div class="neg-score caution"><b>50</b><small>注意</small></div>
+      <div class="ident">
+        <h3>ＡＯＫＩホールディングス <span class="ntag new">🆕 新着</span></h3>
+        <p class="sub">8214 ・ プライム ・ 小売業</p>
+      </div>
+    </header>
+    <p class="neg-short ok">🏦 信用取引：<b>売り可（貸借銘柄）</b></p>
+    <p class="neg-stats">直近5日 -1.6%　出来高 1.04倍（直近3日÷その前）　売買代金 約2.8億円/日　時価総額 1438億円　売上高 1945億円</p>
+    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>-5</b>：種類（情報漏洩）-5</small></p>
+    
+    <p class="neg-tags"><span class="ntag">情報漏洩</span></p>
+    <p class="neg-sum"><b>要約</b>　情報漏洩：業務委託企業への不正アクセスによる個人情報漏えいの可能性（TDnet 12/2）</p>
+    <p class="neg-dates">検出日 2026-12-02　／　最新の公表日 2026-12-02</p>
+    <details>
+      <summary>検出イベントの詳細（3件）・点数の内訳</summary>
+      <ul class="neg-ev">
+        
+        <li><span class="ntag">情報漏洩</span> <a href="https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590494.pdf" target="_blank" rel="noopener noreferrer">業務委託企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ</a>
+          <small>（TDnet・公表 2026-12-02・検出 2026-12-02）</small></li>
+        
+        <li><span class="ntag">情報漏洩</span> <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1PLU4wTWVOZHctd1hvZlZwWFRvZ0JobFpSMTAzRXgzWVo1dHRMOGZqeUdGM1VBaDFveG9rU01xZXZNTENNdEZXVVUyWEZhY25YNTVhb1cyQW51RGRGTlRHVldKQXVkbk5QOXc?oc=5" target="_blank" rel="noopener noreferrer">ＡＯＫＩホールディングス[8214]：業務委託企業への不正アクセスによる個人情報漏えいの可能性に関するお知らせ 2026年12月2日(適時開示) ：日経会社情報DIGITAL</a>
+          <small>（Googleニュース・公表 2026-12-02・検出 2026-12-02）</small></li>
+        
+        <li><span class="ntag">情報漏洩</span> <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxQM2ZlRU8yeDZ6bmpUZ3RRbHdaWkY0VVJGY1lvUVRfMUVxMzRERlh5WXRDUXhwbjdJbXFFbVE4bUVhZk1mNjJJb3Y1V1czRDREUUlKZlU0azBVMTBPUmhMbFZ0X21fZXNOZW5nTnJpRHhORUpnaGFHaG1mb0RNT1AwSDRLTG5uSjgwcGF5ZXlDSlNEQQ?oc=5" target="_blank" rel="noopener noreferrer">AOKI・ORIHICA(オリヒカ)公式オンラインショップで個人情報漏洩の恐れ、再委託先アクルへのサイバー攻撃で</a>
+          <small>（Googleニュース・公表 2026-12-02・検出 2026-12-02）</small></li>
+        
+      </ul>
+      <p class="hint">内訳：情報漏洩 49.5点（Googleニュース・TDnet）　→ 合成して 50点</p>
+    </details>
+  </article>
+  
+  <article class="card negcard caution" data-cats="下方修正|業績悪化">
+    <header class="stock-head">
+      <div class="neg-score caution"><b>52</b><small>注意</small></div>
+      <div class="ident">
+        <h3>ハイレックスコーポレーション</h3>
+        <p class="sub">7279 ・ スタンダード ・ 輸送用機器</p>
+      </div>
+    </header>
+    <p class="neg-short ok">🏦 信用取引：<b>売り可（貸借銘柄）</b></p>
+    <p class="neg-stats">直近5日 -2.1%　出来高 2.09倍（直近3日÷その前）　売買代金 約2.7億円/日　時価総額 770億円　売上高 3041億円</p>
+    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>+4</b>：種類（下方修正）+4</small></p>
+    
+    <p class="neg-tags"><span class="ntag">下方修正</span><span class="ntag">業績悪化</span></p>
+    <p class="neg-sum"><b>要約</b>　下方修正：通期業績予想の修正（TDnet 11/27） ／ 業績悪化：【報道】前期経常を一転31%減益に下方修正（Googleニュース 11/27）</p>
+    <p class="neg-dates">検出日 2026-11-30　／　最新の公表日 2026-11-27</p>
+    <details>
+      <summary>検出イベントの詳細（3件）・点数の内訳</summary>
+      <ul class="neg-ev">
+        
+        <li><span class="ntag">下方修正</span> <a href="https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261127587502.pdf" target="_blank" rel="noopener noreferrer">通期業績予想の修正に関するお知らせ</a>
+          <small>（TDnet・公表 2026-11-27・検出 2026-11-30）</small></li>
+        
+        <li><span class="ntag">下方修正</span> <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3X1JmRzF4QXJXbkJWOVhLaDFRNkRiUkl5TS1VejlucXVNaEUzaUZ0cTgtQ3hzdmRza00zUEVvSW96dFZZb3F6R19NRURnc2RmcEE?oc=5" target="_blank" rel="noopener noreferrer">ハイレックス、前期経常を一転31％減益に下方修正</a>
+          <small>（Googleニュース・公表 2026-11-27・検出 2026-11-30）</small></li>
+        
+        <li><span class="ntag">業績悪化</span> <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3X1JmRzF4QXJXbkJWOVhLaDFRNkRiUkl5TS1VejlucXVNaEUzaUZ0cTgtQ3hzdmRza00zUEVvSW96dFZZb3F6R19NRURnc2RmcEE?oc=5" target="_blank" rel="noopener noreferrer">ハイレックス、前期経常を一転31％減益に下方修正</a>
+          <small>（Googleニュース・公表 2026-11-27・検出 2026-11-30）</small></li>
+        
+      </ul>
+      <p class="hint">内訳：下方修正 42.1点（Googleニュース・TDnet）、業績悪化 17.8点（Googleニュース）　→ 合成して 52点</p>
+    </details>
+  </article>
+  
+  <article class="card negcard caution" data-cats="情報漏洩">
+    <header class="stock-head">
+      <div class="neg-score caution"><b>45</b><small>注意</small></div>
+      <div class="ident">
+        <h3>トレジャー・ファクトリー</h3>
+        <p class="sub">3093 ・ プライム ・ 小売業</p>
+      </div>
+    </header>
+    <p class="neg-short ok">🏦 信用取引：<b>売り可（貸借銘柄）</b></p>
+    <p class="neg-stats">直近5日 +3.9%　出来高 0.84倍（直近3日÷その前）　売買代金 約1.9億円/日　時価総額 430億円　売上高 486億円</p>
+    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>-5</b>：種類（情報漏洩）-5</small></p>
+    
+    <p class="neg-tags"><span class="ntag">情報漏洩</span></p>
+    <p class="neg-sum"><b>要約</b>　情報漏洩：当社システムへの不正アクセスによる個人情報漏えいに関する調査結果及び再発防止策について(最終報)（TDnet 11/30）</p>
+    <p class="neg-dates">検出日 2026-12-01　／　最新の公表日 2026-11-30</p>
+    <details>
+      <summary>検出イベントの詳細（1件）・点数の内訳</summary>
+      <ul class="neg-ev">
+        
+        <li><span class="ntag">情報漏洩</span> <a href="https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588555.pdf" target="_blank" rel="noopener noreferrer">当社システムへの不正アクセスによる個人情報漏えいに関する調査結果及び再発防止策について（最終報）</a>
+          <small>（TDnet・公表 2026-11-30・検出 2026-12-01）</small></li>
+        
+      </ul>
+      <p class="hint">内訳：情報漏洩 45.0点（TDnet）　→ 合成して 45点</p>
+    </details>
+  </article>
+  
+  <article class="card negcard minor" data-cats="訴訟">
+    <header class="stock-head">
+      <div class="neg-score minor"><b>35</b><small>軽微</small></div>
+      <div class="ident">
+        <h3>ＡＩＲＭＡＮ <span class="ntag new">🆕 新着</span></h3>
+        <p class="sub">6364 ・ プライム ・ 機械</p>
+      </div>
+    </header>
+    <p class="neg-short ok">🏦 信用取引：<b>売り可（貸借銘柄）</b></p>
+    <p class="neg-stats">直近5日 +5.9%　出来高 1.03倍（直近3日÷その前）　売買代金 約1.2億円/日　時価総額 543億円　売上高 556億円</p>
+    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>-3</b>：種類（訴訟）-3</small></p>
+    
+    <p class="neg-tags"><span class="ntag">訴訟</span></p>
+    <p class="neg-sum"><b>要約</b>　訴訟：当社に対する損害賠償請求訴訟の提起（TDnet 12/2）</p>
+    <p class="neg-dates">検出日 2026-12-02　／　最新の公表日 2026-12-02</p>
+    <details>
+      <summary>検出イベントの詳細（1件）・点数の内訳</summary>
+      <ul class="neg-ev">
+        
+        <li><span class="ntag">訴訟</span> <a href="https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261202590690.pdf" target="_blank" rel="noopener noreferrer">当社に対する損害賠償請求訴訟の提起に関するお知らせ</a>
+          <small>（TDnet・公表 2026-12-02・検出 2026-12-02）</small></li>
+        
+      </ul>
+      <p class="hint">内訳：訴訟 35.0点（TDnet）　→ 合成して 35点</p>
+    </details>
+  </article>
+  
+  <article class="card negcard minor" data-cats="訴訟">
+    <header class="stock-head">
+      <div class="neg-score minor"><b>35</b><small>軽微</small></div>
+      <div class="ident">
+        <h3>オリエンタル白石</h3>
+        <p class="sub">1786 ・ プライム ・ 建設業</p>
+      </div>
+    </header>
+    <p class="neg-short ok">🏦 信用取引：<b>売り可（貸借銘柄）</b></p>
+    <p class="neg-stats">直近5日 +0.3%　出来高 0.63倍（直近3日÷その前）　売買代金 約1.8億円/日　時価総額 406億円　売上高 689億円</p>
+    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>-3</b>：種類（訴訟）-3</small></p>
+    
+    <p class="neg-tags"><span class="ntag">訴訟</span></p>
+    <p class="neg-sum"><b>要約</b>　訴訟：当社連結子会社による訴訟の提起（TDnet 11/30）</p>
+    <p class="neg-dates">検出日 2026-12-01　／　最新の公表日 2026-11-30</p>
+    <details>
+      <summary>検出イベントの詳細（1件）・点数の内訳</summary>
+      <ul class="neg-ev">
+        
+        <li><span class="ntag">訴訟</span> <a href="https://webapi.yanoshin.jp/rd.php?https://www.release.tdnet.info/inbs/140120261130588209.pdf" target="_blank" rel="noopener noreferrer">当社連結子会社による訴訟の提起に関するお知らせ</a>
+          <small>（TDnet・公表 2026-11-30・検出 2026-12-01）</small></li>
+        
+      </ul>
+      <p class="hint">内訳：訴訟 35.0点（TDnet）　→ 合成して 35点</p>
+    </details>
+  </article>
+  
+  <article class="card negcard minor" data-cats="業績悪化">
+    <header class="stock-head">
+      <div class="neg-score minor"><b>21</b><small>軽微</small></div>
+      <div class="ident">
+        <h3>ビジョン</h3>
+        <p class="sub">9416 ・ プライム ・ 情報・通信業</p>
+      </div>
+    </header>
+    <p class="neg-short ok">🏦 信用取引：<b>売り可（貸借銘柄）</b></p>
+    <p class="neg-stats">直近5日 +2.6%　出来高 1.17倍（直近3日÷その前）　売買代金 約3.3億円/日　時価総額 462億円　売上高 390億円</p>
+    <p class="neg-cont"><small>📉 続落しやすさの調整 <b>+2</b>：種類（業績悪化）+2</small></p>
+    
+    <p class="neg-tags"><span class="ntag">業績悪化</span></p>
+    <p class="neg-sum"><b>要約</b>　業績悪化：【報道】JTB中間決算 売上高6%増 長期実現への投資で減益 旅行部門の売上高は4%増（Googleニュース 11/30）</p>
+    <p class="neg-dates">検出日 2026-12-02　／　最新の公表日 2026-11-30　<span class="neg-un">※報道のみ（公式開示は未確認）</span></p>
+    <details>
+      <summary>検出イベントの詳細（1件）・点数の内訳</summary>
+      <ul class="neg-ev">
+        
+        <li><span class="ntag">業績悪化</span> <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DMTZRajh5WXJjWF9JdnlaRzJUWEZORWpBS3FIZ3dpTDlOaHQ2dlBma0lNZ2JMQ256WnI1ZEF4Qm5KaTBnRTJFQWVUME5LNUpjOGRhcg?oc=5" target="_blank" rel="noopener noreferrer">ＪＴＢ中間決算 売上高６％増 長期ビジョン実現への投資で減益 旅行部門の売上高は４％増</a>
+          <small>（Googleニュース・公表 2026-11-30・検出 2026-12-02）</small></li>
+        
+      </ul>
+      <p class="hint">内訳：業績悪化 21.0点（Googleニュース）　→ 合成して 21点</p>
     </details>
   </article>
   
@@ -156,10 +253,10 @@
   
   <section class="card">
     <details>
-      <summary><b>ランキングから外した銘柄（2件）</b>　— 売買できない・TOB決定など</summary>
+      <summary><b>ランキングから外した銘柄（140件）</b>　— 売買できない・TOB決定など</summary>
       <p class="hint">TOB・買収が決まって株価が買付価格に張り付いている銘柄、上場廃止や法的整理が決まった銘柄、直近で取引が確認できない銘柄は、「まだ普通に売買できる銘柄」ではないため、ランキングに入れていません。</p>
       <ul class="neg-ex">
-        <li><b>例示システムズ</b>（9006・80点）<br><small>・信用売りできない状態：制度信用のみ（売り不可）：貸借銘柄ではないため、制度信用では売りができません（一般信用の売りは証券会社しだい）（JPX・日証金 ）</small><br></li><li><b>デモ運輸</b>（9003・35点）<br><small>・信用売りできない状態：制度信用のみ（売り不可）：貸借銘柄ではないため、制度信用では売りができません（一般信用の売りは証券会社しだい）（JPX・日証金 ）</small><br></li>
+        <li><b>まぐまぐ</b>（4059・99点）<br><small>・上場廃止が決定：東京証券取引所における当社株式の上場廃止の決定及び整理銘柄への指定に関するお知らせ（TDnet 2026-10-28）</small><br><small>・売買代金が少なすぎます（1日平均 約1百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>データホライゾン</b>（3628・96点）<br><small>・TOB・MBO・買収が決定：データホライゾン株、ストップ高買い気配 日本生命がTOB（Googleニュース 2026-12-01）</small><br><small>・売買代金が少なすぎます（1日平均 約11百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>トーシンホールディングス</b>（9444・100点）<br><small>・法的整理（破産・再生・更生）に入った：（開示事項の経過）会社更生手続開始決定に関する株主による特別抗告及び許可抗告に対する最高裁判所の棄却決定に関するお知らせ（TDnet 2026-11-30）</small><br><small>・売買代金が少なすぎます（1日平均 約10百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ヒト・コミュニケーションズ・ホールディングス</b>（4433・97点）<br><small>・売買代金が少なすぎます（1日平均 約35百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>壱番屋</b>（7630・88点）<br><small>・TOB・MBO・買収が決定：KJ011株式会社による当社株券に対する公開買付けの開始予定に関する賛同の意見表明及び応募推奨のお知らせ（TDnet 2026-11-30）</small><br></li><li><b>サツドラホールディングス</b>（3544・96点）<br><small>・TOB・MBO・買収が決定：テラ株式会社による当社株式に対する公開買付けの結果並びに親会社、主要株主である筆頭株主及び主要株主の異動に関するお知らせ（TDnet 2026-08-04）</small><br><small>・最後の取引が11/24で止まっています（上場廃止・取引停止の可能性）</small><br></li><li><b>Ｉ－ｎｅ</b>（4933・90点）<br><small>・TOB・MBO・買収が決定：上場直後に「裏会社」立ち上げたI-neの創業社長はなぜ「ディスカウントTOB」を図るのか（Googleニュース 2026-12-01）</small><br></li><li><b>東武住販</b>（3297・85点）<br><small>・TOB・MBO・買収が決定：株式会社カチタスによる当社株券に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ（TDnet 2026-10-13）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 1.25%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>ウェルディッシュ</b>（2901・78点）<br><small>・TOB・MBO・買収が決定：（訂正）「株式会社グランドルーフの簡易株式交換による完全子会社化に関するお知らせ」に関する訂正（TDnet 2026-11-10）</small><br><small>・売買代金が少なすぎます（1日平均 約40百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>情報戦略テクノロジー</b>（155A・70点）<br><small>・売買代金が少なすぎます（1日平均 約40百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>中部電力</b>（9502・70点）<br><small>・TOB・MBO・買収が決定：株式会社両毛システムズ株式（証券コード：9691）に対する公開買付けの結果に関するお知らせ（TDnet 2026-07-09）</small><br><small>・法的整理（破産・再生・更生）に入った：子会社の民事再生手続開始の申立てについて（TDnet 2026-05-19）</small><br></li><li><b>プロジェクトホールディングス</b>（9246・89点）<br><small>・TOB・MBO・買収が決定：TX1株式会社による当社株券等に対する公開買付けの結果並びに親会社、その他の関係会社、主要株主及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-11-12）</small><br><small>・売買代金が少なすぎます（1日平均 約23百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>トップカルチャー</b>（7640・84点）<br><small>・売買代金が少なすぎます（1日平均 約40百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>フクダ電子</b>（6960・77点）<br><small>・TOB・MBO・買収が決定：フクダ電子株式会社によるアトミック産業株式会社の株式交換による完全子会社化及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2015-05-15）</small><br><small>・法的整理（破産・再生・更生）に入った：子会社の破産手続開始の申立てに関するお知らせ（TDnet 2015-04-16）</small><br></li><li><b>デジタルハーツホールディングス</b>（3676・87点）<br><small>・TOB・MBO・買収が決定：デジタルハーツHD、非公開化へ株式併合を承認―12月11日に上場廃止、2,975,211株を1株に（Googleニュース 2026-11-20）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.19%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>阪急阪神ホールディングス</b>（9042・66点）<br><small>・TOB・MBO・買収が決定：オーエス株式会社株式（証券コード9637）に対する公開買付けの結果及び子会社の異動に関するお知らせ（TDnet 2024-01-25）</small><br></li><li><b>ワコム</b>（6727・84点）<br><small>・TOB・MBO・買収が決定：MBOの実施及び公開買付けの開始予定に関する意見表明並びに応募の推奨に関するお知らせ（TDnet 2026-11-20）</small><br></li><li><b>ソフト９９コーポレーション</b>（4464・83点）<br><small>・TOB・MBO・買収が決定：当社株式を非公開化するための手続に関する今後の見通しについて（TDnet 2026-05-15）</small><br><small>・売買代金が少なすぎます（1日平均 約18百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ＡＮＡＰホールディングス</b>（3189・70点）<br><small>・TOB・MBO・買収が決定：簡易株式交換による連結子会社の完全子会社化に関するお知らせ（TDnet 2019-08-20）</small><br><small>・売買代金が少なすぎます（1日平均 約11百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>三機サービス</b>（6044・76点）<br><small>・TOB・MBO・買収が決定：株式交換契約に係る定時株主総会の承認可決に関するお知らせ（TDnet 2026-08-28）</small><br><small>・売買代金が少なすぎます（1日平均 約17百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ホーブ</b>（1382・80点）<br><small>・TOB・MBO・買収が決定：ＭＢＯの実施及び応募の推奨に関するお知らせ（TDnet 2026-11-06）</small><br><small>・上場廃止が決定：当社株式の上場廃止の決定及び整理銘柄の指定に関するお知らせ（TDnet 2026-07-23）</small><br><small>・売買代金が少なすぎます（1日平均 約16百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>岐阜造園</b>（1438・80点）<br><small>・TOB・MBO・買収が決定：その他の関係会社である積水ハウス株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ（TDnet 2026-11-13）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.15%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>森組</b>（1853・80点）<br><small>・TOB・MBO・買収が決定：その他の関係会社である旭化成ホームズ株式会社による当社株式に対する 公開買付けに関する賛同の意見表明及び応募推奨のお知らせ（TDnet 2026-11-12）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.36%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>カカクコム</b>（2371・80点）<br><small>・TOB・MBO・買収が決定：（変更）「Kamgras １株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部変更に関するお知らせ（TDnet 2026-11-27）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 1.34%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>ウェッジホールディングス</b>（2388・80点）<br><small>・上場廃止が決定：当社株式の上場廃止の決定及び整理銘柄の指定に関するお知らせ（TDnet 2026-09-30）</small><br></li><li><b>かどや製油</b>（2612・80点）<br><small>・TOB・MBO・買収が決定：かどや製油、2655円のTOB賛同を維持 対抗提案は最大3200円、買付期間は12月15日まで（Googleニュース 2026-11-27）</small><br></li><li><b>夢みつけ隊</b>（2673・80点）<br><small>・売買代金が少なすぎます（1日平均 約34百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ストレージ王</b>（2997・80点）<br><small>・TOB・MBO・買収が決定：エリアリンク株式会社による当社株券等に対する公開買付けの結果並びに親会社、その他の関係会社、主要株主及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-08-22）</small><br><small>・売買代金が少なすぎます（1日平均 約2百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ＪＰＭＣ</b>（3276・80点）<br><small>・TOB・MBO・買収が決定：【相次ぐ上場廃止で株主はどうなる】ＪＰＭＣ・ソフト９９・デジタルハーツＨＤ、非公開化で知っておきたい株式併合の仕組み（Googleニュース 2026-11-29）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.36%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>協立情報通信</b>（3670・80点）<br><small>・上場廃止が決定：東京証券取引所における当社株式の上場廃止の決定及び整理銘柄への指定に関するお知らせ（TDnet 2026-05-01）</small><br><small>・直近の株価がありません（上場廃止・取引停止の可能性）</small><br></li><li><b>テクノマセマティカル</b>（3787・80点）<br><small>・TOB・MBO・買収が決定：株式会社アバールデータと株式会社テクノマセマティカルとの株式交換契約の締結（簡易株式交換）に関するお知らせ（TDnet 2026-09-11）</small><br><small>・上場廃止が決定：当社株式の上場廃止の決定および整理銘柄の指定に関するお知らせ（TDnet 2026-06-03）</small><br><small>・直近の株価がありません（上場廃止・取引停止の可能性）</small><br></li><li><b>イメージ情報開発</b>（3803・80点）<br><small>・TOB・MBO・買収が決定：公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ(変更)（TDnet 2023-12-26）</small><br><small>・売買代金が少なすぎます（1日平均 約9百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>アイビーシー</b>（3920・80点）<br><small>・TOB・MBO・買収が決定：OPI・ITホールディングス株式会社による当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ（TDnet 2026-11-11）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.2%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>シェアリングテクノロジー</b>（3989・80点）<br><small>・TOB・MBO・買収が決定：MP-2606株式会社による当社株券等に対する公開買付けの結果並びに親会社、主要株主である筆頭株主及び主要株主の異動に関するお知らせ（TDnet 2026-10-28）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.72%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>ビーマップ</b>（4316・80点）<br><small>・上場廃止が決定：当社株式の上場廃止の決定及び整理銘柄の指定に関するお知らせ（TDnet 2026-03-31）</small><br><small>・直近の株価がありません（上場廃止・取引停止の可能性）</small><br></li><li><b>ＣＥホールディングス</b>（4320・80点）<br><small>・TOB・MBO・買収が決定：SK-03株式会社による当社株式に対する公開買付けの結果並びに親会社、主要株主及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-09-18）</small><br><small>・売買代金が少なすぎます（1日平均 約23百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ブロードメディア</b>（4347・80点）<br><small>・TOB・MBO・買収が決定：株式会社NSSK-EPSILON1による当社株券に対する公開買付けに関する意見表明（賛同）及び応募推奨のお知らせ（TDnet 2026-10-29）</small><br><small>・法的整理（破産・再生・更生）に入った：持分法適用非連結子会社の破産手続開始の申立て及び子会社による資産の譲り受けに関するお知らせ（TDnet 2016-05-24）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.12%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>ボードルア</b>（4413・80点）<br><small>・TOB・MBO・買収が決定：ビーシーピーイー ネオン ケイマン エルピーによる当社株式に対する公開買付けの結果並びに親会社、主要株主及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-10-06）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.2%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>グローバルセキュリティエキスパート</b>（4417・80点）<br><small>・TOB・MBO・買収が決定：アクセンチュア株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ（TDnet 2026-10-30）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.24%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>イーソル</b>（4420・80点）<br><small>・TOB・MBO・買収が決定：株式会社BCJ-110による当社株式に対する公開買付けの結果並びに親会社及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-10-20）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.49%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>太陽ホールディングス</b>（4626・80点）<br><small>・TOB・MBO・買収が決定：（開示事項の経過）KJ005株式会社による当社株式に対する公開買付け実施に向けた進捗状況のお知らせ（TDnet 2026-11-27）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 1.83%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>リソー教育グループ</b>（4714・80点）<br><small>・TOB・MBO・買収が決定：当社親会社であるヒューリック株式会社による当社株券等に対する公開買付けの結果に関するお知らせ（TDnet 2026-11-27）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 1.37%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>フューチャー</b>（4722・80点）<br><small>・TOB・MBO・買収が決定：フューチャー、11月30日のスクイーズアウト決議条件に自己株消却へ（Googleニュース 2026-11-30）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.7%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>アルファ</b>（4760・80点）<br><small>・上場廃止が決定：東京証券取引所における当社株式の上場廃止の決定及び整理銘柄への指定に関するお知らせ（TDnet 2026-09-16）</small><br><small>・売買代金が少なすぎます（1日平均 約1百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>電通総研</b>（4812・80点）<br><small>・TOB・MBO・買収が決定：合同会社VICによる当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ（TDnet 2026-10-30）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 1.25%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>サークレイス</b>（5029・80点）<br><small>・TOB・MBO・買収が決定：（訂正）「ＨＨＨ１合同会社による当社株券等に対する公開買付けに関する 賛同の意見表明及び応募推奨のお知らせ」の訂正につきまして（TDnet 2026-11-20）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.3%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>新東</b>（5380・80点）<br><small>・売買代金が少なすぎます（1日平均 約1百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>東北特殊鋼</b>（5484・80点）<br><small>・TOB・MBO・買収が決定：その他の関係会社である大同特殊鋼株式会社による当社株式に対する公開買付けの結果並びに親会社及びその他の関係会社の異動に関するお知らせ（TDnet 2026-06-30）</small><br><small>・最後の取引が10/16で止まっています（上場廃止・取引停止の可能性）</small><br></li><li><b>チャーム・ケア・コーポレーション</b>（6062・80点）<br><small>・TOB・MBO・買収が決定：その他の関係会社の親会社であるシップヘルスケアホールディングス株式会社による当社株券等に対する公開買付けに関する賛同及び応募推奨の意見表明のお知らせ（TDnet 2026-11-06）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.2%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>ヤマザキ</b>（6147・80点）<br><small>・上場廃止が決定：東京証券取引所における当社株式の上場廃止の決定及び整理銘柄への指定に関するお知らせ（TDnet 2026-05-27）</small><br><small>・直近の株価がありません（上場廃止・取引停止の可能性）</small><br></li><li><b>加地テック</b>（6391・80点）<br><small>・TOB・MBO・買収が決定：ＣＳＲＩ１７号株式会社による当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ（TDnet 2026-11-10）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.25%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>日本抵抗器製作所</b>（6977・80点）<br><small>・TOB・MBO・買収が決定：株式会社フェローテックによる当社株式に対する公開買付けの結果並びに親会社、主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-11-06）</small><br><small>・法的整理（破産・再生・更生）に入った：子会社の破産手続開始の申立てに関するお知らせ（TDnet 2014-09-29）</small><br><small>・売買代金が少なすぎます（1日平均 約5百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>北陸電気工業</b>（6989・80点）<br><small>・TOB・MBO・買収が決定：（訂正）「株式会社BCJ-116による当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一部訂正について（TDnet 2026-11-20）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.36%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>プロレド・パートナーズ</b>（7034・80点）<br><small>・売買代金が少なすぎます（1日平均 約8百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ</b>（7133・80点）<br><small>・TOB・MBO・買収が決定：株式会社JG44による当社株券等に対する公開買付けの結果並びに親会社及び主要株主である筆頭株主並びに主要株主の異動に関するお知らせ（TDnet 2026-11-11）</small><br><small>・売買代金が少なすぎます（1日平均 約28百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>あんしん保証</b>（7183・80点）<br><small>・TOB・MBO・買収が決定：公開買付けの結果並びに親会社、その他の関係会社、主要株主及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-07-03）</small><br><small>・最後の取引が10/08で止まっています（上場廃止・取引停止の可能性）</small><br></li><li><b>桜井製作所</b>（7255・80点）<br><small>・上場廃止が決定：当社株式の上場廃止の決定及び整理銘柄の指定に関するお知らせ（TDnet 2026-04-15）</small><br><small>・直近の株価がありません（上場廃止・取引停止の可能性）</small><br></li><li><b>アルビス</b>（7475・80点）<br><small>・TOB・MBO・買収が決定：株式会社ライフコーポレーションによる当社株式に対する公開買付けの結果並びに親会社、主要株主及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-11-11）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 1.87%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>日新商事</b>（7490・80点）<br><small>・TOB・MBO・買収が決定：株式会社EDIANDによる当社株式に対する公開買付けの結果並びに親会社及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-06-23）</small><br><small>・最後の取引が10/08で止まっています（上場廃止・取引停止の可能性）</small><br></li><li><b>ワタミ</b>（7522・80点）<br><small>・TOB・MBO・買収が決定：株式会社Wisdomによるワタミ株式会社（証券コード：7522）の株式に対する公開買付けの開始に関するお知らせ（TDnet 2026-11-13）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.16%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>アールビバン</b>（7523・80点）<br><small>・TOB・MBO・買収が決定：株式会社Orsayによる当社株式に対する公開買付けの結果並びに親会社、主要株主及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-08-26）</small><br><small>・最後の取引が11/12で止まっています（上場廃止・取引停止の可能性）</small><br></li><li><b>クボテック</b>（7709・80点）<br><small>・上場廃止が決定：当社株式の上場廃止の決定及び整理銘柄への指定に関するお知らせ（TDnet 2026-04-22）</small><br><small>・直近の株価がありません（上場廃止・取引停止の可能性）</small><br></li><li><b>シード</b>（7743・80点）<br><small>・TOB・MBO・買収が決定：ラックスシェア・プレシジョン・ケイマン・リミテッドによる当社株式に対する公開買付けの結果並びに主要株主及びその他の関係会社の異動に関するお知らせ（TDnet 2026-10-14）</small><br><small>・売買代金が少なすぎます（1日平均 約30百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>カワセコンピュータサプライ</b>（7851・80点）<br><small>・上場廃止が決定：当社株式の上場廃止の決定及び整理銘柄の指定に関するお知らせ（TDnet 2026-05-13）</small><br><small>・直近の株価がありません（上場廃止・取引停止の可能性）</small><br></li><li><b>光・彩</b>（7878・80点）<br><small>・上場廃止が決定：東京証券取引所への上場廃止申請書の提出およびそれに伴う当社株式の上場廃止の決定並びに整理銘柄の指定に関するお知らせ（TDnet 2026-10-30）</small><br><small>・売買代金が少なすぎます（1日平均 約21百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ヤマト　モビリティ　＆　Ｍｆｇ．</b>（7886・80点）<br><small>・売買代金が少なすぎます（1日平均 約5百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>光陽社</b>（7946・80点）<br><small>・上場廃止が決定：東京証券取引所における当社株式の上場廃止の決定及び整理銘柄の指定に関するお知らせ（TDnet 2026-04-15）</small><br><small>・TOB・MBO・買収が決定：主要株主である筆頭株主の異動（予定）並びに公開買付けに準ずる行為として政令で定める買い集め行為に関するお知らせ（TDnet 2025-02-21）</small><br><small>・直近の株価がありません（上場廃止・取引停止の可能性）</small><br></li><li><b>ネポン</b>（7985・80点）<br><small>・上場廃止が決定：東京証券取引所における当社株式の上場廃止の決定及び整理銘柄の指定に関するお知らせ（TDnet 2026-04-15）</small><br><small>・直近の株価がありません（上場廃止・取引停止の可能性）</small><br></li><li><b>新光商事</b>（8141・80点）<br><small>・TOB・MBO・買収が決定：加賀電子株式会社による当社株式に対する公開買付けの結果並びに親会社及び主要株主である筆頭株主の異動に関するお知らせ（TDnet 2026-08-04）</small><br><small>・最後の取引が10/28で止まっています（上場廃止・取引停止の可能性）</small><br></li><li><b>さいか屋</b>（8254・80点）<br><small>・TOB・MBO・買収が決定：株式会社AFC-HDアムスライフサイエンスによる株式会社さいか屋の完全子会社化に関する株式交換契約締結のお知らせ（TDnet 2026-10-16）</small><br><small>・上場廃止が決定：当社株式の上場廃止の決定及び整理銘柄への指定に関するお知らせ（TDnet 2026-09-16）</small><br><small>・売買代金が少なすぎます（1日平均 約7百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>アドバンスクリエイト</b>（8798・80点）<br><small>・売買代金が少なすぎます（1日平均 約5百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>レオパレス２１</b>（8848・80点）<br><small>・TOB・MBO・買収が決定：当社の株券等に対する公開買付けの結果並びに親会社等の異動に関するお知らせ並びに特定子会社の異動を伴う株式譲渡に関するお知らせの訂正（TDnet 2026-10-31）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.2%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>ＮＳユナイテッド海運</b>（9110・80点）<br><small>・TOB・MBO・買収が決定：郵船、ＮＳユナイテッド海運にＴＯＢ 12月1日から（Googleニュース 2026-11-30）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.47%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>サンウェルズ</b>（9229・80点）<br><small>・売買代金が少なすぎます（1日平均 約19百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>昭文社ホールディングス</b>（9475・80点）<br><small>・TOB・MBO・買収が決定：ＭＢＯの実施及び応募の推奨のお知らせ（TDnet 2026-11-06）</small><br><small>・株価がほとんど動いていません（直近10日の値幅 0.27%）。TOB価格への張り付き等の可能性があります</small><br></li><li><b>両毛システムズ</b>（9691・80点）<br><small>・TOB・MBO・買収が決定：支配株主である株式会社ミツバ及び中部電力株式会社による当社株式に対する公開買付けの結果並びに主要株主の異動に関するお知らせ（TDnet 2026-07-09）</small><br><small>・最後の取引が10/08で止まっています（上場廃止・取引停止の可能性）</small><br></li><li><b>ホットランドホールディングス</b>（3196・58点）<br><small>・TOB・MBO・買収が決定：当社子会社株式の取得（完全子会社化）及び吸収合併（簡易合併）に関するお知らせ（TDnet 2017-10-11）</small><br></li><li><b>プレイド</b>（4165・58点）<br><small>・TOB・MBO・買収が決定：（訂正）「アジト株式会社の株式追加取得による完全子会社化のお知らせ」の一部訂正について（TDnet 2025-04-03）</small><br></li><li><b>Ｓｈａｒｉｎｇ　Ｉｎｎｏｖａｔｉｏｎｓ</b>（4178・71点）<br><small>・TOB・MBO・買収が決定：株式会社Orchestra Holdingsによる株式会社Sharing Innovationsの完全子会社化に関する株式交換契約締結（簡易株式交換）のお知らせ（TDnet 2026-08-25）</small><br><small>・最後の取引が11/25で止まっています（上場廃止・取引停止の可能性）</small><br></li><li><b>ａｂｃ</b>（8783・53点）<br><small>・TOB・MBO・買収が決定：（開示事項の経過）簡易株式交換による株式会社ボンドの完全子会社化完了に関するお知らせ（TDnet 2026-06-12）</small><br><small>・売買代金が少なすぎます（1日平均 約12百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>安楽亭</b>（7562・50点）<br><small>・売買代金が少なすぎます（1日平均 約9百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ニチリン</b>（5184・54点）<br><small>・TOB・MBO・買収が決定：スペイン子会社の完全子会社化についてのお知らせ（TDnet 2018-08-09）</small><br></li><li><b>シンカ</b>（149A・45点）<br><small>・売買代金が少なすぎます（1日平均 約4百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ファーストアカウンティング</b>（5588・45点）<br><small>・TOB・MBO・買収が決定：公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ（TDnet 2024-12-05）</small><br><small>・売買代金が少なすぎます（1日平均 約31百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>メディアドゥ</b>（3678・54点）<br><small>・TOB・MBO・買収が決定：株式会社エブリスタの株式の追加取得による完全子会社化に関するお知らせ（TDnet 2022-03-24）</small><br></li><li><b>大崎電気工業</b>（6644・54点）<br><small>・TOB・MBO・買収が決定：大崎エンジニアリング株式会社株券等（証券コード：6259）に対する公開買付けの結果に関するお知らせ（TDnet 2016-06-23）</small><br></li><li><b>ＡＤＥＫＡ</b>（4401・46点）<br><small>・TOB・MBO・買収が決定：（訂正）「簡易株式交換による株式会社ヨンゴーの完全子会社化に関するお知らせ」の一部訂正について（TDnet 2023-04-20）</small><br></li><li><b>ＡＩストーム</b>（3719・52点）<br><small>・TOB・MBO・買収が決定：ビーエムアイ ホスピタリティ サービシス リミテッドによる当社株券に対する公開買付けの結果に関するお知らせ（TDnet 2019-04-16）</small><br></li><li><b>コロンビア・ワークス</b>（146A・45点）<br><small>・TOB・MBO・買収が決定：公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ（TDnet 2026-02-12）</small><br></li><li><b>Ｊ．フロント　リテイリング</b>（3086・45点）<br><small>・TOB・MBO・買収が決定：株式会社パルコ株式（証券コード8251）に係る株式売渡請求に関するお知らせ（TDnet 2020-02-27）</small><br></li><li><b>インフォネット</b>（4444・45点）<br><small>・TOB・MBO・買収が決定：株式交換による株式会社アクティブリテックの完全子会社化完了に関するお知らせ（TDnet 2026-07-01）</small><br><small>・売買代金が少なすぎます（1日平均 約2百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>池上通信機</b>（6771・45点）<br><small>・売買代金が少なすぎます（1日平均 約9百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ピープル</b>（7865・44点）<br><small>・売買代金が少なすぎます（1日平均 約10百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ニデック</b>（6594・48点）<br><small>・TOB・MBO・買収が決定：株式会社牧野フライス製作所（証券コード：6135）に対する公開買付けの撤回に関するお知らせ（TDnet 2025-05-08）</small><br></li><li><b>テレビ朝日ホールディングス</b>（9409・46点）<br><small>・TOB・MBO・買収が決定：株式会社テレビ朝日および株式会社ビーエス朝日の認定放送持株会社体制への移行に係る吸収分割契約および株式交換契約の締結に関するお知らせ（TDnet 2013-10-31）</small><br></li><li><b>ウェルネット</b>（2428・31点）<br><small>・TOB・MBO・買収が決定：Oakキャピタル株式会社による当社連結子会社（株式会社ナノ・メディア）の完全子会社化に関する株式交換契約締結のお知らせ（TDnet 2013-02-08）</small><br></li><li><b>ＥＮＥＯＳホールディングス</b>（5020・31点）<br><small>・TOB・MBO・買収が決定：当社子会社（ロードマップ・ホールディングス株式会社）の株式追加取得による株式会社NIPPO の完全子会社化に関するお知らせ（TDnet 2026-10-23）</small><br></li><li><b>オープングループ</b>（6572・38点）<br><small>・TOB・MBO・買収が決定：主要株主の異動（予定）およびオープングループ株式会社（証券コード：6572）に対する公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ（TDnet 2026-11-24）</small><br><small>・売買代金が少なすぎます（1日平均 約35百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>トクヤマ</b>（4043・30点）<br><small>・TOB・MBO・買収が決定：株式交換による1株に満たない端数の処理に伴う自己株式の買取りに関するお知らせ（TDnet 2021-02-25）</small><br></li><li><b>エルテス</b>（3967・28点）<br><small>・TOB・MBO・買収が決定：グループ組織再編（当社連結子会社からの吸収分割及び連結子会社間の株式交換）に関するお知らせ（TDnet 2023-10-19）</small><br><small>・売買代金が少なすぎます（1日平均 約26百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>プロディライト</b>（5580・24点）<br><small>・売買代金が少なすぎます（1日平均 約2百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ＦＰパートナー</b>（7388・38点）<br><small>・TOB・MBO・買収が決定：株式会社ＦＰパートナー（証券コード7388）に対する公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ（TDnet 2026-07-15）</small><br></li><li><b>幼児活動研究会</b>（2152・38点）<br><small>・売買代金が少なすぎます（1日平均 約2百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ミンカブ・ジ・インフォノイド</b>（4436・38点）<br><small>・TOB・MBO・買収が決定：公開買付けに準ずる行為として政令で定める買い集め行為に関するお知らせ（TDnet 2026-09-17）</small><br><small>・売買代金が少なすぎます（1日平均 約39百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>日産証券グループ</b>（8705・38点）<br><small>・TOB・MBO・買収が決定：（経過開示）当社と日産証券株式会社との株式交換による経営統合及び株式交換契約の締結並びに商号変更、定款の一部変更及び親会社の異動に関するお知らせ（TDnet 2020-06-08）</small><br><small>・売買代金が少なすぎます（1日平均 約16百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>京王電鉄</b>（9008・31点）<br><small>・TOB・MBO・買収が決定：株式会社サンウッド株券等（証券コード：8903）に対する公開買付けの結果及び子会社の異動に関するお知らせ（TDnet 2023-12-20）</small><br></li><li><b>サイバーステップホールディングス</b>（3810・36点）<br><small>・TOB・MBO・買収が決定：(開示事項の経過)株式会社３rdの株式取得(完全子会社化)完了に関するお知らせ（TDnet 2026-01-14）</small><br></li><li><b>チェンジホールディングス</b>（3962・36点）<br><small>・TOB・MBO・買収が決定：株式会社fundbookの株式の取得（完全子会社化）並びに特殊当座借越契約の締結及び資金借入に関するお知らせ（TDnet 2024-12-17）</small><br></li><li><b>東陽倉庫</b>（9306・36点）<br><small>・売買代金が少なすぎます（1日平均 約12百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ネットイヤーグループ</b>（3622・21点）<br><small>・TOB・MBO・買収が決定：当社普通株式に対する公開買付けの結果並びに親会社、主要株主である筆頭株主及びその他の関係会社の異動に関するお知らせ（TDnet 2019-03-07）</small><br><small>・売買代金が少なすぎます（1日平均 約3百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>スカイマーク</b>（9204・21点）<br><small>・TOB・MBO・買収が決定：公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ（TDnet 2025-01-10）</small><br><small>・法的整理（破産・再生・更生）に入った：民事再生手続開始決定に関するお知らせ（TDnet 2015-02-04）</small><br></li><li><b>ＯＤＫソリューションズ</b>（3839・34点）<br><small>・売買代金が少なすぎます（1日平均 約2百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>共英製鋼</b>（5440・34点）<br><small>・TOB・MBO・買収が決定：（開示事項の経過）連結子会社の再編（株式交換及び会社分割）に関するお知らせ（TDnet 2020-10-30）</small><br></li><li><b>グローバルダイニング</b>（7625・31点）<br><small>・売買代金が少なすぎます（1日平均 約2百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>関通ホールディングス</b>（9326・24点）<br><small>・TOB・MBO・買収が決定：主要株主及び親会社以外の支配株主の異動（予定）、並びに公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ（TDnet 2024-01-22）</small><br><small>・売買代金が少なすぎます（1日平均 約6百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ハピネス・アンド・ディ</b>（3174・33点）<br><small>・売買代金が少なすぎます（1日平均 約5百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>東洋埠頭</b>（9351・28点）<br><small>・TOB・MBO・買収が決定：公開買付けに対する応募および投資有価証券売却益の計上（見込み）に関するお知らせ（TDnet 2011-10-12）</small><br><small>・売買代金が少なすぎます（1日平均 約9百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>富士ユナイトホールディングス</b>（416A・31点）<br><small>・売買代金が少なすぎます（1日平均 約43百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ＰＬＡＮＴ</b>（7646・31点）<br><small>・TOB・MBO・買収が決定：株式会社ＰＬＡＮＴ（証券コード7646）に対する公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ（TDnet 2026-01-28）</small><br><small>・売買代金が少なすぎます（1日平均 約7百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ＥｄｕＬａｂ</b>（4427・26点）<br><small>・TOB・MBO・買収が決定：公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ（TDnet 2022-07-29）</small><br><small>・売買代金が少なすぎます（1日平均 約3百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>ツカモトコーポレーション</b>（8025・26点）<br><small>・売買代金が少なすぎます（1日平均 約3百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>日本たばこ産業</b>（2914・30点）<br><small>・TOB・MBO・買収が決定：米国「Vector Group Ltd.」株式に対する公開買付けの結果及び子会社の異動に関するお知らせ（TDnet 2024-10-08）</small><br></li><li><b>ＧＲＣＳ</b>（9250・24点）<br><small>・TOB・MBO・買収が決定：連結子会社株式の追加取得による完全子会社化に関するお知らせ（TDnet 2023-12-14）</small><br><small>・売買代金が少なすぎます（1日平均 約18百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>エア・ウォーター</b>（4088・27点）<br><small>・TOB・MBO・買収が決定：株式会社歯愛メディカル普通株式(証券コード：3540)に対する公開買付けの結果及び子会社の異動に関するお知らせ（TDnet 2025-10-07）</small><br></li><li><b>ハチバン</b>（9950・22点）<br><small>・売買代金が少なすぎます（1日平均 約5百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>京成電鉄</b>（9009・22点）<br><small>・TOB・MBO・買収が決定：株式交換による１株に満たない端数の処理に伴う自己株式の買取りに関するお知らせ（TDnet 2024-09-25）</small><br></li><li><b>大成建設</b>（1801・25点）<br><small>・TOB・MBO・買収が決定：東洋建設株式会社（証券コード：1890）に対する公開買付けの結果及び子会社の異動（特定子会社の異動）に関するお知らせ（TDnet 2025-09-25）</small><br></li><li><b>くふうカンパニーホールディングス</b>（4376・24点）<br><small>・TOB・MBO・買収が決定：(株)くふうカンパニーの完全子会社である(株)くふう住まいによるハイアス・アンド・カンパニー(株)の完全子会社化に関する株式交換契約締結のお知らせ（TDnet 2023-11-14）</small><br><small>・売買代金が少なすぎます（1日平均 約11百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>手間いらず</b>（2477・22点）<br><small>・TOB・MBO・買収が決定：（変更）親会社以外の支配株主及び主要株主である筆頭株主の異動並びに当社株式の公開買付けに準ずる行為として政令で定める買集め行為に関するお知らせ（TDnet 2023-09-04）</small><br></li><li><b>ＳＥホールディングス・アンド・インキュベーションズ</b>（9478・22点）<br><small>・TOB・MBO・買収が決定：特定子会社の異動を伴う子会社株式の公開買付け応募の結果及び特別利益計上に関するお知らせ（TDnet 2015-12-09）</small><br><small>・売買代金が少なすぎます（1日平均 約13百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>デイトナ</b>（7228・20点）<br><small>・TOB・MBO・買収が決定：簡易株式交換による株式会社ダートフリークの完全子会社化完了のお知らせ（TDnet 2017-10-03）</small><br><small>・売買代金が少なすぎます（1日平均 約25百万円）。信用売りの約定や買い戻しが難しい銘柄です</small><br></li><li><b>アクリート</b>（4395・65点）<br><small>・売上高が小さすぎます（約88億円。基準は100億円以上）：規模の小さい会社は、少数の個人による相場操縦・インサイダー的な値動きが混ざりやすいため除外（Yahoo Finance ）</small><br></li><li><b>グッドコムアセット</b>（3475・50点）<br><small>・時価総額が小さすぎます（約255億円。基準は300億円以上）：規模の小さい会社は、少数の個人による相場操縦・インサイダー的な値動きが混ざりやすいため除外（Yahoo Finance ）</small><br></li><li><b>インフキュリオン</b>（438A・45点）<br><small>・売上高が小さすぎます（約95億円。基準は100億円以上）：規模の小さい会社は、少数の個人による相場操縦・インサイダー的な値動きが混ざりやすいため除外（Yahoo Finance ）</small><br></li><li><b>日本エム・ディ・エム</b>（7600・48点）<br><small>・時価総額が小さすぎます（約69億円。基準は300億円以上）：規模の小さい会社は、少数の個人による相場操縦・インサイダー的な値動きが混ざりやすいため除外（Yahoo Finance ）</small><br></li><li><b>ラクーンホールディングス</b>（3031・28点）<br><small>・売上高が小さすぎます（約66億円。基準は100億円以上）：規模の小さい会社は、少数の個人による相場操縦・インサイダー的な値動きが混ざりやすいため除外（Yahoo Finance ）</small><br></li><li><b>ＪＵＫＩ</b>（6440・43点）<br><small>・時価総額が小さすぎます（約179億円。基準は300億円以上）：規模の小さい会社は、少数の個人による相場操縦・インサイダー的な値動きが混ざりやすいため除外（Yahoo Finance ）</small><br></li><li><b>ケンコーマヨネーズ</b>（2915・21点）<br><small>・時価総額が小さすぎます（約295億円。基準は300億円以上）：規模の小さい会社は、少数の個人による相場操縦・インサイダー的な値動きが混ざりやすいため除外（Yahoo Finance ）</small><br></li><li><b>ヌーラボ</b>（5033・22点）<br><small>・売上高が小さすぎます（約44億円。基準は100億円以上）：規模の小さい会社は、少数の個人による相場操縦・インサイダー的な値動きが混ざりやすいため除外（Yahoo Finance ）</small><br></li><li><b>Ｓｃｈｏｏ</b>（264A・20点）<br><small>・売上高が小さすぎます（約34億円。基準は100億円以上）：規模の小さい会社は、少数の個人による相場操縦・インサイダー的な値動きが混ざりやすいため除外（Yahoo Finance ）</small><br></li>
       </ul>
     </details>
   </section>
@@ -168,7 +265,7 @@
   <section class="card">
     <h2>情報源と取得状況</h2>
     <ul class="neg-src">
-      <li><b>TDnet（適時開示）</b>　✅ 取得　12件<br><small>デモ</small></li><li><b>Googleニュース（検索RSS）</b>　✅ 取得　3件<br><small>デモ</small></li><li><b>Yahoo!ニュース（公式RSS・経済）</b>　✅ 取得　1件<br><small>デモ</small></li><li><b>X（旧Twitter）</b>　⚠️ 未取得　0件<br><small>未対応</small></li>
+      <li><b>TDnet（適時開示）</b>　✅ 取得　2526件<br><small>12日分を取得</small></li><li><b>JPX公式 監理・整理銘柄一覧</b>　✅ 取得　148件<br><small>公式一覧に載っている銘柄</small></li><li><b>財務データ（Yahoo Finance）</b>　✅ 取得　1件<br><small>取得済みの銘柄の営業利益から判定（未取得の銘柄は対象外）</small></li><li><b>Googleニュース（検索RSS）</b>　✅ 取得　889件<br><small>横断検索 8/10件・個別検索 29/30件が成功</small></li><li><b>Yahoo!ニュース（公式RSS・経済）</b>　✅ 取得　8件<br><small>1/1フィード</small></li><li><b>X（旧Twitter）</b>　⚠️ 未取得　0件<br><small>未対応</small></li><li><b>JPX 制度信用・貸借銘柄一覧</b>　✅ 取得　4246件<br><small>貸借銘柄数（毎月第1営業日更新のExcel）</small></li><li><b>JPX 信用取引規制（規制中銘柄）</b>　✅ 取得　0件<br><small>増担保などの規制中銘柄</small></li><li><b>日本証券金融 銘柄別制限措置</b>　✅ 取得　0件<br><small>貸借取引の停止・注意喚起（ページ形式が未確認のため参考）</small></li>
       <li class="dim"><b>X（旧Twitter）</b>　— 未対応<br><small>無料で安定して使える取得手段が無いため未対応です</small></li><li class="dim"><b>各社のIR情報ページ</b>　— 未対応<br><small>会社ごとに形式が違うため個別取得はしていません（法定開示はTDnetで確認しています）</small></li>
     </ul>
   </section>
