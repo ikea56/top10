@@ -428,3 +428,4 @@ article.negcard[hidden]{display:none}
 .neg-note2{background:var(--card,transparent);border:1px solid var(--line,#ccc)}.neg-ex{padding-left:1.1em;font-size:.88rem}.neg-ex li{margin:.5em 0}
 .ntag.new{background:var(--red-bg);color:var(--red);border-color:var(--red)}.neg-short{margin:.4em 0;font-size:.88rem}.neg-short.ok b{color:var(--green)}.neg-short.ok_warn b,.neg-short.unknown b{color:var(--yellow)}.neg-stats{font-size:.8rem;color:var(--muted,#777)}
 .neg-trend{margin:.5em 0;padding:.4em .6em;border:1px dashed var(--line,#ccc);border-radius:10px}.neg-trend .spark{width:100%;height:64px;display:block;color:var(--text)}.neg-trend .neg{color:var(--red);font-weight:700}.neg-trend .pos{color:var(--green);font-weight:700}.neg-trend-h{font-size:.85rem}
+.icon-btn.refresh{width:auto;padding:.4em 1em;font-size:.9rem;border-radius:999px}.refresh-msg{font-size:.82rem;margin-left:.5em}

@@ -21,11 +21,13 @@
     </div>
     <p class="meta"><span>最終更新：{{ generated }}</span><span>直近{{ days }}日のイベント</span></p>
     <p class="meta"><a class="back" href="../index.html">← 株ランキングに戻る</a></p>
+    <p class="meta"><button id="refreshBtn" class="icon-btn refresh" type="button" data-endpoint="{{ endpoint }}">🔄 今すぐ更新</button> <span id="refreshMsg" class="refresh-msg" role="status"></span></p>
   </div>
 </header>
 
 <main class="wrap">
   <div class="banner danger" id="staleWarn" data-gen="{{ generated_iso }}" hidden></div>
+  <noscript><div class="banner warn">JavaScriptが無効のため、更新ボタンは使えません。</div></noscript>
   {% if demo %}<div class="banner warn">⚠️ <b>デモ表示です。</b>架空の会社・架空のニュースです。</div>{% endif %}
   <div class="banner neg-note"><b>このページは「信用リスクの監視」用です。空売りの推奨ではありません。</b>
     点数は売買の指示ではなく、<b>原文を確認する優先度</b>です。ニュースには誤報・古い情報・同名他社の混同が含まれることがあります。最終判断はご自身で。</div>
@@ -116,7 +118,30 @@
 <script>
 (function(){var el=document.getElementById('staleWarn');if(!el)return;var g=new Date(el.getAttribute('data-gen'));if(isNaN(g))return;
   var h=(Date.now()-g.getTime())/3600000;
-  if(h>=30){el.innerHTML='⚠️ <b>このページの更新が止まっています。</b>最終更新は '+Math.floor(h/24)+'日'+Math.floor(h%24)+'時間前です。GitHubの Actions で negative-watch が動いているか確認してください（Run workflow で手動更新できます）。';el.hidden=false;}})();
+  if(h>=30){el.innerHTML='⚠️ <b>このページの更新が止まっています。</b>最終更新は '+Math.floor(h/24)+'日'+Math.floor(h%24)+'時間前です。上の「🔄 今すぐ更新」ボタンで手動更新できます。';el.hidden=false;}})();
+(function(){
+  var rb=document.getElementById('refreshBtn'),msg=document.getElementById('refreshMsg'),gen=document.getElementById('staleWarn').getAttribute('data-gen');
+  var OLD='Apps Scriptのコードが古いようです（Code.gs を版5に更新してください）。';
+  var ERR={rate_limited:'直前に更新を依頼済みです。数分お待ちのうえ、ページを再読み込みしてください。',not_configured_github:'Apps Script側にGitHubトークン（GITHUB_TOKEN・GITHUB_REPO）が未設定です。',bad_action:OLD,bad_target:OLD,not_configured:OLD,unauthorized:OLD};
+  function say(t){msg.textContent=t;}
+  function poll(n){
+    if(n>32){rb.disabled=false;say('まだ更新が見つかりません。数分後にページを再読み込みしてください（GitHubの Actions の negative-watch もご確認ください）。');return;}
+    setTimeout(function(){fetch('../negative.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
+      if(d.generated_at&&new Date(d.generated_at).getTime()>new Date(gen).getTime()){say('更新できました。表示を切り替えます…');setTimeout(function(){location.reload();},800);}
+      else{say('更新中です…（'+(n*15)+'秒経過。通常は2〜5分かかります）');poll(n+1);}
+    }).catch(function(){poll(n+1);});},15000);
+  }
+  rb.addEventListener('click',function(){
+    var ep=rb.getAttribute('data-endpoint');
+    if(!ep){say('更新先（config.yml の holdings.endpoint）が未設定です。');return;}
+    rb.disabled=true;say('更新を依頼しています…');
+    fetch(ep,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'refresh',target:'negative'})})
+      .then(function(r){return r.json();}).then(function(d){
+        if(d&&d.ok){say('更新を依頼しました。完了まで2〜5分ほどお待ちください…');poll(1);}
+        else{rb.disabled=false;var e=d&&d.error;say(ERR[e]||('更新を依頼できませんでした（'+(e||'不明')+'）。'));}
+      }).catch(function(){rb.disabled=false;say('通信に失敗しました。時間をおいて、もう一度お試しください。');});
+  });
+})();
 var btn=document.getElementById('themeBtn');
 function isDark(){var t=document.documentElement.getAttribute('data-theme');if(t)return t==='dark';return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;}
 btn.addEventListener('click',function(){var n=isDark()?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('theme',n);}catch(e){}});

@@ -1067,7 +1067,7 @@ def page_context(rows: list[dict[str, Any]], status: list[dict[str, Any]], now: 
             "generated": f"{now:%Y-%m-%d %H:%M}", "generated_iso": now.isoformat(), "days": n["days"], "min_score": n["min_score"], "demo": demo,
             "points": {LABELS[k]: v for k, v in n["points"].items() if k not in ("going_concern",)} | {"継続赤字（継続企業の前提）": n["points"]["going_concern"]},
             "bands_cfg": n["bands"], "rel": n["reliability"], "rec": n["recency"], "corr": n["corroboration"], "sev": n["severe_words"],
-            "all_failed": not any(s["ok"] for s in status), "excluded": excluded or [], "check": check or {}, "fresh": n["fresh"]}
+            "all_failed": not any(s["ok"] for s in status), "excluded": excluded or [], "check": check or {}, "fresh": n["fresh"], "endpoint": cfg["holdings"].get("endpoint", "")}
 
 
 def write_page(ctx: dict[str, Any], out_dir: Path) -> Path:

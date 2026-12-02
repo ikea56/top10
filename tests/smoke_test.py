@@ -952,6 +952,7 @@ def test_negative():
         ctx = N.page_context(rows, [{"name": "TDnet", "ok": True, "n": 1, "note": ""}], datetime(2026, 11, 24, 12, 0, tzinfo=JST), cfg)
         page = N.write_page(ctx, Path(td_) / "docs" / "negative").read_text(encoding="utf-8")
         assert "空売りの推奨ではありません" in page and "架空製作所" in page and "X（旧Twitter）" in page
+        assert 'id="refreshBtn"' in page and "action:'refresh'" in page and cfg["holdings"]["endpoint"] in page and "<noscript>" in page, "今すぐ更新ボタン"
     assert "売り" not in "".join(N.summarize("架空製作所", res["9001"]["parts"])), "要約に売買の推奨表現を入れない"
     # 取引できない銘柄の除外（TOB決定・上場廃止決定・法的整理・取引停止）
     U = lambda *ts: [r["reason"] for r in N.untradable_reasons("9001", [(t, ago(5), "TDnet") for t in ts])]      # noqa: E731
