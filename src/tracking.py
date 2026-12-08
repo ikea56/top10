@@ -30,7 +30,7 @@ DEFAULTS: dict[str, Any] = {"ret": None, "bench": None, "excess": None, "max_ret
 
 
 # ---------------------------------------------------------------- 履歴の読み込み
-def scan_history(hist_dir: Path, top_n: int, reentry_gap: int) -> tuple[list[dict], dict[str, dict[str, int]], str | None]:
+def scan_history(hist_dir: Path, top_n: int, reentry_gap: int, min_main: float = 0) -> tuple[list[dict], dict[str, dict[str, int]], str | None]:
     """履歴（data/history）から、掲載の一覧・日ごとの順位・最新の記録日を作る。"""
     recs = []
     for fp in sorted(hist_dir.glob("*.json")):
@@ -50,6 +50,8 @@ def scan_history(hist_dir: Path, top_n: int, reentry_gap: int) -> tuple[list[dic
         ranks[d] = rk
         for p in rec.get("picks", []):
             if p["rank"] > top_n:
+                continue
+            if min_main and (p.get("main") is None or float(p["main"]) < min_main):      # 総合点が基準未満（または不明）は追跡しない
                 continue
             code = p["code"]
             if code not in last_idx or i - last_idx[code] > reentry_gap:
@@ -131,7 +133,7 @@ def _f(v: Any) -> float | None:
 def build(panel: dict[str, pd.DataFrame], bench_topix: pd.DataFrame, hist_dir: Path, ledger_path: Path, cfg: Config) -> dict[str, Any]:
     """履歴から掲載を洗い出し、価格から推移を計算し、台帳に保存する。"""
     tc = cfg["tracking"]
-    entries, ranks, last_date = scan_history(hist_dir, int(cfg["top_n"]), int(tc["reentry_gap"]))
+    entries, ranks, last_date = scan_history(hist_dir, int(cfg["top_n"]), int(tc["reentry_gap"]), float(tc.get("min_main", 0)))
     try:
         ledger = json.loads(ledger_path.read_text(encoding="utf-8")) if ledger_path.exists() else {}
     except (OSError, ValueError) as e:

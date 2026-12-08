@@ -1200,6 +1200,10 @@ def test_tracking():
         tmp = Path(td)
         panel, topix, hist, idx = _tracking_fixture(tmp)
         c = {**cfg, "tracking": {**cfg["tracking"], "max_days": 20}}
+        e_all, _, _ = TR.scan_history(hist, int(cfg["top_n"]), 10, 0)
+        e_72, _, _ = TR.scan_history(hist, int(cfg["top_n"]), 10, 72)
+        assert any(e["main"] < 72 for e in e_all) and e_72 and all(e["main"] >= 72 for e in e_72) and len(e_72) < len(e_all), "総合点が基準未満の銘柄は追跡しない"
+        assert cfg["tracking"]["min_main"] == 70
         led = tmp / "ledger.json"
         res = TR.build(panel, topix, hist, led, c)
         ents = {(e["code"], e["date"]): e for e in res["entries"]}
