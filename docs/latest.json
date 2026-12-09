@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T15:44+09:00",
- "data_date": "2026-12-08",
+ "generated_at": "2026-12-10T06:49+09:00",
+ "data_date": "2026-12-09",
  "demo": false,
  "stance": {
   "key": "defense",
@@ -9,39 +9,39 @@
  "picks": [
   {
    "rank": 1,
-   "code": "7970",
-   "name": "信越ポリマー",
-   "main": 74.5,
-   "pb_total": 65.8,
+   "code": "9962",
+   "name": "ミスミグループ本社",
+   "main": 78.2,
+   "pb_total": 70.5,
    "td_score": 8,
    "penalty": 0,
    "parts": {
     "trend": [
-     13.1,
+     14.8,
      15
     ],
     "drawdown": [
-     15.3,
+     15.9,
      16
     ],
     "ma50": [
-     7.1,
+     7.9,
      8
     ],
     "volume": [
-     5.0,
+     4.2,
      5
     ],
     "strength": [
-     7.8,
+     12.0,
      12
     ],
     "hold": [
-     1.5,
+     0.7,
      6
     ],
     "quality": [
-     28.0,
+     27.0,
      28
     ],
     "market": [
@@ -50,35 +50,32 @@
     ]
    },
    "label": "押し目良好",
-   "close": 2327.0,
+   "close": 3837.0,
    "strengths": [
     {
      "label": "最高益更新（今期予想EPSが過去最高）",
      "src": "予想"
     },
     {
-     "label": "上方修正（TDnet 10/26）",
+     "label": "上方修正（TDnet 10/30）",
      "src": "TDnet"
     },
     {
-     "label": "増配（TDnet 10/26）",
+     "label": "増配（TDnet 10/30）",
      "src": "TDnet"
     },
     {
-     "label": "10年連続増配",
+     "label": "自社株買いを実施（時価総額の2.6%）",
      "src": "実績"
-    },
-    {
-     "label": "自社株買い（時価総額の0.5%）（TDnet 10/26）",
-     "src": "TDnet"
     }
    ],
    "status": [
     "長期上昇トレンド（50日線＞200日線）",
-    "高値から-9%（52週高値比）",
-    "50日線付近（乖離-2.1%）",
-    "出来高縮小（直近10日が50日平均の0.54倍）",
-    "相対力が強い（直近60日でTOPIXを+11.0%上回る）"
+    "高値から-10%（52週高値比）",
+    "50日線付近（乖離-0.3%）",
+    "出来高縮小（直近10日が50日平均の0.78倍）",
+    "相対力が強い（直近60日でTOPIXを+13.2%上回る）",
+    "短期の下げ止まり（株価が5日線の上）"
    ],
    "cautions": [
     {
@@ -90,22 +87,22 @@
      "level": "low"
     }
    ],
-   "explain": "高値から-9%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正・増配など業績・株主還元も良好。長期の上昇トレンドは継続。",
+   "explain": "高値から-10%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正・増配など業績・株主還元も良好。長期の上昇トレンドは継続。",
    "legacy": {
-    "rank": 6,
-    "total": 41,
-    "base": 19,
-    "events_pts": 22,
-    "expected": 36.6,
+    "rank": 1,
+    "total": 58,
+    "base": 42,
+    "events_pts": 16,
+    "expected": 60.9,
     "win_rate": 0.5246534559246688,
     "win_known": true,
-    "liq": 0.85,
+    "liq": 1.0,
     "trend": [
-     0,
+     19,
      50
     ],
     "demand": [
-     0,
+     4,
      25
     ],
     "earnings": [
@@ -118,44 +115,21 @@
     ]
    },
    "rank_change": {
-    "kind": "up",
-    "prev": 4,
-    "delta": 3,
-    "main_delta": 3.799999999999997
+    "kind": "new",
+    "prev": null,
+    "delta": null,
+    "main_delta": null
    },
-   "main_base": 74.2,
-   "lead": {
-    "key": "chemical",
-    "group": "化学",
-    "score": 0.6,
-    "items": [
-     {
-      "label": "S&P500",
-      "mark": "✅",
-      "state": "good",
-      "text": "S&P500上昇（+0.5%）"
-     },
-     {
-      "label": "WTI原油",
-      "mark": "➖",
-      "state": "flat",
-      "text": "WTI原油横ばい（-0.3%）"
-     }
-    ],
-    "verdict": "flat",
-    "headline": "化学への影響は小さめ",
-    "icon": "🟡",
-    "available": 2,
-    "total": 2
-   },
-   "lead_pts": 0.3
+   "main_base": 78.2,
+   "lead": null,
+   "lead_pts": 0.0
   },
   {
    "rank": 2,
    "code": "4220",
    "name": "リケンテクノス",
-   "main": 73.4,
-   "pb_total": 66.9,
+   "main": 77.9,
+   "pb_total": 71.7,
    "td_score": 6,
    "penalty": 0,
    "parts": {
@@ -164,11 +138,11 @@
      15
     ],
     "drawdown": [
-     15.6,
+     16.0,
      16
     ],
     "ma50": [
-     7.4,
+     7.1,
      8
     ],
     "volume": [
@@ -176,11 +150,11 @@
      5
     ],
     "strength": [
-     7.2,
+     11.8,
      12
     ],
     "hold": [
-     2.7,
+     2.8,
      6
     ],
     "quality": [
@@ -193,7 +167,7 @@
     ]
    },
    "label": "押し目良好",
-   "close": 2493.0,
+   "close": 2509.0,
    "strengths": [
     {
      "label": "最高益更新（今期予想EPSが過去最高）",
@@ -214,10 +188,11 @@
    ],
    "status": [
     "長期上昇トレンド（50日線＞200日線）",
-    "高値から-11%（52週高値比）",
-    "50日線付近（乖離+1.8%）",
+    "高値から-10%（52週高値比）",
+    "50日線付近（乖離+2.4%）",
     "出来高縮小（直近10日が50日平均の0.70倍）",
-    "相対力が強い（直近60日でTOPIXを+8.2%上回る）"
+    "相対力が強い（直近60日でTOPIXを+11.7%上回る）",
+    "短期の下げ止まり（株価が5日線の上）"
    ],
    "cautions": [
     {
@@ -229,7 +204,7 @@
      "level": "low"
     }
    ],
-   "explain": "高値から-11%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正・自社株買いなど業績・株主還元も良好。長期の上昇トレンドは継続。",
+   "explain": "高値から-10%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正・自社株買いなど業績・株主還元も良好。長期の上昇トレンドは継続。",
    "legacy": {
     "rank": 2,
     "total": 60,
@@ -257,28 +232,28 @@
     ]
    },
    "rank_change": {
-    "kind": "up",
-    "prev": 3,
-    "delta": 1,
-    "main_delta": 2.4000000000000057
+    "kind": "same",
+    "prev": 2,
+    "delta": 0,
+    "main_delta": 4.5
    },
-   "main_base": 73.1,
+   "main_base": 77.9,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 0.6,
+    "score": 0.0,
     "items": [
      {
       "label": "S&P500",
-      "mark": "✅",
-      "state": "good",
-      "text": "S&P500上昇（+0.5%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "S&P500横ばい（+0.0%）"
      },
      {
       "label": "WTI原油",
       "mark": "➖",
       "state": "flat",
-      "text": "WTI原油横ばい（-0.3%）"
+      "text": "WTI原油横ばい（+0.0%）"
      }
     ],
     "verdict": "flat",
@@ -287,153 +262,14 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 0.3
+   "lead_pts": 0.0
   },
   {
    "rank": 3,
-   "code": "6098",
-   "name": "リクルートホールディングス",
-   "main": 72.4,
-   "pb_total": 67.1,
-   "td_score": 4,
-   "penalty": 0,
-   "parts": {
-    "trend": [
-     15.0,
-     15
-    ],
-    "drawdown": [
-     15.7,
-     16
-    ],
-    "ma50": [
-     7.3,
-     8
-    ],
-    "volume": [
-     1.8,
-     5
-    ],
-    "strength": [
-     11.1,
-     12
-    ],
-    "hold": [
-     1.2,
-     6
-    ],
-    "quality": [
-     27.0,
-     28
-    ],
-    "market": [
-     -15.0,
-     10
-    ]
-   },
-   "label": "押し目良好",
-   "close": 17360.0,
-   "strengths": [
-    {
-     "label": "最高益更新（今期予想EPSが過去最高）",
-     "src": "予想"
-    },
-    {
-     "label": "増配（+2%）",
-     "src": "予想"
-    },
-    {
-     "label": "4年連続増配",
-     "src": "実績"
-    },
-    {
-     "label": "自社株買い（時価総額の3.4%）（TDnet 10/14）",
-     "src": "TDnet"
-    }
-   ],
-   "status": [
-    "長期上昇トレンド（50日線＞200日線）",
-    "高値から-10%（52週高値比）",
-    "50日線付近（乖離-1.7%）",
-    "相対力が強い（直近60日でTOPIXを+12.4%上回る）",
-    "短期の下げ止まり（株価が5日線の上）"
-   ],
-   "cautions": [
-    {
-     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
-     "level": "mid"
-    },
-    {
-     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
-     "level": "low"
-    }
-   ],
-   "explain": "高値から-10%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・自社株買いなど業績・株主還元も良好。長期の上昇トレンドは継続。",
-   "legacy": {
-    "rank": 9,
-    "total": 31,
-    "base": 19,
-    "events_pts": 12,
-    "expected": 32.5,
-    "win_rate": 0.5246534559246688,
-    "win_known": true,
-    "liq": 1.0,
-    "trend": [
-     0,
-     50
-    ],
-    "demand": [
-     4,
-     25
-    ],
-    "earnings": [
-     15,
-     15
-    ],
-    "market": [
-     0,
-     10
-    ]
-   },
-   "rank_change": {
-    "kind": "new",
-    "prev": null,
-    "delta": null,
-    "main_delta": null
-   },
-   "main_base": 70.6,
-   "lead": {
-    "key": "tech_service",
-    "group": "情報・ソフトウェア",
-    "score": 3.5,
-    "items": [
-     {
-      "label": "NASDAQ",
-      "mark": "✅",
-      "state": "good",
-      "text": "NASDAQ上昇（+0.8%）"
-     },
-     {
-      "label": "IGV（米ソフトウェア）",
-      "mark": "✅",
-      "state": "good",
-      "text": "IGV（米ソフトウェア）上昇（+3.9%）"
-     }
-    ],
-    "verdict": "good",
-    "headline": "情報・ソフトウェアに追い風",
-    "icon": "🟢",
-    "available": 2,
-    "total": 2
-   },
-   "lead_pts": 1.8
-  },
-  {
-   "rank": 4,
    "code": "4206",
    "name": "アイカ工業",
-   "main": 70.6,
-   "pb_total": 62.3,
+   "main": 73.5,
+   "pb_total": 65.5,
    "td_score": 8,
    "penalty": 0,
    "parts": {
@@ -442,11 +278,11 @@
      15
     ],
     "drawdown": [
-     14.9,
+     14.4,
      16
     ],
     "ma50": [
-     5.5,
+     6.2,
      8
     ],
     "volume": [
@@ -454,7 +290,7 @@
      5
     ],
     "strength": [
-     5.6,
+     8.6,
      12
     ],
     "hold": [
@@ -471,7 +307,7 @@
     ]
    },
    "label": "押し目良好",
-   "close": 4057.0,
+   "close": 4090.0,
    "strengths": [
     {
      "label": "最高益更新（今期予想EPSが過去最高）",
@@ -497,8 +333,10 @@
    "status": [
     "長期上昇トレンド（50日線＞200日線）",
     "高値から-8%（52週高値比）",
-    "50日線付近（乖離-4.4%）",
-    "出来高縮小（直近10日が50日平均の0.65倍）"
+    "50日線付近（乖離-3.5%）",
+    "出来高縮小（直近10日が50日平均の0.63倍）",
+    "相対力が強い（直近60日でTOPIXを+3.4%上回る）",
+    "短期の下げ止まり（株価が5日線の上）"
    ],
    "cautions": [
     {
@@ -512,7 +350,7 @@
    ],
    "explain": "高値から-8%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正・増配など業績・株主還元も良好。長期の上昇トレンドは継続。",
    "legacy": {
-    "rank": 7,
+    "rank": 8,
     "total": 35,
     "base": 19,
     "events_pts": 16,
@@ -539,27 +377,27 @@
    },
    "rank_change": {
     "kind": "up",
-    "prev": 5,
+    "prev": 4,
     "delta": 1,
-    "main_delta": 1.0999999999999943
+    "main_delta": 2.9000000000000057
    },
-   "main_base": 70.3,
+   "main_base": 73.5,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 0.6,
+    "score": 0.0,
     "items": [
      {
       "label": "S&P500",
-      "mark": "✅",
-      "state": "good",
-      "text": "S&P500上昇（+0.5%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "S&P500横ばい（+0.0%）"
      },
      {
       "label": "WTI原油",
       "mark": "➖",
       "state": "flat",
-      "text": "WTI原油横ばい（-0.3%）"
+      "text": "WTI原油横ばい（+0.0%）"
      }
     ],
     "verdict": "flat",
@@ -568,15 +406,15 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 0.3
+   "lead_pts": 0.0
   },
   {
-   "rank": 5,
-   "code": "6448",
-   "name": "ブラザー工業",
-   "main": 70.2,
-   "pb_total": 64.7,
-   "td_score": 5,
+   "rank": 4,
+   "code": "7846",
+   "name": "パイロットコーポレーション",
+   "main": 73.4,
+   "pb_total": 67.2,
+   "td_score": 6,
    "penalty": 0,
    "parts": {
     "trend": [
@@ -584,415 +422,7 @@
      15
     ],
     "drawdown": [
-     16.0,
-     16
-    ],
-    "ma50": [
-     7.5,
-     8
-    ],
-    "volume": [
-     4.3,
-     5
-    ],
-    "strength": [
-     7.4,
-     12
-    ],
-    "hold": [
-     3.5,
-     6
-    ],
-    "quality": [
-     23.0,
-     28
-    ],
-    "market": [
-     -15.0,
-     10
-    ]
-   },
-   "label": "押し目候補",
-   "close": 4492.0,
-   "strengths": [
-    {
-     "label": "最高益更新（今期予想EPSが過去最高）",
-     "src": "予想"
-    },
-    {
-     "label": "上方修正（予想EPSが30日前より+7%）",
-     "src": "予想"
-    },
-    {
-     "label": "増配（TDnet 11/09）",
-     "src": "TDnet"
-    },
-    {
-     "label": "自社株買いを実施（時価総額の1.9%）",
-     "src": "実績"
-    }
-   ],
-   "status": [
-    "長期上昇トレンド（50日線＞200日線）",
-    "高値から-10%（52週高値比）",
-    "50日線付近（乖離-1.2%）",
-    "出来高縮小（直近10日が50日平均の0.77倍）",
-    "短期の下げ止まり（株価が5日線の上）"
-   ],
-   "cautions": [
-    {
-     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
-     "level": "mid"
-    },
-    {
-     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
-     "level": "low"
-    }
-   ],
-   "explain": "高値から-10%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正・増配など業績・株主還元も良好。長期の上昇トレンドは継続。",
-   "legacy": {
-    "rank": 5,
-    "total": 41,
-    "base": 27,
-    "events_pts": 14,
-    "expected": 40.9,
-    "win_rate": 0.5246534559246688,
-    "win_known": true,
-    "liq": 0.95,
-    "trend": [
-     16,
-     50
-    ],
-    "demand": [
-     4,
-     25
-    ],
-    "earnings": [
-     3,
-     15
-    ],
-    "market": [
-     4,
-     10
-    ]
-   },
-   "rank_change": {
-    "kind": "up",
-    "prev": 9,
-    "delta": 4,
-    "main_delta": 3.0
-   },
-   "main_base": 69.7,
-   "lead": {
-    "key": "electronics",
-    "group": "電機・精密・機械",
-    "score": 1.0,
-    "items": [
-     {
-      "label": "SOX指数",
-      "mark": "➖",
-      "state": "flat",
-      "text": "SOX指数横ばい（-0.6%）"
-     },
-     {
-      "label": "NASDAQ",
-      "mark": "✅",
-      "state": "good",
-      "text": "NASDAQ上昇（+0.8%）"
-     },
-     {
-      "label": "ドル円",
-      "mark": "✅",
-      "state": "good",
-      "text": "ドル円上昇（+0.4%）"
-     }
-    ],
-    "verdict": "flat",
-    "headline": "電機・精密・機械への影響は小さめ",
-    "icon": "🟡",
-    "available": 3,
-    "total": 3
-   },
-   "lead_pts": 0.5
-  },
-  {
-   "rank": 6,
-   "code": "8439",
-   "name": "東京センチュリー",
-   "main": 69.7,
-   "pb_total": 58.6,
-   "td_score": 11,
-   "penalty": 0,
-   "parts": {
-    "trend": [
-     14.2,
-     15
-    ],
-    "drawdown": [
-     11.3,
-     16
-    ],
-    "ma50": [
-     7.8,
-     8
-    ],
-    "volume": [
-     4.8,
-     5
-    ],
-    "strength": [
-     5.8,
-     12
-    ],
-    "hold": [
-     4.6,
-     6
-    ],
-    "quality": [
-     22.1,
-     28
-    ],
-    "market": [
-     -15.0,
-     10
-    ]
-   },
-   "label": "押し目候補",
-   "close": 2599.5,
-   "strengths": [
-    {
-     "label": "最高益更新（今期予想EPSが過去最高）",
-     "src": "予想"
-    },
-    {
-     "label": "増配（TDnet 11/09）",
-     "src": "TDnet"
-    },
-    {
-     "label": "16年連続増配",
-     "src": "実績"
-    },
-    {
-     "label": "上方修正（TDnet 11/09）",
-     "src": "TDnet"
-    }
-   ],
-   "status": [
-    "長期上昇トレンド（50日線＞200日線）",
-    "高値から-4%（52週高値比）",
-    "50日線付近（乖離+0.6%）",
-    "出来高縮小（直近10日が50日平均の0.72倍）"
-   ],
-   "cautions": [
-    {
-     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
-     "level": "mid"
-    },
-    {
-     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
-     "level": "low"
-    }
-   ],
-   "explain": "高値から-4%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・上方修正など業績・株主還元も良好。長期の上昇トレンドは継続。",
-   "legacy": {
-    "rank": 1,
-    "total": 54,
-    "base": 39,
-    "events_pts": 15,
-    "expected": 53.8,
-    "win_rate": 0.5246534559246688,
-    "win_known": true,
-    "liq": 0.95,
-    "trend": [
-     24,
-     50
-    ],
-    "demand": [
-     4,
-     25
-    ],
-    "earnings": [
-     11,
-     15
-    ],
-    "market": [
-     0,
-     10
-    ]
-   },
-   "rank_change": {
-    "kind": "same",
-    "prev": 6,
-    "delta": 0,
-    "main_delta": 0.9000000000000057
-   },
-   "main_base": 69.6,
-   "lead": {
-    "key": "finance",
-    "group": "保険・証券・その他金融",
-    "score": 0.3,
-    "items": [
-     {
-      "label": "XLF（米金融）",
-      "mark": "➖",
-      "state": "flat",
-      "text": "XLF（米金融）横ばい（+0.2%）"
-     },
-     {
-      "label": "米10年債利回り",
-      "mark": "➖",
-      "state": "flat",
-      "text": "米10年債利回り横ばい（+0bp）"
-     }
-    ],
-    "verdict": "flat",
-    "headline": "保険・証券・その他金融への影響は小さめ",
-    "icon": "🟡",
-    "available": 2,
-    "total": 2
-   },
-   "lead_pts": 0.2
-  },
-  {
-   "rank": 7,
-   "code": "7818",
-   "name": "トランザクション",
-   "main": 67.5,
-   "pb_total": 56.8,
-   "td_score": 11,
-   "penalty": 0,
-   "parts": {
-    "trend": [
-     6.8,
-     15
-    ],
-    "drawdown": [
-     15.3,
-     16
-    ],
-    "ma50": [
-     7.9,
-     8
-    ],
-    "volume": [
-     5.0,
-     5
-    ],
-    "strength": [
-     11.7,
-     12
-    ],
-    "hold": [
-     2.8,
-     6
-    ],
-    "quality": [
-     22.3,
-     28
-    ],
-    "market": [
-     -15.0,
-     10
-    ]
-   },
-   "label": "押し目候補",
-   "close": 1232.0,
-   "strengths": [
-    {
-     "label": "最高益更新（直近12か月の営業利益が過去最高）",
-     "src": "実績"
-    },
-    {
-     "label": "増配（TDnet 10/08）",
-     "src": "TDnet"
-    },
-    {
-     "label": "14年連続増配",
-     "src": "実績"
-    },
-    {
-     "label": "自社株買いを実施（時価総額の2.1%）",
-     "src": "実績"
-    },
-    {
-     "label": "上方修正（TDnet 10/08）",
-     "src": "TDnet"
-    },
-    {
-     "label": "業務提携（TDnet 12/04）",
-     "src": "TDnet"
-    }
-   ],
-   "status": [
-    "長期上昇トレンド（50日線＞200日線）",
-    "高値から-11%（52週高値比）",
-    "50日線付近（乖離-0.3%）",
-    "出来高縮小（直近10日が50日平均の0.65倍）",
-    "相対力が強い（直近60日でTOPIXを+10.6%上回る）",
-    "短期の下げ止まり（株価が5日線の上）"
-   ],
-   "cautions": [
-    {
-     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
-     "level": "mid"
-    },
-    {
-     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
-     "level": "low"
-    }
-   ],
-   "explain": "高値から-11%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・上方修正など業績・株主還元も良好。長期の上昇トレンドは継続。",
-   "legacy": {
-    "rank": 10,
-    "total": 23,
-    "base": 7,
-    "events_pts": 16,
-    "expected": 16.9,
-    "win_rate": 0.5246534559246688,
-    "win_known": true,
-    "liq": 0.7,
-    "trend": [
-     4,
-     50
-    ],
-    "demand": [
-     0,
-     25
-    ],
-    "earnings": [
-     3,
-     15
-    ],
-    "market": [
-     0,
-     10
-    ]
-   },
-   "rank_change": {
-    "kind": "same",
-    "prev": 7,
-    "delta": 0,
-    "main_delta": -0.5
-   },
-   "main_base": 67.5,
-   "lead": null,
-   "lead_pts": 0.0
-  },
-  {
-   "rank": 8,
-   "code": "1941",
-   "name": "中電工",
-   "main": 66.9,
-   "pb_total": 61.5,
-   "td_score": 6,
-   "penalty": 0,
-   "parts": {
-    "trend": [
-     11.1,
-     15
-    ],
-    "drawdown": [
-     13.5,
+     12.8,
      16
     ],
     "ma50": [
@@ -1000,19 +430,421 @@
      8
     ],
     "volume": [
+     0.0,
+     5
+    ],
+    "strength": [
+     10.8,
+     12
+    ],
+    "hold": [
+     5.4,
+     6
+    ],
+    "quality": [
+     28.0,
+     28
+    ],
+    "market": [
+     -15.0,
+     10
+    ]
+   },
+   "label": "押し目良好",
+   "close": 2114.0,
+   "strengths": [
+    {
+     "label": "最高益更新（今期予想EPSが過去最高）",
+     "src": "予想"
+    },
+    {
+     "label": "上方修正（TDnet 11/09）",
+     "src": "TDnet"
+    },
+    {
+     "label": "増配（TDnet 08/06）",
+     "src": "TDnet"
+    },
+    {
+     "label": "11年連続増配",
+     "src": "実績"
+    },
+    {
+     "label": "自社株買いを実施（時価総額の2.7%）",
+     "src": "実績"
+    }
+   ],
+   "status": [
+    "長期上昇トレンド（50日線＞200日線）",
+    "高値から-5%（52週高値比）",
+    "50日線付近（乖離-1.8%）",
+    "相対力が強い（直近60日でTOPIXを+8.0%上回る）",
+    "短期の下げ止まり（株価が5日線の上）"
+   ],
+   "cautions": [
+    {
+     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
+     "level": "mid"
+    },
+    {
+     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
+     "level": "low"
+    }
+   ],
+   "explain": "高値から-5%まで調整。50日線付近で推移。最高益更新・上方修正・増配など業績・株主還元も良好。長期の上昇トレンドは継続。",
+   "legacy": {
+    "rank": 6,
+    "total": 43,
+    "base": 19,
+    "events_pts": 24,
+    "expected": 38.4,
+    "win_rate": 0.5246534559246688,
+    "win_known": true,
+    "liq": 0.85,
+    "trend": [
+     0,
+     50
+    ],
+    "demand": [
+     4,
+     25
+    ],
+    "earnings": [
+     15,
+     15
+    ],
+    "market": [
+     0,
+     10
+    ]
+   },
+   "rank_change": {
+    "kind": "new",
+    "prev": null,
+    "delta": null,
+    "main_delta": null
+   },
+   "main_base": 73.4,
+   "lead": null,
+   "lead_pts": 0.0
+  },
+  {
+   "rank": 5,
+   "code": "7970",
+   "name": "信越ポリマー",
+   "main": 72.2,
+   "pb_total": 63.8,
+   "td_score": 8,
+   "penalty": 0,
+   "parts": {
+    "trend": [
+     13.1,
+     15
+    ],
+    "drawdown": [
+     15.6,
+     16
+    ],
+    "ma50": [
+     6.9,
+     8
+    ],
+    "volume": [
+     5.0,
+     5
+    ],
+    "strength": [
+     8.7,
+     12
+    ],
+    "hold": [
+     1.5,
+     6
+    ],
+    "quality": [
+     28.0,
+     28
+    ],
+    "market": [
+     -15.0,
+     10
+    ]
+   },
+   "label": "押し目良好",
+   "close": 2317.0,
+   "strengths": [
+    {
+     "label": "最高益更新（今期予想EPSが過去最高）",
+     "src": "予想"
+    },
+    {
+     "label": "上方修正（TDnet 10/26）",
+     "src": "TDnet"
+    },
+    {
+     "label": "増配（TDnet 10/26）",
+     "src": "TDnet"
+    },
+    {
+     "label": "10年連続増配",
+     "src": "実績"
+    },
+    {
+     "label": "自社株買い（時価総額の0.5%）（TDnet 10/26）",
+     "src": "TDnet"
+    }
+   ],
+   "status": [
+    "長期上昇トレンド（50日線＞200日線）",
+    "高値から-9%（52週高値比）",
+    "50日線付近（乖離-2.5%）",
+    "出来高縮小（直近10日が50日平均の0.51倍）",
+    "相対力が強い（直近60日でTOPIXを+13.1%上回る）"
+   ],
+   "cautions": [
+    {
+     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
+     "level": "mid"
+    },
+    {
+     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
+     "level": "low"
+    }
+   ],
+   "explain": "高値から-9%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正・増配など業績・株主還元も良好。長期の上昇トレンドは継続。",
+   "legacy": {
+    "rank": 7,
+    "total": 41,
+    "base": 19,
+    "events_pts": 22,
+    "expected": 36.6,
+    "win_rate": 0.5246534559246688,
+    "win_known": true,
+    "liq": 0.85,
+    "trend": [
+     0,
+     50
+    ],
+    "demand": [
+     0,
+     25
+    ],
+    "earnings": [
+     15,
+     15
+    ],
+    "market": [
+     4,
+     10
+    ]
+   },
+   "rank_change": {
+    "kind": "down",
+    "prev": 1,
+    "delta": -4,
+    "main_delta": -2.299999999999997
+   },
+   "main_base": 72.2,
+   "lead": {
+    "key": "chemical",
+    "group": "化学",
+    "score": 0.0,
+    "items": [
+     {
+      "label": "S&P500",
+      "mark": "➖",
+      "state": "flat",
+      "text": "S&P500横ばい（+0.0%）"
+     },
+     {
+      "label": "WTI原油",
+      "mark": "➖",
+      "state": "flat",
+      "text": "WTI原油横ばい（+0.0%）"
+     }
+    ],
+    "verdict": "flat",
+    "headline": "化学への影響は小さめ",
+    "icon": "🟡",
+    "available": 2,
+    "total": 2
+   },
+   "lead_pts": 0.0
+  },
+  {
+   "rank": 6,
+   "code": "6098",
+   "name": "リクルートホールディングス",
+   "main": 71.8,
+   "pb_total": 68.9,
+   "td_score": 4,
+   "penalty": 0,
+   "parts": {
+    "trend": [
+     15.0,
+     15
+    ],
+    "drawdown": [
+     14.7,
+     16
+    ],
+    "ma50": [
+     8.0,
+     8
+    ],
+    "volume": [
+     3.0,
+     5
+    ],
+    "strength": [
+     12.0,
+     12
+    ],
+    "hold": [
+     1.3,
+     6
+    ],
+    "quality": [
+     27.0,
+     28
+    ],
+    "market": [
+     -15.0,
+     10
+    ]
+   },
+   "label": "押し目良好",
+   "close": 17685.0,
+   "strengths": [
+    {
+     "label": "最高益更新（今期予想EPSが過去最高）",
+     "src": "予想"
+    },
+    {
+     "label": "増配（+2%）",
+     "src": "予想"
+    },
+    {
+     "label": "4年連続増配",
+     "src": "実績"
+    },
+    {
+     "label": "自社株買い（時価総額の3.4%）（TDnet 10/14）",
+     "src": "TDnet"
+    }
+   ],
+   "status": [
+    "長期上昇トレンド（50日線＞200日線）",
+    "高値から-8%（52週高値比）",
+    "50日線付近（乖離+0.0%）",
+    "相対力が強い（直近60日でTOPIXを+16.5%上回る）",
+    "短期の下げ止まり（株価が5日線の上）"
+   ],
+   "cautions": [
+    {
+     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
+     "level": "mid"
+    },
+    {
+     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
+     "level": "low"
+    }
+   ],
+   "explain": "高値から-8%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・自社株買いなど業績・株主還元も良好。長期の上昇トレンドは継続。",
+   "legacy": {
+    "rank": 3,
+    "total": 50,
+    "base": 38,
+    "events_pts": 12,
+    "expected": 52.5,
+    "win_rate": 0.5246534559246688,
+    "win_known": true,
+    "liq": 1.0,
+    "trend": [
+     19,
+     50
+    ],
+    "demand": [
+     4,
+     25
+    ],
+    "earnings": [
+     15,
+     15
+    ],
+    "market": [
+     0,
+     10
+    ]
+   },
+   "rank_change": {
+    "kind": "down",
+    "prev": 3,
+    "delta": -3,
+    "main_delta": -0.6000000000000085
+   },
+   "main_base": 72.4,
+   "lead": {
+    "key": "tech_service",
+    "group": "情報・ソフトウェア",
+    "score": -1.2,
+    "items": [
+     {
+      "label": "NASDAQ",
+      "mark": "➖",
+      "state": "flat",
+      "text": "NASDAQ横ばい（+0.2%）"
+     },
+     {
+      "label": "IGV（米ソフトウェア）",
+      "mark": "⚠",
+      "state": "bad",
+      "text": "IGV（米ソフトウェア）下落（-1.4%）"
+     }
+    ],
+    "verdict": "flat",
+    "headline": "情報・ソフトウェアへの影響は小さめ",
+    "icon": "🟡",
+    "available": 2,
+    "total": 2
+   },
+   "lead_pts": -0.6
+  },
+  {
+   "rank": 7,
+   "code": "7979",
+   "name": "松風",
+   "main": 68.4,
+   "pb_total": 61.4,
+   "td_score": 6,
+   "penalty": 0,
+   "parts": {
+    "trend": [
+     15.0,
+     15
+    ],
+    "drawdown": [
+     13.4,
+     16
+    ],
+    "ma50": [
+     7.7,
+     8
+    ],
+    "volume": [
      4.3,
      5
     ],
     "strength": [
-     6.8,
+     6.6,
      12
     ],
     "hold": [
-     5.3,
+     5.0,
      6
     ],
     "quality": [
-     25.1,
+     21.4,
      28
     ],
     "market": [
@@ -1021,31 +853,31 @@
     ]
    },
    "label": "押し目候補",
-   "close": 5260.0,
+   "close": 2228.0,
    "strengths": [
     {
      "label": "最高益更新（今期予想EPSが過去最高）",
      "src": "予想"
     },
     {
-     "label": "上方修正（予想EPSが30日前より+15%）",
-     "src": "予想"
-    },
-    {
-     "label": "増配（TDnet 10/30）",
+     "label": "上方修正（TDnet 10/28）",
      "src": "TDnet"
     },
     {
-     "label": "自社株買い（時価総額の2.2%）（TDnet 10/30）",
+     "label": "5年連続増配",
+     "src": "実績"
+    },
+    {
+     "label": "増配（TDnet 08/05）",
      "src": "TDnet"
     }
    ],
    "status": [
     "長期上昇トレンド（50日線＞200日線）",
     "高値から-6%（52週高値比）",
-    "50日線付近（乖離+2.1%）",
+    "50日線付近（乖離-0.7%）",
     "出来高縮小（直近10日が50日平均の0.77倍）",
-    "相対力が強い（直近60日でTOPIXを+6.9%上回る）"
+    "相対力が強い（直近60日でTOPIXを+4.9%上回る）"
    ],
    "cautions": [
     {
@@ -1059,16 +891,16 @@
    ],
    "explain": "高値から-6%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正・増配など業績・株主還元も良好。長期の上昇トレンドは継続。",
    "legacy": {
-    "rank": 3,
-    "total": 59,
-    "base": 43,
-    "events_pts": 16,
-    "expected": 52.6,
+    "rank": 9,
+    "total": 33,
+    "base": 18,
+    "events_pts": 15,
+    "expected": 24.2,
     "win_rate": 0.5246534559246688,
     "win_known": true,
-    "liq": 0.85,
+    "liq": 0.7,
     "trend": [
-     28,
+     5,
      50
     ],
     "demand": [
@@ -1080,49 +912,55 @@
      15
     ],
     "market": [
-     4,
+     2,
      10
     ]
    },
    "rank_change": {
     "kind": "new",
-    "prev": null,
+    "prev": 15,
     "delta": null,
-    "main_delta": null
+    "main_delta": 2.0
    },
-   "main_base": 67.1,
+   "main_base": 67.6,
    "lead": {
-    "key": "realestate",
-    "group": "不動産・建設",
-    "score": -0.3,
+    "key": "electronics",
+    "group": "電機・精密・機械",
+    "score": 1.6,
     "items": [
      {
-      "label": "米10年債利回り",
-      "mark": "➖",
-      "state": "flat",
-      "text": "米10年債利回り横ばい（+0bp）"
+      "label": "SOX指数",
+      "mark": "✅",
+      "state": "good",
+      "text": "SOX指数上昇（+3.3%）"
      },
      {
-      "label": "VNQ（米不動産）",
+      "label": "NASDAQ",
       "mark": "➖",
       "state": "flat",
-      "text": "VNQ（米不動産）横ばい（-0.3%）"
+      "text": "NASDAQ横ばい（+0.2%）"
+     },
+     {
+      "label": "ドル円",
+      "mark": "➖",
+      "state": "flat",
+      "text": "ドル円横ばい（-0.1%）"
      }
     ],
-    "verdict": "flat",
-    "headline": "不動産・建設への影響は小さめ",
-    "icon": "🟡",
-    "available": 2,
-    "total": 2
+    "verdict": "good",
+    "headline": "電機・精密・機械に追い風",
+    "icon": "🟢",
+    "available": 3,
+    "total": 3
    },
-   "lead_pts": -0.2
+   "lead_pts": 0.8
   },
   {
-   "rank": 9,
+   "rank": 8,
    "code": "4208",
    "name": "ＵＢＥ",
-   "main": 66.9,
-   "pb_total": 62.4,
+   "main": 67.9,
+   "pb_total": 63.7,
    "td_score": 4,
    "penalty": 0,
    "parts": {
@@ -1139,15 +977,15 @@
      8
     ],
     "volume": [
-     2.6,
+     2.7,
      5
     ],
     "strength": [
-     8.3,
+     9.6,
      12
     ],
     "hold": [
-     5.4,
+     5.5,
      6
     ],
     "quality": [
@@ -1160,7 +998,7 @@
     ]
    },
    "label": "押し目候補",
-   "close": 3357.0,
+   "close": 3361.0,
    "strengths": [
     {
      "label": "最高益更新（直近12か月の営業利益が過去最高）",
@@ -1178,8 +1016,8 @@
    "status": [
     "長期上昇トレンド（50日線＞200日線）",
     "高値から-6%（52週高値比）",
-    "50日線付近（乖離+1.9%）",
-    "相対力が強い（直近60日でTOPIXを+3.8%上回る）",
+    "50日線付近（乖離+2.0%）",
+    "相対力が強い（直近60日でTOPIXを+5.1%上回る）",
     "短期の下げ止まり（株価が5日線の上）"
    ],
    "cautions": [
@@ -1194,7 +1032,7 @@
    ],
    "explain": "高値から-6%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正など業績・株主還元も良好。長期の上昇トレンドは継続。",
    "legacy": {
-    "rank": 4,
+    "rank": 5,
     "total": 52,
     "base": 39,
     "events_pts": 13,
@@ -1220,28 +1058,28 @@
     ]
    },
    "rank_change": {
-    "kind": "new",
-    "prev": 15,
-    "delta": null,
-    "main_delta": 3.8000000000000043
+    "kind": "up",
+    "prev": 9,
+    "delta": 1,
+    "main_delta": 1.0
    },
-   "main_base": 66.6,
+   "main_base": 67.9,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 0.6,
+    "score": 0.0,
     "items": [
      {
       "label": "S&P500",
-      "mark": "✅",
-      "state": "good",
-      "text": "S&P500上昇（+0.5%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "S&P500横ばい（+0.0%）"
      },
      {
       "label": "WTI原油",
       "mark": "➖",
       "state": "flat",
-      "text": "WTI原油横ばい（-0.3%）"
+      "text": "WTI原油横ばい（+0.0%）"
      }
     ],
     "verdict": "flat",
@@ -1250,27 +1088,27 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 0.3
+   "lead_pts": 0.0
   },
   {
-   "rank": 10,
-   "code": "8084",
-   "name": "ＲＹＯＤＥＮ",
-   "main": 66.8,
-   "pb_total": 61.2,
+   "rank": 9,
+   "code": "9075",
+   "name": "福山通運",
+   "main": 67.0,
+   "pb_total": 61.0,
    "td_score": 6,
    "penalty": 0,
    "parts": {
     "trend": [
-     15.0,
+     13.5,
      15
     ],
     "drawdown": [
-     15.3,
+     10.3,
      16
     ],
     "ma50": [
-     7.3,
+     6.2,
      8
     ],
     "volume": [
@@ -1278,15 +1116,15 @@
      5
     ],
     "strength": [
-     9.1,
+     11.2,
      12
     ],
     "hold": [
-     3.3,
+     3.6,
      6
     ],
     "quality": [
-     19.0,
+     24.0,
      28
     ],
     "market": [
@@ -1295,35 +1133,31 @@
     ]
    },
    "label": "押し目候補",
-   "close": 2282.0,
+   "close": 6550.0,
    "strengths": [
     {
-     "label": "増配（TDnet 07/31）",
-     "src": "TDnet"
+     "label": "最高益更新（今期予想EPSが過去最高）",
+     "src": "予想"
     },
     {
-     "label": "4年連続増配",
+     "label": "大幅増配（+14%）",
+     "src": "予想"
+    },
+    {
+     "label": "自社株買いを実施（時価総額の7.6%）",
      "src": "実績"
     },
     {
-     "label": "上方修正（TDnet 07/28）",
-     "src": "TDnet"
-    },
-    {
-     "label": "株式分割（TDnet 07/31）",
-     "src": "TDnet"
-    },
-    {
-     "label": "自社株買い（時価総額の0.0%）（TDnet 07/31）",
+     "label": "上方修正（TDnet 11/11）",
      "src": "TDnet"
     }
    ],
    "status": [
     "長期上昇トレンド（50日線＞200日線）",
-    "高値から-11%（52週高値比）",
-    "50日線付近（乖離-1.7%）",
+    "高値から-4%（52週高値比）",
+    "50日線付近（乖離+3.6%）",
     "出来高縮小（直近10日が50日平均の0.78倍）",
-    "相対力が強い（直近60日でTOPIXを+3.7%上回る）",
+    "相対力が強い（直近60日でTOPIXを+10.9%上回る）",
     "短期の下げ止まり（株価が5日線の上）"
    ],
    "cautions": [
@@ -1336,18 +1170,126 @@
      "level": "low"
     }
    ],
-   "explain": "高値から-11%まで調整。50日線付近で推移。出来高は縮小。増配・上方修正・株式分割など業績・株主還元も良好。長期の上昇トレンドは継続。",
+   "explain": "高値から-4%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正など業績・株主還元も良好。長期の上昇トレンドは継続。",
    "legacy": {
-    "rank": 8,
-    "total": 47,
-    "base": 43,
-    "events_pts": 4,
-    "expected": 34.5,
+    "rank": 4,
+    "total": 61,
+    "base": 49,
+    "events_pts": 12,
+    "expected": 52.1,
+    "win_rate": 0.5021655880533119,
+    "win_known": true,
+    "liq": 0.85,
+    "trend": [
+     28,
+     50
+    ],
+    "demand": [
+     4,
+     25
+    ],
+    "earnings": [
+     15,
+     15
+    ],
+    "market": [
+     2,
+     10
+    ]
+   },
+   "rank_change": {
+    "kind": "new",
+    "prev": 11,
+    "delta": null,
+    "main_delta": 0.29999999999999716
+   },
+   "main_base": 67.0,
+   "lead": null,
+   "lead_pts": 0.0
+  },
+  {
+   "rank": 10,
+   "code": "4956",
+   "name": "コニシ",
+   "main": 66.6,
+   "pb_total": 58.9,
+   "td_score": 8,
+   "penalty": 0,
+   "parts": {
+    "trend": [
+     12.7,
+     15
+    ],
+    "drawdown": [
+     15.9,
+     16
+    ],
+    "ma50": [
+     7.0,
+     8
+    ],
+    "volume": [
+     0.0,
+     5
+    ],
+    "strength": [
+     9.9,
+     12
+    ],
+    "hold": [
+     5.5,
+     6
+    ],
+    "quality": [
+     20.0,
+     28
+    ],
+    "market": [
+     -15.0,
+     10
+    ]
+   },
+   "label": "押し目候補",
+   "close": 1475.0,
+   "strengths": [
+    {
+     "label": "最高益更新（直近12か月の営業利益が過去最高）",
+     "src": "実績"
+    },
+    {
+     "label": "自社株買い（時価総額の6.4%）（TDnet 10/28）",
+     "src": "TDnet"
+    },
+    {
+     "label": "上方修正（TDnet 10/28）",
+     "src": "TDnet"
+    }
+   ],
+   "status": [
+    "長期上昇トレンド（50日線＞200日線）",
+    "高値から-10%（52週高値比）",
+    "50日線付近（乖離-2.3%）",
+    "相対力が強い（直近60日でTOPIXを+6.6%上回る）",
+    "短期の下げ止まり（株価が5日線の上）"
+   ],
+   "cautions": [
+    {
+     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
+     "level": "mid"
+    }
+   ],
+   "explain": "高値から-10%まで調整。50日線付近で推移。最高益更新・自社株買い・上方修正など業績・株主還元も良好。長期の上昇トレンドは継続。",
+   "legacy": {
+    "rank": 10,
+    "total": 27,
+    "base": 19,
+    "events_pts": 8,
+    "expected": 19.8,
     "win_rate": 0.5246534559246688,
     "win_known": true,
     "liq": 0.7,
     "trend": [
-     24,
+     0,
      50
     ],
     "demand": [
@@ -1365,12 +1307,35 @@
    },
    "rank_change": {
     "kind": "new",
-    "prev": 13,
+    "prev": 16,
     "delta": null,
-    "main_delta": 1.5999999999999943
+    "main_delta": 0.29999999999999716
    },
-   "main_base": 66.8,
-   "lead": null,
+   "main_base": 66.6,
+   "lead": {
+    "key": "chemical",
+    "group": "化学",
+    "score": 0.0,
+    "items": [
+     {
+      "label": "S&P500",
+      "mark": "➖",
+      "state": "flat",
+      "text": "S&P500横ばい（+0.0%）"
+     },
+     {
+      "label": "WTI原油",
+      "mark": "➖",
+      "state": "flat",
+      "text": "WTI原油横ばい（+0.0%）"
+     }
+    ],
+    "verdict": "flat",
+    "headline": "化学への影響は小さめ",
+    "icon": "🟡",
+    "available": 2,
+    "total": 2
+   },
    "lead_pts": 0.0
   }
  ]
