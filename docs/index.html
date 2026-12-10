@@ -21,7 +21,7 @@
       <button id="themeBtn" class="icon-btn" type="button" aria-label="ライト／ダーク表示を切り替え">🌓</button>
     </div>
     <p class="meta">
-      <span>最終更新：2026-12-10 19:26</span>
+      <span>最終更新：2026-12-11 06:47</span>
       <span>データ基準日：12/10（木） 終値</span>
     </p>
     <p class="meta"><a class="back" href="tracking.html">📊 追跡・検証ページ（載った銘柄のその後）</a>　<a class="back" href="analysis.html">🎯 順位別・スコア帯別の分析</a>　<a class="back" href="fx/">💴 ドル円 市場参加者分析</a>　<a class="back" href="negative/">🛡️ 信用リスク監視</a></p>
@@ -34,7 +34,7 @@
   <!-- 最終更新 -->
   <section class="card refresh" id="refresh">
     <div class="rf-row">
-      <div><span class="rf-label">最終更新</span> <b class="rf-time">2026-12-10 19:26</b>
+      <div><span class="rf-label">最終更新</span> <b class="rf-time">2026-12-11 06:47</b>
         <small>（データ基準日 12/10（木） 終値）</small></div>
     </div>
   </section>
@@ -47,43 +47,46 @@
   
   
   
+  <div class="banner danger gap-warn" role="alert">⚠ <b>本日はギャップダウンリスクあり</b>
+    <span>（日経225先物 -2.6%／東証の前日引け比）。寄り付き直後は値動きが荒れやすいので、焦って新規で買わないでください。</span></div>
+  
   <section class="card stance stance-defense" id="stance">
     <h2>🧭 現在の相場判定</h2>
     <p class="stance-main"><span class="pill bear">🔴 防御優先</span></p>
     <p class="stance-sub"><b>理由</b></p>
     <ul class="stance-reasons">
-      <li>TOPIXが75日線の下（-2.3%）</li><li>TOPIXが200日線の下（-0.1%）</li><li>日経平均が75日線の下（-5.9%）</li><li>東証グロース250が75日線の下（-8.4%）</li>
+      <li>TOPIXが75日線の下（-3.1%）</li><li>TOPIXが200日線の下（-0.9%）</li><li>日経平均が75日線の下（-6.7%）</li><li>東証グロース250が75日線の下（-10.2%）</li><li>寄り付き前：日経225先物 -2.6%（先物が大幅下落）</li>
     </ul>
     <p class="stance-msg">現在は押し目が失敗しやすい環境です。新規エントリーは慎重にしてください。</p>
     <p class="stance-sub"><b>運用ガイド</b></p>
-    <ul class="stance-guide"><li>新規買いは慎重に</li><li>現金比率を高める</li><li>保有銘柄の監視を優先する（③保有銘柄監視を確認）</li></ul>
+    <ul class="stance-guide"><li>新規買いは慎重に</li><li>現金比率を高める</li><li>保有銘柄の監視を優先する（③保有銘柄監視を確認）</li><li>寄り付き直後は値動きが荒れやすいため、焦って新規で買わない</li></ul>
     
     
     
     
-    <details class="pm-table">
-      <summary>寄り付き前の指標（19:26時点・5/6件取得）</summary>
+    <details class="pm-table" open>
+      <summary>寄り付き前の指標（06:47時点・5/6件取得）</summary>
       <div class="table-wrap"><table>
         <thead><tr><th>指標</th><th>変化</th><th>見立て</th></tr></thead>
-        <tbody><tr class="pm-neutral">
+        <tbody><tr class="pm-weak">
           <th scope="row">日経225先物<small>重視</small></th>
-          <td>+0.17%</td>
-          <td>中立</td></tr><tr class="pm-stale">
+          <td>-2.64%</td>
+          <td>弱い</td></tr><tr class="pm-missing">
           <th scope="row">TOPIX先物<small>重視</small></th>
           <td>—</td>
-          <td>古い（判定に使わず）<small>最後の値が12/09 09:15で古い</small></td></tr><tr class="pm-neutral">
+          <td>取得できず<small>東証の引け時点の値が無い</small></td></tr><tr class="pm-neutral">
           <th scope="row">ドル円</th>
-          <td>+0.10%</td>
-          <td>中立</td></tr><tr class="pm-neutral">
+          <td>+0.46%</td>
+          <td>中立</td></tr><tr class="pm-weak">
           <th scope="row">S&amp;P500</th>
-          <td>+0.01%</td>
-          <td>中立</td></tr><tr class="pm-neutral">
+          <td>-2.91%</td>
+          <td>弱い</td></tr><tr class="pm-weak">
           <th scope="row">NASDAQ</th>
-          <td>+0.16%</td>
-          <td>中立</td></tr><tr class="pm-strong">
+          <td>-3.03%</td>
+          <td>弱い</td></tr><tr class="pm-weak">
           <th scope="row">SOX指数</th>
-          <td>+3.29%</td>
-          <td>強い</td></tr></tbody>
+          <td>-4.69%</td>
+          <td>弱い</td></tr></tbody>
       </table></div>
       <p class="hint">先物・ドル円は東証の前営業日の引け（15:30）から今朝まで、米国の指数は直近の取引日の前日比です。先物を重視して判定に反映しますが、<b>個別銘柄の順位・点数は変えていません</b>。</p>
     </details>
@@ -97,7 +100,7 @@
       <h2>📈 TOPIX・日経平均の動き</h2>
       <span class="pill bear">TOPIXの地合い：逆風</span>
     </div>
-    <p>日経平均は59,814円（前営業日比+0.8%）。TOPIXは75日線を下回り、下落基調です。売買代金の条件を満たす銘柄のうち59%が25日線の上にあり、60日高値を更新した銘柄は78社、252日高値を更新した銘柄は44社です。順張りは負けやすい局面です。新規の購入は少額・慎重に。</p>
+    <p>日経平均は59,355円（前営業日比-1.1%）。TOPIXは75日線を下回り、下落基調です。売買代金の条件を満たす銘柄のうち59%が25日線の上にあり、60日高値を更新した銘柄は78社、252日高値を更新した銘柄は44社です。順張りは負けやすい局面です。新規の購入は少額・慎重に。</p>
   </section>
 
   <!-- ランキング -->
@@ -111,8 +114,8 @@
     <b>前回（2026-12-09）からの変化</b>
     <span class="cs new">🆕 新規 4</span>
     <span class="cs up">▲ 上昇 2</span>
-    <span class="cs down">▼ 下降 2</span>
-    <span class="cs same">＝ 変わらず 2</span>
+    <span class="cs down">▼ 下降 3</span>
+    <span class="cs same">＝ 変わらず 1</span>
     <a href="#movers">詳しく見る</a>
   </div>
   
@@ -134,7 +137,7 @@
     
     <p class="rank-move up">
       ▲ 1位上昇
-      <span>（前回 2位 → 今回 1位／総合点 -1.2）</span>
+      <span>（前回 2位 → 今回 1位／総合点 -2.8）</span>
     </p>
     
 
@@ -146,11 +149,11 @@
       </div>
       <div class="kpi score-kpi">
         <span class="k">総合点（並び順）</span>
-        <span class="v big">76.7</span>
-        <span class="bar"><i class="bull" style="width: 76.7%"></i></span>
+        <span class="v big">75.1</span>
+        <span class="bar"><i class="bull" style="width: 75.1%"></i></span>
       </div>
     </div>
-    <p class="formula">総合点 ＝ 押し目スコア70.2 ＋ イベント点+6（TDnet）
+    <p class="formula">総合点 ＝ 押し目スコア70.4 ＋ イベント点+6（TDnet）
       
       <b>※地合いの減点 -15点を反映済み</b></p>
     
@@ -175,8 +178,8 @@
         <span class="bar mini"><i class="bull" style="width: 94%"></i></span></div>
       
       
-      <div class="sc"><span class="k">相対力・反発</span><span class="n">10.5<small>/12</small></span>
-        <span class="bar mini"><i class="bull" style="width: 88%"></i></span></div>
+      <div class="sc"><span class="k">相対力・反発</span><span class="n">10.7<small>/12</small></span>
+        <span class="bar mini"><i class="bull" style="width: 89%"></i></span></div>
       
       
       <div class="sc"><span class="k">保有のしやすさ</span><span class="n">2.8<small>/6</small></span>
@@ -210,16 +213,16 @@
     <section class="block pullback">
       <h4>【押し目状況】</h4>
       <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-10%（52週高値比）</li><li>✅ 50日線付近（乖離+1.8%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.73倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+9.0%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-10%（52週高値比）</li><li>✅ 50日線付近（乖離+1.8%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.73倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+9.8%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
       </ul>
     </section>
 
     
-    <section class="block lead lead-flat">
-      <h4>【外部環境】<span class="lead-head">🟡 化学への影響は小さめ</span></h4>
+    <section class="block lead lead-bad">
+      <h4>【外部環境】<span class="lead-head">🔴 化学に逆風</span></h4>
       
       <ul>
-        <li class="ld-flat">➖ S&amp;P500横ばい（+0.0%）</li><li class="ld-flat">➖ WTI原油横ばい（+0.5%）</li>
+        <li class="ld-bad">⚠ S&amp;P500下落（-2.9%）</li><li class="ld-flat">➖ WTI原油横ばい（-0.7%）</li>
       </ul>
       <p class="hint">直近の米国市場などの動きです。順位への影響はごく小さく、押し目・業績・開示の評価が主役です。</p>
       
@@ -229,7 +232,7 @@
     <section class="block earn earn-passed">
       <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
       <ul>
-        <li>決算通過後27営業日（10/30発表）</li>
+        <li>決算通過後28営業日（10/30発表）</li>
         
         <li>✅ 決算通過後の基本加点 +3／好材料：上方修正・最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
       </ul>
@@ -290,7 +293,7 @@
     
     <p class="rank-move up">
       ▲ 3位上昇
-      <span>（前回 5位 → 今回 2位／総合点 +3.2）</span>
+      <span>（前回 5位 → 今回 2位／総合点 +1.6）</span>
     </p>
     
 
@@ -302,11 +305,11 @@
       </div>
       <div class="kpi score-kpi">
         <span class="k">総合点（並び順）</span>
-        <span class="v big">75.4</span>
-        <span class="bar"><i class="bull" style="width: 75.4%"></i></span>
+        <span class="v big">73.8</span>
+        <span class="bar"><i class="bull" style="width: 73.8%"></i></span>
       </div>
     </div>
-    <p class="formula">総合点 ＝ 押し目スコア66.7 ＋ イベント点+8（TDnet）
+    <p class="formula">総合点 ＝ 押し目スコア66.9 ＋ イベント点+8（TDnet）
       
       <b>※地合いの減点 -15点を反映済み</b></p>
     
@@ -331,8 +334,8 @@
         <span class="bar mini"><i class="bull" style="width: 100%"></i></span></div>
       
       
-      <div class="sc"><span class="k">相対力・反発</span><span class="n">11.7<small>/12</small></span>
-        <span class="bar mini"><i class="bull" style="width: 98%"></i></span></div>
+      <div class="sc"><span class="k">相対力・反発</span><span class="n">11.9<small>/12</small></span>
+        <span class="bar mini"><i class="bull" style="width: 99%"></i></span></div>
       
       
       <div class="sc"><span class="k">保有のしやすさ</span><span class="n">1.6<small>/6</small></span>
@@ -368,16 +371,16 @@
     <section class="block pullback">
       <h4>【押し目状況】</h4>
       <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-9%（52週高値比）</li><li>✅ 50日線付近（乖離-2.1%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.51倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+10.8%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-9%（52週高値比）</li><li>✅ 50日線付近（乖離-2.1%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.51倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+11.6%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
       </ul>
     </section>
 
     
-    <section class="block lead lead-flat">
-      <h4>【外部環境】<span class="lead-head">🟡 化学への影響は小さめ</span></h4>
+    <section class="block lead lead-bad">
+      <h4>【外部環境】<span class="lead-head">🔴 化学に逆風</span></h4>
       
       <ul>
-        <li class="ld-flat">➖ S&amp;P500横ばい（+0.0%）</li><li class="ld-flat">➖ WTI原油横ばい（+0.5%）</li>
+        <li class="ld-bad">⚠ S&amp;P500下落（-2.9%）</li><li class="ld-flat">➖ WTI原油横ばい（-0.7%）</li>
       </ul>
       <p class="hint">直近の米国市場などの動きです。順位への影響はごく小さく、押し目・業績・開示の評価が主役です。</p>
       
@@ -387,7 +390,7 @@
     <section class="block earn earn-ample">
       <h4>【決算状況】</h4>
       <ul>
-        <li>決算まで29営業日（01/25発表予定）</li>
+        <li>決算まで28営業日（01/25発表予定）</li>
         
         
       </ul>
@@ -448,7 +451,7 @@
     
     <p class="rank-move same">
       ＝ 順位変わらず
-      <span>（前回 3位 → 今回 3位／総合点 +1.0）</span>
+      <span>（前回 3位 → 今回 3位／総合点 -0.5）</span>
     </p>
     
 
@@ -460,11 +463,11 @@
       </div>
       <div class="kpi score-kpi">
         <span class="k">総合点（並び順）</span>
-        <span class="v big">74.5</span>
-        <span class="bar"><i class="bull" style="width: 74.5%"></i></span>
+        <span class="v big">73.0</span>
+        <span class="bar"><i class="bull" style="width: 73.0%"></i></span>
       </div>
     </div>
-    <p class="formula">総合点 ＝ 押し目スコア66.2 ＋ イベント点+8（TDnet）
+    <p class="formula">総合点 ＝ 押し目スコア66.6 ＋ イベント点+8（TDnet）
       
       <b>※地合いの減点 -15点を反映済み</b></p>
     
@@ -489,8 +492,8 @@
         <span class="bar mini"><i class="bull" style="width: 100%"></i></span></div>
       
       
-      <div class="sc"><span class="k">相対力・反発</span><span class="n">9.2<small>/12</small></span>
-        <span class="bar mini"><i class="bull" style="width: 77%"></i></span></div>
+      <div class="sc"><span class="k">相対力・反発</span><span class="n">9.6<small>/12</small></span>
+        <span class="bar mini"><i class="bull" style="width: 80%"></i></span></div>
       
       
       <div class="sc"><span class="k">保有のしやすさ</span><span class="n">6.0<small>/6</small></span>
@@ -526,16 +529,16 @@
     <section class="block pullback">
       <h4>【押し目状況】</h4>
       <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-7%（52週高値比）</li><li>✅ 50日線付近（乖離-3.2%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.64倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+3.6%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-7%（52週高値比）</li><li>✅ 50日線付近（乖離-3.2%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.64倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+4.4%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
       </ul>
     </section>
 
     
-    <section class="block lead lead-flat">
-      <h4>【外部環境】<span class="lead-head">🟡 化学への影響は小さめ</span></h4>
+    <section class="block lead lead-bad">
+      <h4>【外部環境】<span class="lead-head">🔴 化学に逆風</span></h4>
       
       <ul>
-        <li class="ld-flat">➖ S&amp;P500横ばい（+0.0%）</li><li class="ld-flat">➖ WTI原油横ばい（+0.5%）</li>
+        <li class="ld-bad">⚠ S&amp;P500下落（-2.9%）</li><li class="ld-flat">➖ WTI原油横ばい（-0.7%）</li>
       </ul>
       <p class="hint">直近の米国市場などの動きです。順位への影響はごく小さく、押し目・業績・開示の評価が主役です。</p>
       
@@ -545,7 +548,7 @@
     <section class="block earn earn-passed">
       <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
       <ul>
-        <li>決算通過後18営業日（11/13発表）</li>
+        <li>決算通過後19営業日（11/13発表）</li>
         
         <li>✅ 決算通過後の基本加点 +3／好材料：上方修正・最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
       </ul>
@@ -573,7 +576,7 @@
     </section>
 
     <details class="legacy">
-      <summary>補助指標：従来の「今強い」スコア（この銘柄は従来8位）</summary>
+      <summary>補助指標：従来の「今強い」スコア（この銘柄は従来9位）</summary>
       <p class="hint">総合点35（基本19＋イベント16）／ 期待値点35
         ／ トレンド0・需給4・業績11・市場4
         。値が高いほど「いま勢いがある」状態で、押し目の良さとは別の指標です。</p>
@@ -593,163 +596,10 @@
   </article>
   
   
-  <article class="card stock  is-new" id="rank-4">
-    
-    <div class="new-banner">🆕 新規ランクイン！<span>前回：圏外（上位30位にも入っていませんでした） → 今回 4位</span></div>
+  <article class="card stock " id="rank-4">
     
     <header class="stock-head">
       <div class="rank r4">4</div>
-      <div class="ident">
-        <h3>ＡＤＥＫＡ</h3>
-        <p class="sub">4401 ・ プライム ・ 化学</p>
-      </div>
-      <span class="pill bull" title="">押し目良好</span>
-    </header>
-    
-
-    <div class="kpis">
-      <div class="kpi">
-        <span class="k">前営業日の終値</span>
-        <span class="v">¥4,365</span>
-        <span class="chg up">前日比 +1.1%</span>
-      </div>
-      <div class="kpi score-kpi">
-        <span class="k">総合点（並び順）</span>
-        <span class="v big">72.8</span>
-        <span class="bar"><i class="bull" style="width: 72.8%"></i></span>
-      </div>
-    </div>
-    <p class="formula">総合点 ＝ 押し目スコア61.5 ＋ イベント点+11（TDnet）
-      
-      <b>※地合いの減点 -15点を反映済み</b></p>
-    
-    <div class="e10" data-code="4401"><span class="e10-title">⏰ 10時判定</span> <span class="e10-body e10-wait">10:30までに自動で追記されます（順位は変わりません）</span></div>
-
-    <div class="scores" aria-label="押し目スコアの内訳">
-      
-      
-      <div class="sc"><span class="k">長期トレンド</span><span class="n">11.2<small>/15</small></span>
-        <span class="bar mini"><i class="bull" style="width: 75%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">高値からの調整</span><span class="n">15.5<small>/16</small></span>
-        <span class="bar mini"><i class="bull" style="width: 97%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">50日線に接近</span><span class="n">7.3<small>/8</small></span>
-        <span class="bar mini"><i class="bull" style="width: 91%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">出来高の収縮</span><span class="n">4.6<small>/5</small></span>
-        <span class="bar mini"><i class="bull" style="width: 92%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">相対力・反発</span><span class="n">8.8<small>/12</small></span>
-        <span class="bar mini"><i class="bull" style="width: 73%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">保有のしやすさ</span><span class="n">3.3<small>/6</small></span>
-        <span class="bar mini"><i class="mild" style="width: 55%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">業績・還元</span><span class="n">22.9<small>/28</small></span>
-        <span class="bar mini"><i class="bull" style="width: 82%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">地合い</span><span class="n">-15.0<small>/10</small></span>
-        <span class="bar mini"><i class="neutral" style="width: 0%"></i></span></div>
-      
-    </div>
-
-    <section class="block events">
-      <h4>【強み】</h4>
-      <ul>
-        
-        <li>✅ 最高益更新（直近12か月の営業利益が過去最高）</li>
-        
-        <li>✅ 増配（TDnet 11/11）</li>
-        
-        <li>✅ 自社株買いを実施（時価総額の3.4%）</li>
-        
-        <li>✅ 上方修正（TDnet 11/11）</li>
-        
-      </ul>
-    </section>
-
-    <section class="block pullback">
-      <h4>【押し目状況】</h4>
-      <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-11%（52週高値比）</li><li>✅ 50日線付近（乖離-1.6%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.74倍）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
-      </ul>
-    </section>
-
-    
-    <section class="block lead lead-flat">
-      <h4>【外部環境】<span class="lead-head">🟡 化学への影響は小さめ</span></h4>
-      
-      <ul>
-        <li class="ld-flat">➖ S&amp;P500横ばい（+0.0%）</li><li class="ld-flat">➖ WTI原油横ばい（+0.5%）</li>
-      </ul>
-      <p class="hint">直近の米国市場などの動きです。順位への影響はごく小さく、押し目・業績・開示の評価が主役です。</p>
-      
-    </section>
-    
-
-    <section class="block earn earn-passed">
-      <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
-      <ul>
-        <li>決算通過後20営業日（11/11発表）</li>
-        
-        <li>✅ 決算通過後の基本加点 +3／好材料：増配・上方修正・最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
-      </ul>
-    </section>
-
-    <section class="block risk">
-      <h4>【注意事項】</h4>
-      <ul>
-        <li class="lv-mid">⚠ 市場全体が下落基調（地合い減点で総合点が下がっています）</li><li class="lv-low">⚠ 強みの一部は会社・アナリストの予想に基づく（外れることがあります）</li>
-      </ul>
-      
-      <table class="stoptbl" aria-label="ATRベースの撤退ライン">
-        <tr><th>現在値</th><td>¥4,365</td></tr>
-        <tr><th>ATR（14日）</th><td>¥145.8（3.3%）</td></tr>
-        <tr><th>推奨撤退ライン</th><td><b>¥4,057</b>（200日線−ATR：¥4,203−ATR）</td></tr>
-        <tr><th>リスク幅</th><td><b>7.1%</b>（終値でこの線を明確に割ったら見直す目安）</td></tr>
-      </table>
-      
-    </section>
-
-    <section class="block easy">
-      <h4>💡 なぜ選ばれた？</h4>
-      <p>高値から-11%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・上方修正など業績・株主還元も良好。長期の上昇トレンドは継続。</p>
-      <p class="indicators">RSI 54：勢いあり（適温）　／　MACD：下げ止まり、上向きに転換</p>
-    </section>
-
-    <details class="legacy">
-      <summary>補助指標：従来の「今強い」スコア（この銘柄は従来5位）</summary>
-      <p class="hint">総合点47（基本35＋イベント12）／ 期待値点47
-        ／ トレンド16・需給4・業績11・市場4
-        。値が高いほど「いま勢いがある」状態で、押し目の良さとは別の指標です。</p>
-    </details>
-
-    <div class="chart">
-      <svg viewBox="0 0 320 150" class="candle" role="img" aria-label="直近60日のローソク足と25日・50日移動平均線"><line class="dn" x1="8.6" x2="8.6" y1="60.5" y2="65.9"/><rect class="dn" x="7.0" y="61.9" width="3.2" height="0.8"/><rect class="vol dn" x="7.0" y="138.2" width="3.2" height="5.8"/><line class="up" x1="13.7" x2="13.7" y1="65.3" y2="76.3"/><rect class="up" x="12.1" y="68.1" width="3.2" height="5.0"/><rect class="vol up" x="12.1" y="136.3" width="3.2" height="7.7"/><line class="up" x1="18.8" x2="18.8" y1="64.6" y2="78.3"/><rect class="up" x="17.2" y="65.6" width="3.2" height="6.9"/><rect class="vol up" x="17.2" y="134.9" width="3.2" height="9.1"/><line class="up" x1="24.0" x2="24.0" y1="58.3" y2="67.6"/><rect class="up" x="22.4" y="63.6" width="3.2" height="2.0"/><rect class="vol up" x="22.4" y="136.6" width="3.2" height="7.4"/><line class="up" x1="29.1" x2="29.1" y1="48.4" y2="57.7"/><rect class="up" x="27.5" y="49.5" width="3.2" height="8.1"/><rect class="vol up" x="27.5" y="134.9" width="3.2" height="9.1"/><line class="dn" x1="34.2" x2="34.2" y1="45.6" y2="50.7"/><rect class="dn" x="32.6" y="47.1" width="3.2" height="1.1"/><rect class="vol dn" x="32.6" y="137.6" width="3.2" height="6.4"/><line class="dn" x1="39.4" x2="39.4" y1="42.9" y2="51.1"/><rect class="dn" x="37.8" y="45.8" width="3.2" height="2.8"/><rect class="vol dn" x="37.8" y="133.9" width="3.2" height="10.1"/><line class="up" x1="44.5" x2="44.5" y1="42.9" y2="46.5"/><rect class="up" x="42.9" y="43.6" width="3.2" height="0.8"/><rect class="vol up" x="42.9" y="136.5" width="3.2" height="7.5"/><line class="up" x1="49.6" x2="49.6" y1="40.0" y2="45.8"/><rect class="up" x="48.0" y="40.8" width="3.2" height="3.0"/><rect class="vol up" x="48.0" y="136.1" width="3.2" height="7.9"/><line class="dn" x1="54.8" x2="54.8" y1="39.8" y2="48.9"/><rect class="dn" x="53.2" y="40.8" width="3.2" height="8.1"/><rect class="vol dn" x="53.2" y="133.9" width="3.2" height="10.1"/><line class="up" x1="59.9" x2="59.9" y1="44.1" y2="49.1"/><rect class="up" x="58.3" y="46.0" width="3.2" height="1.6"/><rect class="vol up" x="58.3" y="137.9" width="3.2" height="6.1"/><line class="up" x1="65.0" x2="65.0" y1="38.6" y2="45.7"/><rect class="up" x="63.4" y="38.6" width="3.2" height="5.5"/><rect class="vol up" x="63.4" y="134.3" width="3.2" height="9.7"/><line class="dn" x1="70.2" x2="70.2" y1="35.5" y2="42.6"/><rect class="dn" x="68.6" y="37.3" width="3.2" height="0.8"/><rect class="vol dn" x="68.6" y="133.9" width="3.2" height="10.1"/><line class="up" x1="75.3" x2="75.3" y1="34.7" y2="44.0"/><rect class="up" x="73.7" y="37.9" width="3.2" height="5.0"/><rect class="vol up" x="73.7" y="136.5" width="3.2" height="7.5"/><line class="up" x1="80.4" x2="80.4" y1="25.7" y2="32.5"/><rect class="up" x="78.8" y="25.7" width="3.2" height="5.3"/><rect class="vol up" x="78.8" y="136.3" width="3.2" height="7.7"/><line class="up" x1="85.6" x2="85.6" y1="15.9" y2="27.7"/><rect class="up" x="84.0" y="18.6" width="3.2" height="6.2"/><rect class="vol up" x="84.0" y="135.9" width="3.2" height="8.1"/><line class="up" x1="90.7" x2="90.7" y1="13.6" y2="21.1"/><rect class="up" x="89.1" y="18.3" width="3.2" height="0.8"/><rect class="vol up" x="89.1" y="133.1" width="3.2" height="10.9"/><line class="up" x1="95.8" x2="95.8" y1="7.1" y2="22.9"/><rect class="up" x="94.2" y="18.2" width="3.2" height="1.4"/><rect class="vol up" x="94.2" y="130.7" width="3.2" height="13.3"/><line class="up" x1="101.0" x2="101.0" y1="9.4" y2="28.1"/><rect class="up" x="99.4" y="9.4" width="3.2" height="14.0"/><rect class="vol up" x="99.4" y="133.6" width="3.2" height="10.4"/><line class="dn" x1="106.1" x2="106.1" y1="9.4" y2="23.0"/><rect class="dn" x="104.5" y="15.9" width="3.2" height="0.9"/><rect class="vol dn" x="104.5" y="134.9" width="3.2" height="9.1"/><line class="dn" x1="111.2" x2="111.2" y1="6.0" y2="17.9"/><rect class="dn" x="109.6" y="13.9" width="3.2" height="0.9"/><rect class="vol dn" x="109.6" y="135.1" width="3.2" height="8.9"/><line class="dn" x1="116.4" x2="116.4" y1="19.0" y2="38.6"/><rect class="dn" x="114.8" y="19.0" width="3.2" height="12.6"/><rect class="vol dn" x="114.8" y="127.7" width="3.2" height="16.3"/><line class="dn" x1="121.5" x2="121.5" y1="22.4" y2="30.5"/><rect class="dn" x="119.9" y="24.5" width="3.2" height="1.6"/><rect class="vol dn" x="119.9" y="135.3" width="3.2" height="8.7"/><line class="up" x1="126.6" x2="126.6" y1="24.2" y2="37.6"/><rect class="up" x="125.0" y="26.9" width="3.2" height="5.4"/><rect class="vol up" x="125.0" y="136.3" width="3.2" height="7.7"/><line class="dn" x1="131.8" x2="131.8" y1="26.7" y2="40.5"/><rect class="dn" x="130.2" y="26.9" width="3.2" height="10.9"/><rect class="vol dn" x="130.2" y="136.4" width="3.2" height="7.6"/><line class="dn" x1="136.9" x2="136.9" y1="30.9" y2="36.1"/><rect class="dn" x="135.3" y="31.5" width="3.2" height="1.2"/><rect class="vol dn" x="135.3" y="137.6" width="3.2" height="6.4"/><line class="dn" x1="142.0" x2="142.0" y1="31.8" y2="50.6"/><rect class="dn" x="140.4" y="32.1" width="3.2" height="14.4"/><rect class="vol dn" x="140.4" y="134.9" width="3.2" height="9.1"/><line class="up" x1="147.2" x2="147.2" y1="48.0" y2="61.9"/><rect class="up" x="145.6" y="48.7" width="3.2" height="4.7"/><rect class="vol up" x="145.6" y="130.5" width="3.2" height="13.5"/><line class="dn" x1="152.3" x2="152.3" y1="45.1" y2="53.6"/><rect class="dn" x="150.7" y="45.1" width="3.2" height="7.5"/><rect class="vol dn" x="150.7" y="134.2" width="3.2" height="9.8"/><line class="up" x1="157.4" x2="157.4" y1="37.2" y2="43.4"/><rect class="up" x="155.8" y="41.8" width="3.2" height="0.9"/><rect class="vol up" x="155.8" y="133.3" width="3.2" height="10.7"/><line class="dn" x1="162.6" x2="162.6" y1="28.2" y2="36.8"/><rect class="dn" x="161.0" y="32.8" width="3.2" height="0.8"/><rect class="vol dn" x="161.0" y="130.3" width="3.2" height="13.7"/><line class="dn" x1="167.7" x2="167.7" y1="32.4" y2="42.5"/><rect class="dn" x="166.1" y="32.4" width="3.2" height="4.6"/><rect class="vol dn" x="166.1" y="129.6" width="3.2" height="14.4"/><line class="dn" x1="172.8" x2="172.8" y1="35.8" y2="50.0"/><rect class="dn" x="171.2" y="37.4" width="3.2" height="10.3"/><rect class="vol dn" x="171.2" y="132.6" width="3.2" height="11.4"/><line class="up" x1="178.0" x2="178.0" y1="45.5" y2="53.5"/><rect class="up" x="176.4" y="46.9" width="3.2" height="3.3"/><rect class="vol up" x="176.4" y="134.0" width="3.2" height="10.0"/><line class="dn" x1="183.1" x2="183.1" y1="42.9" y2="71.1"/><rect class="dn" x="181.5" y="44.1" width="3.2" height="10.8"/><rect class="vol dn" x="181.5" y="128.7" width="3.2" height="15.3"/><line class="dn" x1="188.2" x2="188.2" y1="45.8" y2="73.6"/><rect class="dn" x="186.6" y="46.3" width="3.2" height="21.7"/><rect class="vol dn" x="186.6" y="124.6" width="3.2" height="19.4"/><line class="up" x1="193.4" x2="193.4" y1="93.1" y2="105.8"/><rect class="up" x="191.8" y="93.9" width="3.2" height="9.4"/><rect class="vol up" x="191.8" y="128.2" width="3.2" height="15.8"/><line class="up" x1="198.5" x2="198.5" y1="76.5" y2="92.6"/><rect class="up" x="196.9" y="86.2" width="3.2" height="2.5"/><rect class="vol up" x="196.9" y="133.9" width="3.2" height="10.1"/><line class="up" x1="203.6" x2="203.6" y1="63.6" y2="74.3"/><rect class="up" x="202.0" y="67.3" width="3.2" height="3.3"/><rect class="vol up" x="202.0" y="131.6" width="3.2" height="12.4"/><line class="up" x1="208.8" x2="208.8" y1="44.1" y2="70.9"/><rect class="up" x="207.2" y="58.4" width="3.2" height="6.6"/><rect class="vol up" x="207.2" y="118.0" width="3.2" height="26.0"/><line class="up" x1="213.9" x2="213.9" y1="50.3" y2="62.2"/><rect class="up" x="212.3" y="56.8" width="3.2" height="2.4"/><rect class="vol up" x="212.3" y="130.0" width="3.2" height="14.0"/><line class="dn" x1="219.0" x2="219.0" y1="49.3" y2="62.9"/><rect class="dn" x="217.4" y="49.7" width="3.2" height="11.2"/><rect class="vol dn" x="217.4" y="135.4" width="3.2" height="8.6"/><line class="dn" x1="224.2" x2="224.2" y1="58.2" y2="71.5"/><rect class="dn" x="222.6" y="58.9" width="3.2" height="10.5"/><rect class="vol dn" x="222.6" y="135.1" width="3.2" height="8.9"/><line class="dn" x1="229.3" x2="229.3" y1="73.4" y2="80.5"/><rect class="dn" x="227.7" y="76.4" width="3.2" height="2.1"/><rect class="vol dn" x="227.7" y="136.3" width="3.2" height="7.7"/><line class="dn" x1="234.4" x2="234.4" y1="71.7" y2="90.7"/><rect class="dn" x="232.8" y="72.1" width="3.2" height="10.3"/><rect class="vol dn" x="232.8" y="131.4" width="3.2" height="12.6"/><line class="dn" x1="239.6" x2="239.6" y1="82.9" y2="94.1"/><rect class="dn" x="238.0" y="84.0" width="3.2" height="6.9"/><rect class="vol dn" x="238.0" y="133.0" width="3.2" height="11.0"/><line class="dn" x1="244.7" x2="244.7" y1="98.6" y2="114.0"/><rect class="dn" x="243.1" y="101.5" width="3.2" height="9.6"/><rect class="vol dn" x="243.1" y="129.4" width="3.2" height="14.6"/><line class="up" x1="249.8" x2="249.8" y1="89.3" y2="100.3"/><rect class="up" x="248.2" y="93.8" width="3.2" height="3.2"/><rect class="vol up" x="248.2" y="133.7" width="3.2" height="10.3"/><line class="dn" x1="255.0" x2="255.0" y1="98.5" y2="104.6"/><rect class="dn" x="253.4" y="100.8" width="3.2" height="1.5"/><rect class="vol dn" x="253.4" y="135.7" width="3.2" height="8.3"/><line class="dn" x1="260.1" x2="260.1" y1="95.4" y2="104.6"/><rect class="dn" x="258.5" y="95.4" width="3.2" height="7.0"/><rect class="vol dn" x="258.5" y="138.3" width="3.2" height="5.7"/><line class="up" x1="265.2" x2="265.2" y1="88.5" y2="101.9"/><rect class="up" x="263.6" y="91.2" width="3.2" height="10.8"/><rect class="vol up" x="263.6" y="135.8" width="3.2" height="8.2"/><line class="up" x1="270.4" x2="270.4" y1="78.8" y2="86.8"/><rect class="up" x="268.8" y="82.3" width="3.2" height="1.8"/><rect class="vol up" x="268.8" y="135.5" width="3.2" height="8.5"/><line class="up" x1="275.5" x2="275.5" y1="68.8" y2="83.5"/><rect class="up" x="273.9" y="72.4" width="3.2" height="11.0"/><rect class="vol up" x="273.9" y="135.0" width="3.2" height="9.0"/><line class="dn" x1="280.6" x2="280.6" y1="62.0" y2="70.5"/><rect class="dn" x="279.0" y="68.9" width="3.2" height="1.5"/><rect class="vol dn" x="279.0" y="135.2" width="3.2" height="8.8"/><line class="up" x1="285.8" x2="285.8" y1="58.8" y2="70.5"/><rect class="up" x="284.2" y="58.8" width="3.2" height="11.7"/><rect class="vol up" x="284.2" y="137.7" width="3.2" height="6.3"/><line class="dn" x1="290.9" x2="290.9" y1="52.4" y2="74.7"/><rect class="dn" x="289.3" y="55.3" width="3.2" height="16.0"/><rect class="vol dn" x="289.3" y="135.3" width="3.2" height="8.7"/><line class="dn" x1="296.0" x2="296.0" y1="64.3" y2="77.7"/><rect class="dn" x="294.4" y="68.5" width="3.2" height="4.2"/><rect class="vol dn" x="294.4" y="136.1" width="3.2" height="7.9"/><line class="up" x1="301.2" x2="301.2" y1="66.3" y2="82.8"/><rect class="up" x="299.6" y="66.7" width="3.2" height="12.3"/><rect class="vol up" x="299.6" y="138.3" width="3.2" height="5.7"/><line class="up" x1="306.3" x2="306.3" y1="66.7" y2="75.9"/><rect class="up" x="304.7" y="67.5" width="3.2" height="6.2"/><rect class="vol up" x="304.7" y="137.2" width="3.2" height="6.8"/><line class="dn" x1="311.4" x2="311.4" y1="56.1" y2="67.7"/><rect class="dn" x="309.8" y="60.5" width="3.2" height="2.2"/><rect class="vol dn" x="309.8" y="136.4" width="3.2" height="7.6"/><polyline class="ma25" points="8.6,45.5 13.7,44.5 18.8,45.7 24.0,47.0 29.1,47.9 34.2,48.4 39.4,49.2 44.5,49.7 49.6,49.8 54.8,49.6 59.9,49.5 65.0,49.1 70.2,48.6 75.3,48.2 80.4,47.5 85.6,46.6 90.7,45.6 95.8,44.7 101.0,44.0 106.1,43.0 111.2,41.8 116.4,41.1 121.5,40.2 126.6,38.5 131.8,37.7 136.9,36.6 142.0,35.7 147.2,35.0 152.3,34.6 157.4,34.3 162.6,33.7 167.7,33.2 172.8,33.4 178.0,33.6 183.1,33.9 188.2,34.7 193.4,37.0 198.5,38.9 203.6,40.1 208.8,41.4 213.9,42.9 219.0,44.6 224.2,46.7 229.3,49.4 234.4,52.0 239.6,55.1 244.7,58.3 249.8,61.0 255.0,64.0 260.1,66.6 265.2,68.9 270.4,70.3 275.5,71.3 280.6,72.0 285.8,72.7 290.9,74.2 296.0,75.6 301.2,76.4 306.3,77.2 311.4,77.5"/><polyline class="ma75" points="8.6,71.0 13.7,70.7 18.8,70.2 24.0,69.9 29.1,69.3 34.2,68.5 39.4,67.6 44.5,66.7 49.6,65.7 54.8,64.8 59.9,64.0 65.0,63.2 70.2,62.2 75.3,60.9 80.4,59.5 85.6,58.0 90.7,56.5 95.8,54.8 101.0,53.0 106.1,51.0 111.2,48.8 116.4,47.1 121.5,45.5 126.6,43.8 131.8,42.3 136.9,41.0 142.0,40.1 147.2,40.3 152.3,40.8 157.4,41.1 162.6,41.1 167.7,41.2 172.8,41.5 178.0,41.7 183.1,41.7 188.2,42.1 193.4,43.0 198.5,43.8 203.6,44.2 208.8,44.4 213.9,44.8 219.0,45.1 224.2,45.7 229.3,46.7 234.4,47.5 239.6,48.5 244.7,49.7 249.8,50.6 255.0,51.3 260.1,52.2 265.2,52.7 270.4,53.0 275.5,53.2 280.6,53.3 285.8,53.5 290.9,53.9 296.0,54.4 301.2,54.9 306.3,55.4 311.4,55.7"/></svg>
-      <p class="legend"><span class="l-up">陽線</span><span class="l-dn">陰線</span><span class="l-ma25">25日線</span><span class="l-ma75">50日線</span>／ 下の棒は出来高（直近60日）</p>
-      <button class="btn" type="button" data-code="4401" onclick="toggleTV(this)">📈 TradingViewで詳しく見る</button>
-      <div class="tv" id="tv-4401" hidden>
-        <div id="tvc-4401" class="tv-box"></div>
-        <a class="tv-link" href="https://jp.tradingview.com/chart/?symbol=TSE%3A4401" target="_blank" rel="noopener">TradingViewで開く ↗</a>
-      </div>
-    </div>
-
-    
-  </article>
-  
-  
-  <article class="card stock " id="rank-5">
-    
-    <header class="stock-head">
-      <div class="rank r5">5</div>
       <div class="ident">
         <h3>ミスミグループ本社</h3>
         <p class="sub">9962 ・ プライム ・ 卸売業</p>
@@ -758,8 +608,8 @@
     </header>
     
     <p class="rank-move down">
-      ▼ 4位下降
-      <span>（前回 1位 → 今回 5位／総合点 -6.0）</span>
+      ▼ 3位下降
+      <span>（前回 1位 → 今回 4位／総合点 -5.8）</span>
     </p>
     
 
@@ -771,11 +621,11 @@
       </div>
       <div class="kpi score-kpi">
         <span class="k">総合点（並び順）</span>
-        <span class="v big">72.2</span>
-        <span class="bar"><i class="bull" style="width: 72.2%"></i></span>
+        <span class="v big">72.4</span>
+        <span class="bar"><i class="bull" style="width: 72.4%"></i></span>
       </div>
     </div>
-    <p class="formula">総合点 ＝ 押し目スコア64.5 ＋ イベント点+8（TDnet）
+    <p class="formula">総合点 ＝ 押し目スコア64.7 ＋ イベント点+8（TDnet）
       
       <b>※地合いの減点 -15点を反映済み</b></p>
     
@@ -800,8 +650,8 @@
         <span class="bar mini"><i class="bull" style="width: 76%"></i></span></div>
       
       
-      <div class="sc"><span class="k">相対力・反発</span><span class="n">8.3<small>/12</small></span>
-        <span class="bar mini"><i class="mild" style="width: 69%"></i></span></div>
+      <div class="sc"><span class="k">相対力・反発</span><span class="n">8.5<small>/12</small></span>
+        <span class="bar mini"><i class="bull" style="width: 71%"></i></span></div>
       
       
       <div class="sc"><span class="k">保有のしやすさ</span><span class="n">0.7<small>/6</small></span>
@@ -835,7 +685,7 @@
     <section class="block pullback">
       <h4>【押し目状況】</h4>
       <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-12%（52週高値比）</li><li>✅ 50日線付近（乖離-2.1%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.82倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+9.7%上回る）</li>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-12%（52週高値比）</li><li>✅ 50日線付近（乖離-2.1%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.82倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+10.5%上回る）</li>
       </ul>
     </section>
 
@@ -844,7 +694,7 @@
     <section class="block earn earn-passed">
       <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
       <ul>
-        <li>決算通過後27営業日（10/30発表）</li>
+        <li>決算通過後28営業日（10/30発表）</li>
         
         <li>✅ 決算通過後の基本加点 +3／好材料：増配・上方修正・最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
       </ul>
@@ -892,166 +742,10 @@
   </article>
   
   
-  <article class="card stock " id="rank-6">
+  <article class="card stock " id="rank-5">
     
     <header class="stock-head">
-      <div class="rank r6">6</div>
-      <div class="ident">
-        <h3>リクルートホールディングス</h3>
-        <p class="sub">6098 ・ プライム ・ サービス業</p>
-      </div>
-      <span class="pill bull" title="">押し目良好</span>
-    </header>
-    
-    <p class="rank-move same">
-      ＝ 順位変わらず
-      <span>（前回 6位 → 今回 6位／総合点 +0.0）</span>
-    </p>
-    
-
-    <div class="kpis">
-      <div class="kpi">
-        <span class="k">前営業日の終値</span>
-        <span class="v">¥17,715</span>
-        <span class="chg up">前日比 +0.2%</span>
-      </div>
-      <div class="kpi score-kpi">
-        <span class="k">総合点（並び順）</span>
-        <span class="v big">71.8</span>
-        <span class="bar"><i class="bull" style="width: 71.8%"></i></span>
-      </div>
-    </div>
-    <p class="formula">総合点 ＝ 押し目スコア68.9 ＋ イベント点+4（TDnet）
-      
-      <b>※地合いの減点 -15点を反映済み</b></p>
-    
-    <div class="e10" data-code="6098"><span class="e10-title">⏰ 10時判定</span> <span class="e10-body e10-wait">10:30までに自動で追記されます（順位は変わりません）</span></div>
-
-    <div class="scores" aria-label="押し目スコアの内訳">
-      
-      
-      <div class="sc"><span class="k">長期トレンド</span><span class="n">15.0<small>/15</small></span>
-        <span class="bar mini"><i class="bull" style="width: 100%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">高値からの調整</span><span class="n">14.5<small>/16</small></span>
-        <span class="bar mini"><i class="bull" style="width: 91%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">50日線に接近</span><span class="n">8.0<small>/8</small></span>
-        <span class="bar mini"><i class="bull" style="width: 100%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">出来高の収縮</span><span class="n">3.1<small>/5</small></span>
-        <span class="bar mini"><i class="mild" style="width: 62%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">相対力・反発</span><span class="n">12.0<small>/12</small></span>
-        <span class="bar mini"><i class="bull" style="width: 100%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">保有のしやすさ</span><span class="n">1.3<small>/6</small></span>
-        <span class="bar mini"><i class="neutral" style="width: 22%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">業績・還元</span><span class="n">27.0<small>/28</small></span>
-        <span class="bar mini"><i class="bull" style="width: 96%"></i></span></div>
-      
-      
-      <div class="sc"><span class="k">地合い</span><span class="n">-15.0<small>/10</small></span>
-        <span class="bar mini"><i class="neutral" style="width: 0%"></i></span></div>
-      
-    </div>
-
-    <section class="block events">
-      <h4>【強み】</h4>
-      <ul>
-        
-        <li>✅ 最高益更新（今期予想EPSが過去最高） <span class="badge">予想</span></li>
-        
-        <li>✅ 増配（+2%） <span class="badge">予想</span></li>
-        
-        <li>✅ 4年連続増配</li>
-        
-        <li>✅ 自社株買い（時価総額の3.4%）（TDnet 10/14）</li>
-        
-      </ul>
-    </section>
-
-    <section class="block pullback">
-      <h4>【押し目状況】</h4>
-      <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-8%（52週高値比）</li><li>✅ 50日線付近（乖離+0.1%）</li><li>✅ 相対力が強い（直近60日でTOPIXを+18.6%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
-      </ul>
-    </section>
-
-    
-    <section class="block lead lead-flat">
-      <h4>【外部環境】<span class="lead-head">🟡 情報・ソフトウェアへの影響は小さめ</span></h4>
-      
-      <ul>
-        <li class="ld-flat">➖ NASDAQ横ばい（+0.2%）</li><li class="ld-bad">⚠ IGV（米ソフトウェア）下落（-1.4%）</li>
-      </ul>
-      <p class="hint">直近の米国市場などの動きです。順位への影響はごく小さく、押し目・業績・開示の評価が主役です。</p>
-      
-    </section>
-    
-
-    <section class="block earn earn-passed">
-      <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
-      <ul>
-        <li>決算通過後20営業日（11/11発表）</li>
-        
-        <li>✅ 決算通過後の基本加点 +3／好材料：最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
-      </ul>
-    </section>
-
-    <section class="block risk">
-      <h4>【注意事項】</h4>
-      <ul>
-        <li class="lv-mid">⚠ 市場全体が下落基調（地合い減点で総合点が下がっています）</li><li class="lv-low">⚠ 強みの一部は会社・アナリストの予想に基づく（外れることがあります）</li>
-      </ul>
-      
-      <table class="stoptbl" aria-label="ATRベースの撤退ライン">
-        <tr><th>現在値</th><td>¥17,715</td></tr>
-        <tr><th>ATR（14日）</th><td>¥688（3.9%）</td></tr>
-        <tr><th>推奨撤退ライン</th><td><b>¥17,017</b>（50日線−ATR：¥17,705−ATR）</td></tr>
-        <tr><th>リスク幅</th><td><b>3.9%</b>（終値でこの線を明確に割ったら見直す目安）</td></tr>
-      </table>
-      
-    </section>
-
-    <section class="block easy">
-      <h4>💡 なぜ選ばれた？</h4>
-      <p>高値から-8%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・自社株買いなど業績・株主還元も良好。長期の上昇トレンドは継続。</p>
-      <p class="indicators">RSI 52：勢いあり（適温）　／　MACD：下げ止まり、上向きに転換</p>
-    </section>
-
-    <details class="legacy">
-      <summary>補助指標：従来の「今強い」スコア（この銘柄は従来1位）</summary>
-      <p class="hint">総合点57（基本45＋イベント12）／ 期待値点60
-        ／ トレンド24・需給4・業績15・市場2
-        。値が高いほど「いま勢いがある」状態で、押し目の良さとは別の指標です。</p>
-    </details>
-
-    <div class="chart">
-      <svg viewBox="0 0 320 150" class="candle" role="img" aria-label="直近60日のローソク足と25日・50日移動平均線"><line class="up" x1="8.6" x2="8.6" y1="82.3" y2="92.8"/><rect class="up" x="7.0" y="82.3" width="3.2" height="3.0"/><rect class="vol up" x="7.0" y="130.8" width="3.2" height="13.2"/><line class="dn" x1="13.7" x2="13.7" y1="84.5" y2="93.2"/><rect class="dn" x="12.1" y="85.2" width="3.2" height="4.3"/><rect class="vol dn" x="12.1" y="131.0" width="3.2" height="13.0"/><line class="up" x1="18.8" x2="18.8" y1="69.3" y2="82.7"/><rect class="up" x="17.2" y="69.3" width="3.2" height="12.0"/><rect class="vol up" x="17.2" y="129.8" width="3.2" height="14.2"/><line class="dn" x1="24.0" x2="24.0" y1="58.7" y2="66.8"/><rect class="dn" x="22.4" y="58.7" width="3.2" height="3.2"/><rect class="vol dn" x="22.4" y="131.9" width="3.2" height="12.1"/><line class="up" x1="29.1" x2="29.1" y1="54.5" y2="65.2"/><rect class="up" x="27.5" y="55.6" width="3.2" height="7.6"/><rect class="vol up" x="27.5" y="129.6" width="3.2" height="14.4"/><line class="up" x1="34.2" x2="34.2" y1="46.8" y2="57.3"/><rect class="up" x="32.6" y="49.6" width="3.2" height="7.1"/><rect class="vol up" x="32.6" y="133.8" width="3.2" height="10.2"/><line class="dn" x1="39.4" x2="39.4" y1="47.7" y2="59.0"/><rect class="dn" x="37.8" y="50.6" width="3.2" height="1.0"/><rect class="vol dn" x="37.8" y="131.0" width="3.2" height="13.0"/><line class="dn" x1="44.5" x2="44.5" y1="63.6" y2="79.2"/><rect class="dn" x="42.9" y="66.6" width="3.2" height="12.6"/><rect class="vol dn" x="42.9" y="127.3" width="3.2" height="16.7"/><line class="up" x1="49.6" x2="49.6" y1="70.0" y2="79.3"/><rect class="up" x="48.0" y="72.4" width="3.2" height="6.9"/><rect class="vol up" x="48.0" y="133.2" width="3.2" height="10.8"/><line class="up" x1="54.8" x2="54.8" y1="64.9" y2="75.4"/><rect class="up" x="53.2" y="70.1" width="3.2" height="2.3"/><rect class="vol up" x="53.2" y="133.6" width="3.2" height="10.4"/><line class="up" x1="59.9" x2="59.9" y1="64.6" y2="72.0"/><rect class="up" x="58.3" y="64.6" width="3.2" height="5.2"/><rect class="vol up" x="58.3" y="133.0" width="3.2" height="11.0"/><line class="up" x1="65.0" x2="65.0" y1="61.8" y2="69.2"/><rect class="up" x="63.4" y="62.7" width="3.2" height="2.7"/><rect class="vol up" x="63.4" y="132.4" width="3.2" height="11.6"/><line class="dn" x1="70.2" x2="70.2" y1="58.8" y2="66.0"/><rect class="dn" x="68.6" y="58.8" width="3.2" height="4.7"/><rect class="vol dn" x="68.6" y="134.1" width="3.2" height="9.9"/><line class="up" x1="75.3" x2="75.3" y1="64.3" y2="73.9"/><rect class="up" x="73.7" y="64.9" width="3.2" height="5.3"/><rect class="vol up" x="73.7" y="135.4" width="3.2" height="8.6"/><line class="up" x1="80.4" x2="80.4" y1="63.9" y2="69.7"/><rect class="up" x="78.8" y="65.9" width="3.2" height="2.8"/><rect class="vol up" x="78.8" y="136.2" width="3.2" height="7.8"/><line class="up" x1="85.6" x2="85.6" y1="55.7" y2="62.3"/><rect class="up" x="84.0" y="59.0" width="3.2" height="1.1"/><rect class="vol up" x="84.0" y="135.0" width="3.2" height="9.0"/><line class="up" x1="90.7" x2="90.7" y1="55.9" y2="61.7"/><rect class="up" x="89.1" y="58.5" width="3.2" height="0.8"/><rect class="vol up" x="89.1" y="135.7" width="3.2" height="8.3"/><line class="dn" x1="95.8" x2="95.8" y1="46.2" y2="55.5"/><rect class="dn" x="94.2" y="50.3" width="3.2" height="4.1"/><rect class="vol dn" x="94.2" y="133.3" width="3.2" height="10.7"/><line class="up" x1="101.0" x2="101.0" y1="41.9" y2="49.6"/><rect class="up" x="99.4" y="43.0" width="3.2" height="2.5"/><rect class="vol up" x="99.4" y="133.2" width="3.2" height="10.8"/><line class="up" x1="106.1" x2="106.1" y1="37.2" y2="43.1"/><rect class="up" x="104.5" y="37.6" width="3.2" height="0.8"/><rect class="vol up" x="104.5" y="132.7" width="3.2" height="11.3"/><line class="dn" x1="111.2" x2="111.2" y1="29.3" y2="39.4"/><rect class="dn" x="109.6" y="29.4" width="3.2" height="2.5"/><rect class="vol dn" x="109.6" y="133.7" width="3.2" height="10.3"/><line class="up" x1="116.4" x2="116.4" y1="30.2" y2="40.7"/><rect class="up" x="114.8" y="30.2" width="3.2" height="9.8"/><rect class="vol up" x="114.8" y="128.5" width="3.2" height="15.5"/><line class="dn" x1="121.5" x2="121.5" y1="16.1" y2="33.1"/><rect class="dn" x="119.9" y="28.7" width="3.2" height="0.8"/><rect class="vol dn" x="119.9" y="130.3" width="3.2" height="13.7"/><line class="up" x1="126.6" x2="126.6" y1="21.4" y2="36.8"/><rect class="up" x="125.0" y="22.1" width="3.2" height="14.8"/><rect class="vol up" x="125.0" y="134.6" width="3.2" height="9.4"/><line class="up" x1="131.8" x2="131.8" y1="21.6" y2="30.7"/><rect class="up" x="130.2" y="21.6" width="3.2" height="5.5"/><rect class="vol up" x="130.2" y="136.5" width="3.2" height="7.5"/><line class="dn" x1="136.9" x2="136.9" y1="14.1" y2="21.9"/><rect class="dn" x="135.3" y="16.6" width="3.2" height="4.1"/><rect class="vol dn" x="135.3" y="135.0" width="3.2" height="9.0"/><line class="dn" x1="142.0" x2="142.0" y1="6.0" y2="17.5"/><rect class="dn" x="140.4" y="13.4" width="3.2" height="0.8"/><rect class="vol dn" x="140.4" y="132.7" width="3.2" height="11.3"/><line class="up" x1="147.2" x2="147.2" y1="10.8" y2="21.4"/><rect class="up" x="145.6" y="16.2" width="3.2" height="1.3"/><rect class="vol up" x="145.6" y="129.9" width="3.2" height="14.1"/><line class="up" x1="152.3" x2="152.3" y1="16.3" y2="31.2"/><rect class="up" x="150.7" y="16.3" width="3.2" height="7.2"/><rect class="vol up" x="150.7" y="129.9" width="3.2" height="14.1"/><line class="dn" x1="157.4" x2="157.4" y1="13.5" y2="23.1"/><rect class="dn" x="155.8" y="19.5" width="3.2" height="3.6"/><rect class="vol dn" x="155.8" y="132.8" width="3.2" height="11.2"/><line class="dn" x1="162.6" x2="162.6" y1="14.1" y2="25.9"/><rect class="dn" x="161.0" y="19.9" width="3.2" height="1.6"/><rect class="vol dn" x="161.0" y="133.7" width="3.2" height="10.3"/><line class="dn" x1="167.7" x2="167.7" y1="18.0" y2="28.4"/><rect class="dn" x="166.1" y="18.3" width="3.2" height="1.4"/><rect class="vol dn" x="166.1" y="120.7" width="3.2" height="23.3"/><line class="up" x1="172.8" x2="172.8" y1="9.3" y2="19.6"/><rect class="up" x="171.2" y="13.4" width="3.2" height="4.0"/><rect class="vol up" x="171.2" y="134.1" width="3.2" height="9.9"/><line class="dn" x1="178.0" x2="178.0" y1="17.9" y2="39.9"/><rect class="dn" x="176.4" y="21.3" width="3.2" height="17.3"/><rect class="vol dn" x="176.4" y="130.6" width="3.2" height="13.4"/><line class="dn" x1="183.1" x2="183.1" y1="36.0" y2="55.8"/><rect class="dn" x="181.5" y="36.9" width="3.2" height="10.2"/><rect class="vol dn" x="181.5" y="123.7" width="3.2" height="20.3"/><line class="up" x1="188.2" x2="188.2" y1="22.9" y2="38.7"/><rect class="up" x="186.6" y="37.8" width="3.2" height="0.8"/><rect class="vol up" x="186.6" y="118.0" width="3.2" height="26.0"/><line class="dn" x1="193.4" x2="193.4" y1="43.3" y2="61.1"/><rect class="dn" x="191.8" y="54.2" width="3.2" height="4.3"/><rect class="vol dn" x="191.8" y="128.6" width="3.2" height="15.4"/><line class="up" x1="198.5" x2="198.5" y1="43.8" y2="57.9"/><rect class="up" x="196.9" y="44.8" width="3.2" height="12.9"/><rect class="vol up" x="196.9" y="132.3" width="3.2" height="11.7"/><line class="up" x1="203.6" x2="203.6" y1="37.4" y2="44.5"/><rect class="up" x="202.0" y="38.8" width="3.2" height="2.4"/><rect class="vol up" x="202.0" y="134.6" width="3.2" height="9.4"/><line class="up" x1="208.8" x2="208.8" y1="39.4" y2="50.2"/><rect class="up" x="207.2" y="44.0" width="3.2" height="6.1"/><rect class="vol up" x="207.2" y="131.0" width="3.2" height="13.0"/><line class="dn" x1="213.9" x2="213.9" y1="49.0" y2="68.5"/><rect class="dn" x="212.3" y="51.5" width="3.2" height="12.8"/><rect class="vol dn" x="212.3" y="128.1" width="3.2" height="15.9"/><line class="up" x1="219.0" x2="219.0" y1="40.0" y2="50.1"/><rect class="up" x="217.4" y="47.0" width="3.2" height="2.0"/><rect class="vol up" x="217.4" y="126.3" width="3.2" height="17.7"/><line class="dn" x1="224.2" x2="224.2" y1="45.0" y2="55.2"/><rect class="dn" x="222.6" y="50.1" width="3.2" height="1.7"/><rect class="vol dn" x="222.6" y="133.0" width="3.2" height="11.0"/><line class="up" x1="229.3" x2="229.3" y1="31.7" y2="47.7"/><rect class="up" x="227.7" y="34.0" width="3.2" height="12.3"/><rect class="vol up" x="227.7" y="131.0" width="3.2" height="13.0"/><line class="dn" x1="234.4" x2="234.4" y1="39.8" y2="50.2"/><rect class="dn" x="232.8" y="41.0" width="3.2" height="5.4"/><rect class="vol dn" x="232.8" y="132.5" width="3.2" height="11.5"/><line class="up" x1="239.6" x2="239.6" y1="36.5" y2="47.8"/><rect class="up" x="238.0" y="41.8" width="3.2" height="4.5"/><rect class="vol up" x="238.0" y="136.4" width="3.2" height="7.6"/><line class="dn" x1="244.7" x2="244.7" y1="45.1" y2="61.8"/><rect class="dn" x="243.1" y="49.4" width="3.2" height="12.4"/><rect class="vol dn" x="243.1" y="131.8" width="3.2" height="12.2"/><line class="up" x1="249.8" x2="249.8" y1="48.3" y2="63.6"/><rect class="up" x="248.2" y="50.1" width="3.2" height="8.4"/><rect class="vol up" x="248.2" y="132.2" width="3.2" height="11.8"/><line class="dn" x1="255.0" x2="255.0" y1="43.1" y2="58.1"/><rect class="dn" x="253.4" y="43.1" width="3.2" height="15.0"/><rect class="vol dn" x="253.4" y="125.2" width="3.2" height="18.8"/><line class="up" x1="260.1" x2="260.1" y1="49.4" y2="56.0"/><rect class="up" x="258.5" y="53.4" width="3.2" height="1.3"/><rect class="vol up" x="258.5" y="135.9" width="3.2" height="8.1"/><line class="dn" x1="265.2" x2="265.2" y1="56.7" y2="70.0"/><rect class="dn" x="263.6" y="60.6" width="3.2" height="4.0"/><rect class="vol dn" x="263.6" y="132.4" width="3.2" height="11.6"/><line class="up" x1="270.4" x2="270.4" y1="53.1" y2="63.8"/><rect class="up" x="268.8" y="54.6" width="3.2" height="2.9"/><rect class="vol up" x="268.8" y="127.0" width="3.2" height="17.0"/><line class="dn" x1="275.5" x2="275.5" y1="43.7" y2="64.9"/><rect class="dn" x="273.9" y="50.5" width="3.2" height="3.2"/><rect class="vol dn" x="273.9" y="135.5" width="3.2" height="8.5"/><line class="up" x1="280.6" x2="280.6" y1="40.0" y2="54.4"/><rect class="up" x="279.0" y="40.8" width="3.2" height="8.5"/><rect class="vol up" x="279.0" y="133.9" width="3.2" height="10.1"/><line class="dn" x1="285.8" x2="285.8" y1="47.7" y2="59.9"/><rect class="dn" x="284.2" y="49.0" width="3.2" height="3.7"/><rect class="vol dn" x="284.2" y="131.1" width="3.2" height="12.9"/><line class="dn" x1="290.9" x2="290.9" y1="55.3" y2="63.5"/><rect class="dn" x="289.3" y="58.4" width="3.2" height="0.8"/><rect class="vol dn" x="289.3" y="132.5" width="3.2" height="11.5"/><line class="dn" x1="296.0" x2="296.0" y1="52.2" y2="65.5"/><rect class="dn" x="294.4" y="53.6" width="3.2" height="10.6"/><rect class="vol dn" x="294.4" y="134.4" width="3.2" height="9.6"/><line class="up" x1="301.2" x2="301.2" y1="51.0" y2="68.1"/><rect class="up" x="299.6" y="51.1" width="3.2" height="16.2"/><rect class="vol up" x="299.6" y="133.1" width="3.2" height="10.9"/><line class="up" x1="306.3" x2="306.3" y1="43.2" y2="51.4"/><rect class="up" x="304.7" y="44.4" width="3.2" height="3.8"/><rect class="vol up" x="304.7" y="136.8" width="3.2" height="7.2"/><line class="up" x1="311.4" x2="311.4" y1="43.8" y2="51.3"/><rect class="up" x="309.8" y="43.8" width="3.2" height="7.5"/><rect class="vol up" x="309.8" y="137.1" width="3.2" height="6.9"/><polyline class="ma25" points="8.6,75.1 13.7,72.9 18.8,70.2 24.0,69.6 29.1,69.2 34.2,68.7 39.4,68.0 44.5,68.3 49.6,68.0 54.8,67.4 59.9,67.0 65.0,66.2 70.2,66.0 75.3,66.0 80.4,66.4 85.6,66.4 90.7,67.0 95.8,67.8 101.0,67.6 106.1,66.2 111.2,64.7 116.4,62.9 121.5,61.0 126.6,58.5 131.8,55.6 136.9,53.2 142.0,50.1 147.2,48.0 152.3,46.2 157.4,44.9 162.6,43.8 167.7,42.5 172.8,39.9 178.0,38.5 183.1,37.6 188.2,36.5 193.4,36.3 198.5,35.6 203.6,34.6 208.8,33.7 213.9,33.9 219.0,33.4 224.2,33.3 229.3,33.0 234.4,33.3 239.6,33.7 244.7,35.0 249.8,35.8 255.0,37.3 260.1,38.5 265.2,40.3 270.4,41.9 275.5,43.4 280.6,44.4 285.8,45.6 290.9,47.1 296.0,48.8 301.2,50.4 306.3,50.6 311.4,50.5"/><polyline class="ma75" points="8.6,114.0 13.7,112.4 18.8,110.4 24.0,108.4 29.1,106.2 34.2,104.1 39.4,102.0 44.5,100.6 49.6,98.9 54.8,97.2 59.9,95.5 65.0,93.8 70.2,92.1 75.3,90.5 80.4,89.0 85.6,87.1 90.7,85.2 95.8,83.1 101.0,80.9 106.1,78.7 111.2,76.5 116.4,74.3 121.5,71.9 126.6,69.3 131.8,66.6 136.9,64.1 142.0,61.5 147.2,59.1 152.3,57.9 157.4,57.1 162.6,56.2 167.7,55.2 172.8,54.1 178.0,53.3 183.1,52.5 188.2,51.7 193.4,51.3 198.5,50.8 203.6,50.3 208.8,50.0 213.9,50.1 219.0,50.2 224.2,50.6 229.3,50.3 234.4,49.8 239.6,49.2 244.7,49.0 249.8,48.4 255.0,47.9 260.1,47.1 265.2,46.7 270.4,46.0 275.5,45.7 280.6,45.3 285.8,45.2 290.9,45.4 296.0,45.7 301.2,45.1 306.3,44.5 311.4,44.0"/></svg>
-      <p class="legend"><span class="l-up">陽線</span><span class="l-dn">陰線</span><span class="l-ma25">25日線</span><span class="l-ma75">50日線</span>／ 下の棒は出来高（直近60日）</p>
-      <button class="btn" type="button" data-code="6098" onclick="toggleTV(this)">📈 TradingViewで詳しく見る</button>
-      <div class="tv" id="tv-6098" hidden>
-        <div id="tvc-6098" class="tv-box"></div>
-        <a class="tv-link" href="https://jp.tradingview.com/chart/?symbol=TSE%3A6098" target="_blank" rel="noopener">TradingViewで開く ↗</a>
-      </div>
-    </div>
-
-    
-  </article>
-  
-  
-  <article class="card stock " id="rank-7">
-    
-    <header class="stock-head">
-      <div class="rank r7">7</div>
+      <div class="rank r5">5</div>
       <div class="ident">
         <h3>パイロットコーポレーション</h3>
         <p class="sub">7846 ・ プライム ・ その他製品</p>
@@ -1060,8 +754,8 @@
     </header>
     
     <p class="rank-move down">
-      ▼ 3位下降
-      <span>（前回 4位 → 今回 7位／総合点 -1.7）</span>
+      ▼ 1位下降
+      <span>（前回 4位 → 今回 5位／総合点 -1.6）</span>
     </p>
     
 
@@ -1073,11 +767,11 @@
       </div>
       <div class="kpi score-kpi">
         <span class="k">総合点（並び順）</span>
-        <span class="v big">71.7</span>
-        <span class="bar"><i class="bull" style="width: 71.7%"></i></span>
+        <span class="v big">71.8</span>
+        <span class="bar"><i class="bull" style="width: 71.8%"></i></span>
       </div>
     </div>
-    <p class="formula">総合点 ＝ 押し目スコア65.5 ＋ イベント点+6（TDnet）
+    <p class="formula">総合点 ＝ 押し目スコア65.6 ＋ イベント点+6（TDnet）
       
       <b>※地合いの減点 -15点を反映済み</b></p>
     
@@ -1102,8 +796,8 @@
         <span class="bar mini"><i class="neutral" style="width: 0%"></i></span></div>
       
       
-      <div class="sc"><span class="k">相対力・反発</span><span class="n">10.0<small>/12</small></span>
-        <span class="bar mini"><i class="bull" style="width: 83%"></i></span></div>
+      <div class="sc"><span class="k">相対力・反発</span><span class="n">10.2<small>/12</small></span>
+        <span class="bar mini"><i class="bull" style="width: 85%"></i></span></div>
       
       
       <div class="sc"><span class="k">保有のしやすさ</span><span class="n">5.4<small>/6</small></span>
@@ -1139,7 +833,7 @@
     <section class="block pullback">
       <h4>【押し目状況】</h4>
       <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-5%（52週高値比）</li><li>✅ 50日線付近（乖離-1.2%）</li><li>✅ 相対力が強い（直近60日でTOPIXを+7.7%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-5%（52週高値比）</li><li>✅ 50日線付近（乖離-1.2%）</li><li>✅ 相対力が強い（直近60日でTOPIXを+8.5%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
       </ul>
     </section>
 
@@ -1148,7 +842,7 @@
     <section class="block earn earn-passed">
       <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
       <ul>
-        <li>決算通過後22営業日（11/09発表）</li>
+        <li>決算通過後23営業日（11/09発表）</li>
         
         <li>✅ 決算通過後の基本加点 +3／好材料：上方修正・最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
       </ul>
@@ -1177,8 +871,8 @@
 
     <details class="legacy">
       <summary>補助指標：従来の「今強い」スコア（この銘柄は従来7位）</summary>
-      <p class="hint">総合点45（基本21＋イベント24）／ 期待値点40
-        ／ トレンド0・需給4・業績15・市場2
+      <p class="hint">総合点50（基本26＋イベント24）／ 期待値点45
+        ／ トレンド5・需給4・業績15・市場2
         。値が高いほど「いま勢いがある」状態で、押し目の良さとは別の指標です。</p>
     </details>
 
@@ -1196,12 +890,12 @@
   </article>
   
   
-  <article class="card stock  is-new" id="rank-8">
+  <article class="card stock  is-new" id="rank-6">
     
-    <div class="new-banner">🆕 新規ランクイン！<span>前回：圏外（上位30位にも入っていませんでした） → 今回 8位</span></div>
+    <div class="new-banner">🆕 新規ランクイン！<span>前回：圏外（上位30位にも入っていませんでした） → 今回 6位</span></div>
     
     <header class="stock-head">
-      <div class="rank r8">8</div>
+      <div class="rank r6">6</div>
       <div class="ident">
         <h3>三越伊勢丹ホールディングス</h3>
         <p class="sub">3099 ・ プライム ・ 小売業</p>
@@ -1286,7 +980,7 @@
     <section class="block pullback">
       <h4>【押し目状況】</h4>
       <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-9%（52週高値比）</li><li>✅ 50日線付近（乖離+4.8%）</li><li>✅ 相対力が強い（直近60日でTOPIXを+23.6%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-9%（52週高値比）</li><li>✅ 50日線付近（乖離+4.8%）</li><li>✅ 相対力が強い（直近60日でTOPIXを+24.4%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
       </ul>
     </section>
 
@@ -1295,7 +989,7 @@
     <section class="block earn earn-passed">
       <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
       <ul>
-        <li>決算通過後18営業日（11/13発表）</li>
+        <li>決算通過後19営業日（11/13発表）</li>
         
         <li>✅ 決算通過後の基本加点 +3／好材料：増配・最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
       </ul>
@@ -1343,6 +1037,315 @@
   </article>
   
   
+  <article class="card stock  is-new" id="rank-7">
+    
+    <div class="new-banner">🆕 新規ランクイン！<span>前回：圏外（上位30位にも入っていませんでした） → 今回 7位</span></div>
+    
+    <header class="stock-head">
+      <div class="rank r7">7</div>
+      <div class="ident">
+        <h3>ＡＤＥＫＡ</h3>
+        <p class="sub">4401 ・ プライム ・ 化学</p>
+      </div>
+      <span class="pill bull" title="">押し目良好</span>
+    </header>
+    
+
+    <div class="kpis">
+      <div class="kpi">
+        <span class="k">前営業日の終値</span>
+        <span class="v">¥4,365</span>
+        <span class="chg up">前日比 +1.1%</span>
+      </div>
+      <div class="kpi score-kpi">
+        <span class="k">総合点（並び順）</span>
+        <span class="v big">71.4</span>
+        <span class="bar"><i class="bull" style="width: 71.4%"></i></span>
+      </div>
+    </div>
+    <p class="formula">総合点 ＝ 押し目スコア61.9 ＋ イベント点+11（TDnet）
+      
+      <b>※地合いの減点 -15点を反映済み</b></p>
+    
+    <div class="e10" data-code="4401"><span class="e10-title">⏰ 10時判定</span> <span class="e10-body e10-wait">10:30までに自動で追記されます（順位は変わりません）</span></div>
+
+    <div class="scores" aria-label="押し目スコアの内訳">
+      
+      
+      <div class="sc"><span class="k">長期トレンド</span><span class="n">11.2<small>/15</small></span>
+        <span class="bar mini"><i class="bull" style="width: 75%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">高値からの調整</span><span class="n">15.5<small>/16</small></span>
+        <span class="bar mini"><i class="bull" style="width: 97%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">50日線に接近</span><span class="n">7.3<small>/8</small></span>
+        <span class="bar mini"><i class="bull" style="width: 91%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">出来高の収縮</span><span class="n">4.6<small>/5</small></span>
+        <span class="bar mini"><i class="bull" style="width: 92%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">相対力・反発</span><span class="n">9.1<small>/12</small></span>
+        <span class="bar mini"><i class="bull" style="width: 76%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">保有のしやすさ</span><span class="n">3.3<small>/6</small></span>
+        <span class="bar mini"><i class="mild" style="width: 55%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">業績・還元</span><span class="n">22.9<small>/28</small></span>
+        <span class="bar mini"><i class="bull" style="width: 82%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">地合い</span><span class="n">-15.0<small>/10</small></span>
+        <span class="bar mini"><i class="neutral" style="width: 0%"></i></span></div>
+      
+    </div>
+
+    <section class="block events">
+      <h4>【強み】</h4>
+      <ul>
+        
+        <li>✅ 最高益更新（直近12か月の営業利益が過去最高）</li>
+        
+        <li>✅ 増配（TDnet 11/11）</li>
+        
+        <li>✅ 自社株買いを実施（時価総額の3.4%）</li>
+        
+        <li>✅ 上方修正（TDnet 11/11）</li>
+        
+      </ul>
+    </section>
+
+    <section class="block pullback">
+      <h4>【押し目状況】</h4>
+      <ul>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-11%（52週高値比）</li><li>✅ 50日線付近（乖離-1.6%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.74倍）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
+      </ul>
+    </section>
+
+    
+    <section class="block lead lead-bad">
+      <h4>【外部環境】<span class="lead-head">🔴 化学に逆風</span></h4>
+      
+      <ul>
+        <li class="ld-bad">⚠ S&amp;P500下落（-2.9%）</li><li class="ld-flat">➖ WTI原油横ばい（-0.7%）</li>
+      </ul>
+      <p class="hint">直近の米国市場などの動きです。順位への影響はごく小さく、押し目・業績・開示の評価が主役です。</p>
+      
+    </section>
+    
+
+    <section class="block earn earn-passed">
+      <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
+      <ul>
+        <li>決算通過後21営業日（11/11発表）</li>
+        
+        <li>✅ 決算通過後の基本加点 +3／好材料：増配・上方修正・最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
+      </ul>
+    </section>
+
+    <section class="block risk">
+      <h4>【注意事項】</h4>
+      <ul>
+        <li class="lv-mid">⚠ 市場全体が下落基調（地合い減点で総合点が下がっています）</li><li class="lv-low">⚠ 強みの一部は会社・アナリストの予想に基づく（外れることがあります）</li>
+      </ul>
+      
+      <table class="stoptbl" aria-label="ATRベースの撤退ライン">
+        <tr><th>現在値</th><td>¥4,365</td></tr>
+        <tr><th>ATR（14日）</th><td>¥145.8（3.3%）</td></tr>
+        <tr><th>推奨撤退ライン</th><td><b>¥4,057</b>（200日線−ATR：¥4,203−ATR）</td></tr>
+        <tr><th>リスク幅</th><td><b>7.1%</b>（終値でこの線を明確に割ったら見直す目安）</td></tr>
+      </table>
+      
+    </section>
+
+    <section class="block easy">
+      <h4>💡 なぜ選ばれた？</h4>
+      <p>高値から-11%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・上方修正など業績・株主還元も良好。長期の上昇トレンドは継続。</p>
+      <p class="indicators">RSI 54：勢いあり（適温）　／　MACD：下げ止まり、上向きに転換</p>
+    </section>
+
+    <details class="legacy">
+      <summary>補助指標：従来の「今強い」スコア（この銘柄は従来5位）</summary>
+      <p class="hint">総合点47（基本35＋イベント12）／ 期待値点47
+        ／ トレンド16・需給4・業績11・市場4
+        。値が高いほど「いま勢いがある」状態で、押し目の良さとは別の指標です。</p>
+    </details>
+
+    <div class="chart">
+      <svg viewBox="0 0 320 150" class="candle" role="img" aria-label="直近60日のローソク足と25日・50日移動平均線"><line class="dn" x1="8.6" x2="8.6" y1="60.5" y2="65.9"/><rect class="dn" x="7.0" y="61.9" width="3.2" height="0.8"/><rect class="vol dn" x="7.0" y="138.2" width="3.2" height="5.8"/><line class="up" x1="13.7" x2="13.7" y1="65.3" y2="76.3"/><rect class="up" x="12.1" y="68.1" width="3.2" height="5.0"/><rect class="vol up" x="12.1" y="136.3" width="3.2" height="7.7"/><line class="up" x1="18.8" x2="18.8" y1="64.6" y2="78.3"/><rect class="up" x="17.2" y="65.6" width="3.2" height="6.9"/><rect class="vol up" x="17.2" y="134.9" width="3.2" height="9.1"/><line class="up" x1="24.0" x2="24.0" y1="58.3" y2="67.6"/><rect class="up" x="22.4" y="63.6" width="3.2" height="2.0"/><rect class="vol up" x="22.4" y="136.6" width="3.2" height="7.4"/><line class="up" x1="29.1" x2="29.1" y1="48.4" y2="57.7"/><rect class="up" x="27.5" y="49.5" width="3.2" height="8.1"/><rect class="vol up" x="27.5" y="134.9" width="3.2" height="9.1"/><line class="dn" x1="34.2" x2="34.2" y1="45.6" y2="50.7"/><rect class="dn" x="32.6" y="47.1" width="3.2" height="1.1"/><rect class="vol dn" x="32.6" y="137.6" width="3.2" height="6.4"/><line class="dn" x1="39.4" x2="39.4" y1="42.9" y2="51.1"/><rect class="dn" x="37.8" y="45.8" width="3.2" height="2.8"/><rect class="vol dn" x="37.8" y="133.9" width="3.2" height="10.1"/><line class="up" x1="44.5" x2="44.5" y1="42.9" y2="46.5"/><rect class="up" x="42.9" y="43.6" width="3.2" height="0.8"/><rect class="vol up" x="42.9" y="136.5" width="3.2" height="7.5"/><line class="up" x1="49.6" x2="49.6" y1="40.0" y2="45.8"/><rect class="up" x="48.0" y="40.8" width="3.2" height="3.0"/><rect class="vol up" x="48.0" y="136.1" width="3.2" height="7.9"/><line class="dn" x1="54.8" x2="54.8" y1="39.8" y2="48.9"/><rect class="dn" x="53.2" y="40.8" width="3.2" height="8.1"/><rect class="vol dn" x="53.2" y="133.9" width="3.2" height="10.1"/><line class="up" x1="59.9" x2="59.9" y1="44.1" y2="49.1"/><rect class="up" x="58.3" y="46.0" width="3.2" height="1.6"/><rect class="vol up" x="58.3" y="137.9" width="3.2" height="6.1"/><line class="up" x1="65.0" x2="65.0" y1="38.6" y2="45.7"/><rect class="up" x="63.4" y="38.6" width="3.2" height="5.5"/><rect class="vol up" x="63.4" y="134.3" width="3.2" height="9.7"/><line class="dn" x1="70.2" x2="70.2" y1="35.5" y2="42.6"/><rect class="dn" x="68.6" y="37.3" width="3.2" height="0.8"/><rect class="vol dn" x="68.6" y="133.9" width="3.2" height="10.1"/><line class="up" x1="75.3" x2="75.3" y1="34.7" y2="44.0"/><rect class="up" x="73.7" y="37.9" width="3.2" height="5.0"/><rect class="vol up" x="73.7" y="136.5" width="3.2" height="7.5"/><line class="up" x1="80.4" x2="80.4" y1="25.7" y2="32.5"/><rect class="up" x="78.8" y="25.7" width="3.2" height="5.3"/><rect class="vol up" x="78.8" y="136.3" width="3.2" height="7.7"/><line class="up" x1="85.6" x2="85.6" y1="15.9" y2="27.7"/><rect class="up" x="84.0" y="18.6" width="3.2" height="6.2"/><rect class="vol up" x="84.0" y="135.9" width="3.2" height="8.1"/><line class="up" x1="90.7" x2="90.7" y1="13.6" y2="21.1"/><rect class="up" x="89.1" y="18.3" width="3.2" height="0.8"/><rect class="vol up" x="89.1" y="133.1" width="3.2" height="10.9"/><line class="up" x1="95.8" x2="95.8" y1="7.1" y2="22.9"/><rect class="up" x="94.2" y="18.2" width="3.2" height="1.4"/><rect class="vol up" x="94.2" y="130.7" width="3.2" height="13.3"/><line class="up" x1="101.0" x2="101.0" y1="9.4" y2="28.1"/><rect class="up" x="99.4" y="9.4" width="3.2" height="14.0"/><rect class="vol up" x="99.4" y="133.6" width="3.2" height="10.4"/><line class="dn" x1="106.1" x2="106.1" y1="9.4" y2="23.0"/><rect class="dn" x="104.5" y="15.9" width="3.2" height="0.9"/><rect class="vol dn" x="104.5" y="134.9" width="3.2" height="9.1"/><line class="dn" x1="111.2" x2="111.2" y1="6.0" y2="17.9"/><rect class="dn" x="109.6" y="13.9" width="3.2" height="0.9"/><rect class="vol dn" x="109.6" y="135.1" width="3.2" height="8.9"/><line class="dn" x1="116.4" x2="116.4" y1="19.0" y2="38.6"/><rect class="dn" x="114.8" y="19.0" width="3.2" height="12.6"/><rect class="vol dn" x="114.8" y="127.7" width="3.2" height="16.3"/><line class="dn" x1="121.5" x2="121.5" y1="22.4" y2="30.5"/><rect class="dn" x="119.9" y="24.5" width="3.2" height="1.6"/><rect class="vol dn" x="119.9" y="135.3" width="3.2" height="8.7"/><line class="up" x1="126.6" x2="126.6" y1="24.2" y2="37.6"/><rect class="up" x="125.0" y="26.9" width="3.2" height="5.4"/><rect class="vol up" x="125.0" y="136.3" width="3.2" height="7.7"/><line class="dn" x1="131.8" x2="131.8" y1="26.7" y2="40.5"/><rect class="dn" x="130.2" y="26.9" width="3.2" height="10.9"/><rect class="vol dn" x="130.2" y="136.4" width="3.2" height="7.6"/><line class="dn" x1="136.9" x2="136.9" y1="30.9" y2="36.1"/><rect class="dn" x="135.3" y="31.5" width="3.2" height="1.2"/><rect class="vol dn" x="135.3" y="137.6" width="3.2" height="6.4"/><line class="dn" x1="142.0" x2="142.0" y1="31.8" y2="50.6"/><rect class="dn" x="140.4" y="32.1" width="3.2" height="14.4"/><rect class="vol dn" x="140.4" y="134.9" width="3.2" height="9.1"/><line class="up" x1="147.2" x2="147.2" y1="48.0" y2="61.9"/><rect class="up" x="145.6" y="48.7" width="3.2" height="4.7"/><rect class="vol up" x="145.6" y="130.5" width="3.2" height="13.5"/><line class="dn" x1="152.3" x2="152.3" y1="45.1" y2="53.6"/><rect class="dn" x="150.7" y="45.1" width="3.2" height="7.5"/><rect class="vol dn" x="150.7" y="134.2" width="3.2" height="9.8"/><line class="up" x1="157.4" x2="157.4" y1="37.2" y2="43.4"/><rect class="up" x="155.8" y="41.8" width="3.2" height="0.9"/><rect class="vol up" x="155.8" y="133.3" width="3.2" height="10.7"/><line class="dn" x1="162.6" x2="162.6" y1="28.2" y2="36.8"/><rect class="dn" x="161.0" y="32.8" width="3.2" height="0.8"/><rect class="vol dn" x="161.0" y="130.3" width="3.2" height="13.7"/><line class="dn" x1="167.7" x2="167.7" y1="32.4" y2="42.5"/><rect class="dn" x="166.1" y="32.4" width="3.2" height="4.6"/><rect class="vol dn" x="166.1" y="129.6" width="3.2" height="14.4"/><line class="dn" x1="172.8" x2="172.8" y1="35.8" y2="50.0"/><rect class="dn" x="171.2" y="37.4" width="3.2" height="10.3"/><rect class="vol dn" x="171.2" y="132.6" width="3.2" height="11.4"/><line class="up" x1="178.0" x2="178.0" y1="45.5" y2="53.5"/><rect class="up" x="176.4" y="46.9" width="3.2" height="3.3"/><rect class="vol up" x="176.4" y="134.0" width="3.2" height="10.0"/><line class="dn" x1="183.1" x2="183.1" y1="42.9" y2="71.1"/><rect class="dn" x="181.5" y="44.1" width="3.2" height="10.8"/><rect class="vol dn" x="181.5" y="128.7" width="3.2" height="15.3"/><line class="dn" x1="188.2" x2="188.2" y1="45.8" y2="73.6"/><rect class="dn" x="186.6" y="46.3" width="3.2" height="21.7"/><rect class="vol dn" x="186.6" y="124.6" width="3.2" height="19.4"/><line class="up" x1="193.4" x2="193.4" y1="93.1" y2="105.8"/><rect class="up" x="191.8" y="93.9" width="3.2" height="9.4"/><rect class="vol up" x="191.8" y="128.2" width="3.2" height="15.8"/><line class="up" x1="198.5" x2="198.5" y1="76.5" y2="92.6"/><rect class="up" x="196.9" y="86.2" width="3.2" height="2.5"/><rect class="vol up" x="196.9" y="133.9" width="3.2" height="10.1"/><line class="up" x1="203.6" x2="203.6" y1="63.6" y2="74.3"/><rect class="up" x="202.0" y="67.3" width="3.2" height="3.3"/><rect class="vol up" x="202.0" y="131.6" width="3.2" height="12.4"/><line class="up" x1="208.8" x2="208.8" y1="44.1" y2="70.9"/><rect class="up" x="207.2" y="58.4" width="3.2" height="6.6"/><rect class="vol up" x="207.2" y="118.0" width="3.2" height="26.0"/><line class="up" x1="213.9" x2="213.9" y1="50.3" y2="62.2"/><rect class="up" x="212.3" y="56.8" width="3.2" height="2.4"/><rect class="vol up" x="212.3" y="130.0" width="3.2" height="14.0"/><line class="dn" x1="219.0" x2="219.0" y1="49.3" y2="62.9"/><rect class="dn" x="217.4" y="49.7" width="3.2" height="11.2"/><rect class="vol dn" x="217.4" y="135.4" width="3.2" height="8.6"/><line class="dn" x1="224.2" x2="224.2" y1="58.2" y2="71.5"/><rect class="dn" x="222.6" y="58.9" width="3.2" height="10.5"/><rect class="vol dn" x="222.6" y="135.1" width="3.2" height="8.9"/><line class="dn" x1="229.3" x2="229.3" y1="73.4" y2="80.5"/><rect class="dn" x="227.7" y="76.4" width="3.2" height="2.1"/><rect class="vol dn" x="227.7" y="136.3" width="3.2" height="7.7"/><line class="dn" x1="234.4" x2="234.4" y1="71.7" y2="90.7"/><rect class="dn" x="232.8" y="72.1" width="3.2" height="10.3"/><rect class="vol dn" x="232.8" y="131.4" width="3.2" height="12.6"/><line class="dn" x1="239.6" x2="239.6" y1="82.9" y2="94.1"/><rect class="dn" x="238.0" y="84.0" width="3.2" height="6.9"/><rect class="vol dn" x="238.0" y="133.0" width="3.2" height="11.0"/><line class="dn" x1="244.7" x2="244.7" y1="98.6" y2="114.0"/><rect class="dn" x="243.1" y="101.5" width="3.2" height="9.6"/><rect class="vol dn" x="243.1" y="129.4" width="3.2" height="14.6"/><line class="up" x1="249.8" x2="249.8" y1="89.3" y2="100.3"/><rect class="up" x="248.2" y="93.8" width="3.2" height="3.2"/><rect class="vol up" x="248.2" y="133.7" width="3.2" height="10.3"/><line class="dn" x1="255.0" x2="255.0" y1="98.5" y2="104.6"/><rect class="dn" x="253.4" y="100.8" width="3.2" height="1.5"/><rect class="vol dn" x="253.4" y="135.7" width="3.2" height="8.3"/><line class="dn" x1="260.1" x2="260.1" y1="95.4" y2="104.6"/><rect class="dn" x="258.5" y="95.4" width="3.2" height="7.0"/><rect class="vol dn" x="258.5" y="138.3" width="3.2" height="5.7"/><line class="up" x1="265.2" x2="265.2" y1="88.5" y2="101.9"/><rect class="up" x="263.6" y="91.2" width="3.2" height="10.8"/><rect class="vol up" x="263.6" y="135.8" width="3.2" height="8.2"/><line class="up" x1="270.4" x2="270.4" y1="78.8" y2="86.8"/><rect class="up" x="268.8" y="82.3" width="3.2" height="1.8"/><rect class="vol up" x="268.8" y="135.5" width="3.2" height="8.5"/><line class="up" x1="275.5" x2="275.5" y1="68.8" y2="83.5"/><rect class="up" x="273.9" y="72.4" width="3.2" height="11.0"/><rect class="vol up" x="273.9" y="135.0" width="3.2" height="9.0"/><line class="dn" x1="280.6" x2="280.6" y1="62.0" y2="70.5"/><rect class="dn" x="279.0" y="68.9" width="3.2" height="1.5"/><rect class="vol dn" x="279.0" y="135.2" width="3.2" height="8.8"/><line class="up" x1="285.8" x2="285.8" y1="58.8" y2="70.5"/><rect class="up" x="284.2" y="58.8" width="3.2" height="11.7"/><rect class="vol up" x="284.2" y="137.7" width="3.2" height="6.3"/><line class="dn" x1="290.9" x2="290.9" y1="52.4" y2="74.7"/><rect class="dn" x="289.3" y="55.3" width="3.2" height="16.0"/><rect class="vol dn" x="289.3" y="135.3" width="3.2" height="8.7"/><line class="dn" x1="296.0" x2="296.0" y1="64.3" y2="77.7"/><rect class="dn" x="294.4" y="68.5" width="3.2" height="4.2"/><rect class="vol dn" x="294.4" y="136.1" width="3.2" height="7.9"/><line class="up" x1="301.2" x2="301.2" y1="66.3" y2="82.8"/><rect class="up" x="299.6" y="66.7" width="3.2" height="12.3"/><rect class="vol up" x="299.6" y="138.3" width="3.2" height="5.7"/><line class="up" x1="306.3" x2="306.3" y1="66.7" y2="75.9"/><rect class="up" x="304.7" y="67.5" width="3.2" height="6.2"/><rect class="vol up" x="304.7" y="137.2" width="3.2" height="6.8"/><line class="dn" x1="311.4" x2="311.4" y1="56.1" y2="67.7"/><rect class="dn" x="309.8" y="60.5" width="3.2" height="2.2"/><rect class="vol dn" x="309.8" y="136.4" width="3.2" height="7.6"/><polyline class="ma25" points="8.6,45.5 13.7,44.5 18.8,45.7 24.0,47.0 29.1,47.9 34.2,48.4 39.4,49.2 44.5,49.7 49.6,49.8 54.8,49.6 59.9,49.5 65.0,49.1 70.2,48.6 75.3,48.2 80.4,47.5 85.6,46.6 90.7,45.6 95.8,44.7 101.0,44.0 106.1,43.0 111.2,41.8 116.4,41.1 121.5,40.2 126.6,38.5 131.8,37.7 136.9,36.6 142.0,35.7 147.2,35.0 152.3,34.6 157.4,34.3 162.6,33.7 167.7,33.2 172.8,33.4 178.0,33.6 183.1,33.9 188.2,34.7 193.4,37.0 198.5,38.9 203.6,40.1 208.8,41.4 213.9,42.9 219.0,44.6 224.2,46.7 229.3,49.4 234.4,52.0 239.6,55.1 244.7,58.3 249.8,61.0 255.0,64.0 260.1,66.6 265.2,68.9 270.4,70.3 275.5,71.3 280.6,72.0 285.8,72.7 290.9,74.2 296.0,75.6 301.2,76.4 306.3,77.2 311.4,77.5"/><polyline class="ma75" points="8.6,71.0 13.7,70.7 18.8,70.2 24.0,69.9 29.1,69.3 34.2,68.5 39.4,67.6 44.5,66.7 49.6,65.7 54.8,64.8 59.9,64.0 65.0,63.2 70.2,62.2 75.3,60.9 80.4,59.5 85.6,58.0 90.7,56.5 95.8,54.8 101.0,53.0 106.1,51.0 111.2,48.8 116.4,47.1 121.5,45.5 126.6,43.8 131.8,42.3 136.9,41.0 142.0,40.1 147.2,40.3 152.3,40.8 157.4,41.1 162.6,41.1 167.7,41.2 172.8,41.5 178.0,41.7 183.1,41.7 188.2,42.1 193.4,43.0 198.5,43.8 203.6,44.2 208.8,44.4 213.9,44.8 219.0,45.1 224.2,45.7 229.3,46.7 234.4,47.5 239.6,48.5 244.7,49.7 249.8,50.6 255.0,51.3 260.1,52.2 265.2,52.7 270.4,53.0 275.5,53.2 280.6,53.3 285.8,53.5 290.9,53.9 296.0,54.4 301.2,54.9 306.3,55.4 311.4,55.7"/></svg>
+      <p class="legend"><span class="l-up">陽線</span><span class="l-dn">陰線</span><span class="l-ma25">25日線</span><span class="l-ma75">50日線</span>／ 下の棒は出来高（直近60日）</p>
+      <button class="btn" type="button" data-code="4401" onclick="toggleTV(this)">📈 TradingViewで詳しく見る</button>
+      <div class="tv" id="tv-4401" hidden>
+        <div id="tvc-4401" class="tv-box"></div>
+        <a class="tv-link" href="https://jp.tradingview.com/chart/?symbol=TSE%3A4401" target="_blank" rel="noopener">TradingViewで開く ↗</a>
+      </div>
+    </div>
+
+    
+  </article>
+  
+  
+  <article class="card stock " id="rank-8">
+    
+    <header class="stock-head">
+      <div class="rank r8">8</div>
+      <div class="ident">
+        <h3>リクルートホールディングス</h3>
+        <p class="sub">6098 ・ プライム ・ サービス業</p>
+      </div>
+      <span class="pill bull" title="">押し目良好</span>
+    </header>
+    
+    <p class="rank-move down">
+      ▼ 2位下降
+      <span>（前回 6位 → 今回 8位／総合点 -1.9）</span>
+    </p>
+    
+
+    <div class="kpis">
+      <div class="kpi">
+        <span class="k">前営業日の終値</span>
+        <span class="v">¥17,715</span>
+        <span class="chg up">前日比 +0.2%</span>
+      </div>
+      <div class="kpi score-kpi">
+        <span class="k">総合点（並び順）</span>
+        <span class="v big">69.9</span>
+        <span class="bar"><i class="bull" style="width: 69.9%"></i></span>
+      </div>
+    </div>
+    <p class="formula">総合点 ＝ 押し目スコア68.9 ＋ イベント点+4（TDnet）
+      
+      <b>※地合いの減点 -15点を反映済み</b></p>
+    
+    <div class="e10" data-code="6098"><span class="e10-title">⏰ 10時判定</span> <span class="e10-body e10-wait">10:30までに自動で追記されます（順位は変わりません）</span></div>
+
+    <div class="scores" aria-label="押し目スコアの内訳">
+      
+      
+      <div class="sc"><span class="k">長期トレンド</span><span class="n">15.0<small>/15</small></span>
+        <span class="bar mini"><i class="bull" style="width: 100%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">高値からの調整</span><span class="n">14.5<small>/16</small></span>
+        <span class="bar mini"><i class="bull" style="width: 91%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">50日線に接近</span><span class="n">8.0<small>/8</small></span>
+        <span class="bar mini"><i class="bull" style="width: 100%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">出来高の収縮</span><span class="n">3.1<small>/5</small></span>
+        <span class="bar mini"><i class="mild" style="width: 62%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">相対力・反発</span><span class="n">12.0<small>/12</small></span>
+        <span class="bar mini"><i class="bull" style="width: 100%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">保有のしやすさ</span><span class="n">1.3<small>/6</small></span>
+        <span class="bar mini"><i class="neutral" style="width: 22%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">業績・還元</span><span class="n">27.0<small>/28</small></span>
+        <span class="bar mini"><i class="bull" style="width: 96%"></i></span></div>
+      
+      
+      <div class="sc"><span class="k">地合い</span><span class="n">-15.0<small>/10</small></span>
+        <span class="bar mini"><i class="neutral" style="width: 0%"></i></span></div>
+      
+    </div>
+
+    <section class="block events">
+      <h4>【強み】</h4>
+      <ul>
+        
+        <li>✅ 最高益更新（今期予想EPSが過去最高） <span class="badge">予想</span></li>
+        
+        <li>✅ 増配（+2%） <span class="badge">予想</span></li>
+        
+        <li>✅ 4年連続増配</li>
+        
+        <li>✅ 自社株買い（時価総額の3.4%）（TDnet 10/14）</li>
+        
+      </ul>
+    </section>
+
+    <section class="block pullback">
+      <h4>【押し目状況】</h4>
+      <ul>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-8%（52週高値比）</li><li>✅ 50日線付近（乖離+0.1%）</li><li>✅ 相対力が強い（直近60日でTOPIXを+19.4%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
+      </ul>
+    </section>
+
+    
+    <section class="block lead lead-bad">
+      <h4>【外部環境】<span class="lead-head">🔴 情報・ソフトウェアに逆風</span></h4>
+      
+      <ul>
+        <li class="ld-bad">⚠ NASDAQ下落（-3.0%）</li><li class="ld-bad">⚠ IGV（米ソフトウェア）下落（-3.5%）</li>
+      </ul>
+      <p class="hint">直近の米国市場などの動きです。順位への影響はごく小さく、押し目・業績・開示の評価が主役です。</p>
+      
+    </section>
+    
+
+    <section class="block earn earn-passed">
+      <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
+      <ul>
+        <li>決算通過後21営業日（11/11発表）</li>
+        
+        <li>✅ 決算通過後の基本加点 +3／好材料：最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
+      </ul>
+    </section>
+
+    <section class="block risk">
+      <h4>【注意事項】</h4>
+      <ul>
+        <li class="lv-mid">⚠ 市場全体が下落基調（地合い減点で総合点が下がっています）</li><li class="lv-low">⚠ 強みの一部は会社・アナリストの予想に基づく（外れることがあります）</li>
+      </ul>
+      
+      <table class="stoptbl" aria-label="ATRベースの撤退ライン">
+        <tr><th>現在値</th><td>¥17,715</td></tr>
+        <tr><th>ATR（14日）</th><td>¥688（3.9%）</td></tr>
+        <tr><th>推奨撤退ライン</th><td><b>¥17,017</b>（50日線−ATR：¥17,705−ATR）</td></tr>
+        <tr><th>リスク幅</th><td><b>3.9%</b>（終値でこの線を明確に割ったら見直す目安）</td></tr>
+      </table>
+      
+    </section>
+
+    <section class="block easy">
+      <h4>💡 なぜ選ばれた？</h4>
+      <p>高値から-8%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・自社株買いなど業績・株主還元も良好。長期の上昇トレンドは継続。</p>
+      <p class="indicators">RSI 52：勢いあり（適温）　／　MACD：下げ止まり、上向きに転換</p>
+    </section>
+
+    <details class="legacy">
+      <summary>補助指標：従来の「今強い」スコア（この銘柄は従来1位）</summary>
+      <p class="hint">総合点57（基本45＋イベント12）／ 期待値点60
+        ／ トレンド24・需給4・業績15・市場2
+        。値が高いほど「いま勢いがある」状態で、押し目の良さとは別の指標です。</p>
+    </details>
+
+    <div class="chart">
+      <svg viewBox="0 0 320 150" class="candle" role="img" aria-label="直近60日のローソク足と25日・50日移動平均線"><line class="up" x1="8.6" x2="8.6" y1="82.3" y2="92.8"/><rect class="up" x="7.0" y="82.3" width="3.2" height="3.0"/><rect class="vol up" x="7.0" y="130.8" width="3.2" height="13.2"/><line class="dn" x1="13.7" x2="13.7" y1="84.5" y2="93.2"/><rect class="dn" x="12.1" y="85.2" width="3.2" height="4.3"/><rect class="vol dn" x="12.1" y="131.0" width="3.2" height="13.0"/><line class="up" x1="18.8" x2="18.8" y1="69.3" y2="82.7"/><rect class="up" x="17.2" y="69.3" width="3.2" height="12.0"/><rect class="vol up" x="17.2" y="129.8" width="3.2" height="14.2"/><line class="dn" x1="24.0" x2="24.0" y1="58.7" y2="66.8"/><rect class="dn" x="22.4" y="58.7" width="3.2" height="3.2"/><rect class="vol dn" x="22.4" y="131.9" width="3.2" height="12.1"/><line class="up" x1="29.1" x2="29.1" y1="54.5" y2="65.2"/><rect class="up" x="27.5" y="55.6" width="3.2" height="7.6"/><rect class="vol up" x="27.5" y="129.6" width="3.2" height="14.4"/><line class="up" x1="34.2" x2="34.2" y1="46.8" y2="57.3"/><rect class="up" x="32.6" y="49.6" width="3.2" height="7.1"/><rect class="vol up" x="32.6" y="133.8" width="3.2" height="10.2"/><line class="dn" x1="39.4" x2="39.4" y1="47.7" y2="59.0"/><rect class="dn" x="37.8" y="50.6" width="3.2" height="1.0"/><rect class="vol dn" x="37.8" y="131.0" width="3.2" height="13.0"/><line class="dn" x1="44.5" x2="44.5" y1="63.6" y2="79.2"/><rect class="dn" x="42.9" y="66.6" width="3.2" height="12.6"/><rect class="vol dn" x="42.9" y="127.3" width="3.2" height="16.7"/><line class="up" x1="49.6" x2="49.6" y1="70.0" y2="79.3"/><rect class="up" x="48.0" y="72.4" width="3.2" height="6.9"/><rect class="vol up" x="48.0" y="133.2" width="3.2" height="10.8"/><line class="up" x1="54.8" x2="54.8" y1="64.9" y2="75.4"/><rect class="up" x="53.2" y="70.1" width="3.2" height="2.3"/><rect class="vol up" x="53.2" y="133.6" width="3.2" height="10.4"/><line class="up" x1="59.9" x2="59.9" y1="64.6" y2="72.0"/><rect class="up" x="58.3" y="64.6" width="3.2" height="5.2"/><rect class="vol up" x="58.3" y="133.0" width="3.2" height="11.0"/><line class="up" x1="65.0" x2="65.0" y1="61.8" y2="69.2"/><rect class="up" x="63.4" y="62.7" width="3.2" height="2.7"/><rect class="vol up" x="63.4" y="132.4" width="3.2" height="11.6"/><line class="dn" x1="70.2" x2="70.2" y1="58.8" y2="66.0"/><rect class="dn" x="68.6" y="58.8" width="3.2" height="4.7"/><rect class="vol dn" x="68.6" y="134.1" width="3.2" height="9.9"/><line class="up" x1="75.3" x2="75.3" y1="64.3" y2="73.9"/><rect class="up" x="73.7" y="64.9" width="3.2" height="5.3"/><rect class="vol up" x="73.7" y="135.4" width="3.2" height="8.6"/><line class="up" x1="80.4" x2="80.4" y1="63.9" y2="69.7"/><rect class="up" x="78.8" y="65.9" width="3.2" height="2.8"/><rect class="vol up" x="78.8" y="136.2" width="3.2" height="7.8"/><line class="up" x1="85.6" x2="85.6" y1="55.7" y2="62.3"/><rect class="up" x="84.0" y="59.0" width="3.2" height="1.1"/><rect class="vol up" x="84.0" y="135.0" width="3.2" height="9.0"/><line class="up" x1="90.7" x2="90.7" y1="55.9" y2="61.7"/><rect class="up" x="89.1" y="58.5" width="3.2" height="0.8"/><rect class="vol up" x="89.1" y="135.7" width="3.2" height="8.3"/><line class="dn" x1="95.8" x2="95.8" y1="46.2" y2="55.5"/><rect class="dn" x="94.2" y="50.3" width="3.2" height="4.1"/><rect class="vol dn" x="94.2" y="133.3" width="3.2" height="10.7"/><line class="up" x1="101.0" x2="101.0" y1="41.9" y2="49.6"/><rect class="up" x="99.4" y="43.0" width="3.2" height="2.5"/><rect class="vol up" x="99.4" y="133.2" width="3.2" height="10.8"/><line class="up" x1="106.1" x2="106.1" y1="37.2" y2="43.1"/><rect class="up" x="104.5" y="37.6" width="3.2" height="0.8"/><rect class="vol up" x="104.5" y="132.7" width="3.2" height="11.3"/><line class="dn" x1="111.2" x2="111.2" y1="29.3" y2="39.4"/><rect class="dn" x="109.6" y="29.4" width="3.2" height="2.5"/><rect class="vol dn" x="109.6" y="133.7" width="3.2" height="10.3"/><line class="up" x1="116.4" x2="116.4" y1="30.2" y2="40.7"/><rect class="up" x="114.8" y="30.2" width="3.2" height="9.8"/><rect class="vol up" x="114.8" y="128.5" width="3.2" height="15.5"/><line class="dn" x1="121.5" x2="121.5" y1="16.1" y2="33.1"/><rect class="dn" x="119.9" y="28.7" width="3.2" height="0.8"/><rect class="vol dn" x="119.9" y="130.3" width="3.2" height="13.7"/><line class="up" x1="126.6" x2="126.6" y1="21.4" y2="36.8"/><rect class="up" x="125.0" y="22.1" width="3.2" height="14.8"/><rect class="vol up" x="125.0" y="134.6" width="3.2" height="9.4"/><line class="up" x1="131.8" x2="131.8" y1="21.6" y2="30.7"/><rect class="up" x="130.2" y="21.6" width="3.2" height="5.5"/><rect class="vol up" x="130.2" y="136.5" width="3.2" height="7.5"/><line class="dn" x1="136.9" x2="136.9" y1="14.1" y2="21.9"/><rect class="dn" x="135.3" y="16.6" width="3.2" height="4.1"/><rect class="vol dn" x="135.3" y="135.0" width="3.2" height="9.0"/><line class="dn" x1="142.0" x2="142.0" y1="6.0" y2="17.5"/><rect class="dn" x="140.4" y="13.4" width="3.2" height="0.8"/><rect class="vol dn" x="140.4" y="132.7" width="3.2" height="11.3"/><line class="up" x1="147.2" x2="147.2" y1="10.8" y2="21.4"/><rect class="up" x="145.6" y="16.2" width="3.2" height="1.3"/><rect class="vol up" x="145.6" y="129.9" width="3.2" height="14.1"/><line class="up" x1="152.3" x2="152.3" y1="16.3" y2="31.2"/><rect class="up" x="150.7" y="16.3" width="3.2" height="7.2"/><rect class="vol up" x="150.7" y="129.9" width="3.2" height="14.1"/><line class="dn" x1="157.4" x2="157.4" y1="13.5" y2="23.1"/><rect class="dn" x="155.8" y="19.5" width="3.2" height="3.6"/><rect class="vol dn" x="155.8" y="132.8" width="3.2" height="11.2"/><line class="dn" x1="162.6" x2="162.6" y1="14.1" y2="25.9"/><rect class="dn" x="161.0" y="19.9" width="3.2" height="1.6"/><rect class="vol dn" x="161.0" y="133.7" width="3.2" height="10.3"/><line class="dn" x1="167.7" x2="167.7" y1="18.0" y2="28.4"/><rect class="dn" x="166.1" y="18.3" width="3.2" height="1.4"/><rect class="vol dn" x="166.1" y="120.7" width="3.2" height="23.3"/><line class="up" x1="172.8" x2="172.8" y1="9.3" y2="19.6"/><rect class="up" x="171.2" y="13.4" width="3.2" height="4.0"/><rect class="vol up" x="171.2" y="134.1" width="3.2" height="9.9"/><line class="dn" x1="178.0" x2="178.0" y1="17.9" y2="39.9"/><rect class="dn" x="176.4" y="21.3" width="3.2" height="17.3"/><rect class="vol dn" x="176.4" y="130.6" width="3.2" height="13.4"/><line class="dn" x1="183.1" x2="183.1" y1="36.0" y2="55.8"/><rect class="dn" x="181.5" y="36.9" width="3.2" height="10.2"/><rect class="vol dn" x="181.5" y="123.7" width="3.2" height="20.3"/><line class="up" x1="188.2" x2="188.2" y1="22.9" y2="38.7"/><rect class="up" x="186.6" y="37.8" width="3.2" height="0.8"/><rect class="vol up" x="186.6" y="118.0" width="3.2" height="26.0"/><line class="dn" x1="193.4" x2="193.4" y1="43.3" y2="61.1"/><rect class="dn" x="191.8" y="54.2" width="3.2" height="4.3"/><rect class="vol dn" x="191.8" y="128.6" width="3.2" height="15.4"/><line class="up" x1="198.5" x2="198.5" y1="43.8" y2="57.9"/><rect class="up" x="196.9" y="44.8" width="3.2" height="12.9"/><rect class="vol up" x="196.9" y="132.3" width="3.2" height="11.7"/><line class="up" x1="203.6" x2="203.6" y1="37.4" y2="44.5"/><rect class="up" x="202.0" y="38.8" width="3.2" height="2.4"/><rect class="vol up" x="202.0" y="134.6" width="3.2" height="9.4"/><line class="up" x1="208.8" x2="208.8" y1="39.4" y2="50.2"/><rect class="up" x="207.2" y="44.0" width="3.2" height="6.1"/><rect class="vol up" x="207.2" y="131.0" width="3.2" height="13.0"/><line class="dn" x1="213.9" x2="213.9" y1="49.0" y2="68.5"/><rect class="dn" x="212.3" y="51.5" width="3.2" height="12.8"/><rect class="vol dn" x="212.3" y="128.1" width="3.2" height="15.9"/><line class="up" x1="219.0" x2="219.0" y1="40.0" y2="50.1"/><rect class="up" x="217.4" y="47.0" width="3.2" height="2.0"/><rect class="vol up" x="217.4" y="126.3" width="3.2" height="17.7"/><line class="dn" x1="224.2" x2="224.2" y1="45.0" y2="55.2"/><rect class="dn" x="222.6" y="50.1" width="3.2" height="1.7"/><rect class="vol dn" x="222.6" y="133.0" width="3.2" height="11.0"/><line class="up" x1="229.3" x2="229.3" y1="31.7" y2="47.7"/><rect class="up" x="227.7" y="34.0" width="3.2" height="12.3"/><rect class="vol up" x="227.7" y="131.0" width="3.2" height="13.0"/><line class="dn" x1="234.4" x2="234.4" y1="39.8" y2="50.2"/><rect class="dn" x="232.8" y="41.0" width="3.2" height="5.4"/><rect class="vol dn" x="232.8" y="132.5" width="3.2" height="11.5"/><line class="up" x1="239.6" x2="239.6" y1="36.5" y2="47.8"/><rect class="up" x="238.0" y="41.8" width="3.2" height="4.5"/><rect class="vol up" x="238.0" y="136.4" width="3.2" height="7.6"/><line class="dn" x1="244.7" x2="244.7" y1="45.1" y2="61.8"/><rect class="dn" x="243.1" y="49.4" width="3.2" height="12.4"/><rect class="vol dn" x="243.1" y="131.8" width="3.2" height="12.2"/><line class="up" x1="249.8" x2="249.8" y1="48.3" y2="63.6"/><rect class="up" x="248.2" y="50.1" width="3.2" height="8.4"/><rect class="vol up" x="248.2" y="132.2" width="3.2" height="11.8"/><line class="dn" x1="255.0" x2="255.0" y1="43.1" y2="58.1"/><rect class="dn" x="253.4" y="43.1" width="3.2" height="15.0"/><rect class="vol dn" x="253.4" y="125.2" width="3.2" height="18.8"/><line class="up" x1="260.1" x2="260.1" y1="49.4" y2="56.0"/><rect class="up" x="258.5" y="53.4" width="3.2" height="1.3"/><rect class="vol up" x="258.5" y="135.9" width="3.2" height="8.1"/><line class="dn" x1="265.2" x2="265.2" y1="56.7" y2="70.0"/><rect class="dn" x="263.6" y="60.6" width="3.2" height="4.0"/><rect class="vol dn" x="263.6" y="132.4" width="3.2" height="11.6"/><line class="up" x1="270.4" x2="270.4" y1="53.1" y2="63.8"/><rect class="up" x="268.8" y="54.6" width="3.2" height="2.9"/><rect class="vol up" x="268.8" y="127.0" width="3.2" height="17.0"/><line class="dn" x1="275.5" x2="275.5" y1="43.7" y2="64.9"/><rect class="dn" x="273.9" y="50.5" width="3.2" height="3.2"/><rect class="vol dn" x="273.9" y="135.5" width="3.2" height="8.5"/><line class="up" x1="280.6" x2="280.6" y1="40.0" y2="54.4"/><rect class="up" x="279.0" y="40.8" width="3.2" height="8.5"/><rect class="vol up" x="279.0" y="133.9" width="3.2" height="10.1"/><line class="dn" x1="285.8" x2="285.8" y1="47.7" y2="59.9"/><rect class="dn" x="284.2" y="49.0" width="3.2" height="3.7"/><rect class="vol dn" x="284.2" y="131.1" width="3.2" height="12.9"/><line class="dn" x1="290.9" x2="290.9" y1="55.3" y2="63.5"/><rect class="dn" x="289.3" y="58.4" width="3.2" height="0.8"/><rect class="vol dn" x="289.3" y="132.5" width="3.2" height="11.5"/><line class="dn" x1="296.0" x2="296.0" y1="52.2" y2="65.5"/><rect class="dn" x="294.4" y="53.6" width="3.2" height="10.6"/><rect class="vol dn" x="294.4" y="134.4" width="3.2" height="9.6"/><line class="up" x1="301.2" x2="301.2" y1="51.0" y2="68.1"/><rect class="up" x="299.6" y="51.1" width="3.2" height="16.2"/><rect class="vol up" x="299.6" y="133.1" width="3.2" height="10.9"/><line class="up" x1="306.3" x2="306.3" y1="43.2" y2="51.4"/><rect class="up" x="304.7" y="44.4" width="3.2" height="3.8"/><rect class="vol up" x="304.7" y="136.8" width="3.2" height="7.2"/><line class="up" x1="311.4" x2="311.4" y1="43.8" y2="51.3"/><rect class="up" x="309.8" y="43.8" width="3.2" height="7.5"/><rect class="vol up" x="309.8" y="137.1" width="3.2" height="6.9"/><polyline class="ma25" points="8.6,75.1 13.7,72.9 18.8,70.2 24.0,69.6 29.1,69.2 34.2,68.7 39.4,68.0 44.5,68.3 49.6,68.0 54.8,67.4 59.9,67.0 65.0,66.2 70.2,66.0 75.3,66.0 80.4,66.4 85.6,66.4 90.7,67.0 95.8,67.8 101.0,67.6 106.1,66.2 111.2,64.7 116.4,62.9 121.5,61.0 126.6,58.5 131.8,55.6 136.9,53.2 142.0,50.1 147.2,48.0 152.3,46.2 157.4,44.9 162.6,43.8 167.7,42.5 172.8,39.9 178.0,38.5 183.1,37.6 188.2,36.5 193.4,36.3 198.5,35.6 203.6,34.6 208.8,33.7 213.9,33.9 219.0,33.4 224.2,33.3 229.3,33.0 234.4,33.3 239.6,33.7 244.7,35.0 249.8,35.8 255.0,37.3 260.1,38.5 265.2,40.3 270.4,41.9 275.5,43.4 280.6,44.4 285.8,45.6 290.9,47.1 296.0,48.8 301.2,50.4 306.3,50.6 311.4,50.5"/><polyline class="ma75" points="8.6,114.0 13.7,112.4 18.8,110.4 24.0,108.4 29.1,106.2 34.2,104.1 39.4,102.0 44.5,100.6 49.6,98.9 54.8,97.2 59.9,95.5 65.0,93.8 70.2,92.1 75.3,90.5 80.4,89.0 85.6,87.1 90.7,85.2 95.8,83.1 101.0,80.9 106.1,78.7 111.2,76.5 116.4,74.3 121.5,71.9 126.6,69.3 131.8,66.6 136.9,64.1 142.0,61.5 147.2,59.1 152.3,57.9 157.4,57.1 162.6,56.2 167.7,55.2 172.8,54.1 178.0,53.3 183.1,52.5 188.2,51.7 193.4,51.3 198.5,50.8 203.6,50.3 208.8,50.0 213.9,50.1 219.0,50.2 224.2,50.6 229.3,50.3 234.4,49.8 239.6,49.2 244.7,49.0 249.8,48.4 255.0,47.9 260.1,47.1 265.2,46.7 270.4,46.0 275.5,45.7 280.6,45.3 285.8,45.2 290.9,45.4 296.0,45.7 301.2,45.1 306.3,44.5 311.4,44.0"/></svg>
+      <p class="legend"><span class="l-up">陽線</span><span class="l-dn">陰線</span><span class="l-ma25">25日線</span><span class="l-ma75">50日線</span>／ 下の棒は出来高（直近60日）</p>
+      <button class="btn" type="button" data-code="6098" onclick="toggleTV(this)">📈 TradingViewで詳しく見る</button>
+      <div class="tv" id="tv-6098" hidden>
+        <div id="tvc-6098" class="tv-box"></div>
+        <a class="tv-link" href="https://jp.tradingview.com/chart/?symbol=TSE%3A6098" target="_blank" rel="noopener">TradingViewで開く ↗</a>
+      </div>
+    </div>
+
+    
+  </article>
+  
+  
   <article class="card stock  is-new" id="rank-9">
     
     <div class="new-banner">🆕 新規ランクイン！<span>前回：16位 → 今回 9位</span></div>
@@ -1356,7 +1359,7 @@
       <span class="pill bull" title="">押し目良好</span>
     </header>
     
-    <p class="rank-move new-sub">総合点 前回 65.0 → 今回 71.5（+6.5）</p>
+    <p class="rank-move new-sub">総合点 前回 65.0 → 今回 69.3（+4.3）</p>
     
 
     <div class="kpis">
@@ -1367,11 +1370,11 @@
       </div>
       <div class="kpi score-kpi">
         <span class="k">総合点（並び順）</span>
-        <span class="v big">71.5</span>
-        <span class="bar"><i class="bull" style="width: 71.5%"></i></span>
+        <span class="v big">69.3</span>
+        <span class="bar"><i class="bull" style="width: 69.3%"></i></span>
       </div>
     </div>
-    <p class="formula">総合点 ＝ 押し目スコア67.0 ＋ イベント点+4（TDnet）
+    <p class="formula">総合点 ＝ 押し目スコア67.1 ＋ イベント点+4（TDnet）
       
       <b>※地合いの減点 -15点を反映済み</b></p>
     
@@ -1396,8 +1399,8 @@
         <span class="bar mini"><i class="bull" style="width: 80%"></i></span></div>
       
       
-      <div class="sc"><span class="k">相対力・反発</span><span class="n">9.9<small>/12</small></span>
-        <span class="bar mini"><i class="bull" style="width: 82%"></i></span></div>
+      <div class="sc"><span class="k">相対力・反発</span><span class="n">10.1<small>/12</small></span>
+        <span class="bar mini"><i class="bull" style="width: 84%"></i></span></div>
       
       
       <div class="sc"><span class="k">保有のしやすさ</span><span class="n">3.7<small>/6</small></span>
@@ -1431,16 +1434,16 @@
     <section class="block pullback">
       <h4>【押し目状況】</h4>
       <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-9%（52週高値比）</li><li>✅ 50日線付近（乖離-0.1%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.80倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+7.6%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-9%（52週高値比）</li><li>✅ 50日線付近（乖離-0.1%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.80倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+8.3%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
       </ul>
     </section>
 
     
-    <section class="block lead lead-good">
-      <h4>【外部環境】<span class="lead-head">🟢 電機・精密・機械に追い風</span></h4>
+    <section class="block lead lead-bad">
+      <h4>【外部環境】<span class="lead-head">🔴 電機・精密・機械に逆風</span></h4>
       
       <ul>
-        <li class="ld-good">✅ SOX指数上昇（+3.3%）</li><li class="ld-flat">➖ NASDAQ横ばい（+0.2%）</li><li class="ld-flat">➖ ドル円横ばい（+0.1%）</li>
+        <li class="ld-bad">⚠ SOX指数下落（-4.7%）</li><li class="ld-bad">⚠ NASDAQ下落（-3.0%）</li><li class="ld-good">✅ ドル円上昇（+0.5%）</li>
       </ul>
       <p class="hint">直近の米国市場などの動きです。順位への影響はごく小さく、押し目・業績・開示の評価が主役です。</p>
       
@@ -1450,7 +1453,7 @@
     <section class="block earn earn-passed">
       <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
       <ul>
-        <li>決算通過後22営業日（11/09発表）</li>
+        <li>決算通過後23営業日（11/09発表）</li>
         
         <li>✅ 決算通過後の基本加点 +3／好材料：増配・最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
       </ul>
@@ -1478,9 +1481,9 @@
     </section>
 
     <details class="legacy">
-      <summary>補助指標：従来の「今強い」スコア（この銘柄は従来9位）</summary>
-      <p class="hint">総合点34（基本20＋イベント14）／ 期待値点34
-        ／ トレンド11・需給4・業績3・市場2
+      <summary>補助指標：従来の「今強い」スコア（この銘柄は従来8位）</summary>
+      <p class="hint">総合点39（基本25＋イベント14）／ 期待値点39
+        ／ トレンド16・需給4・業績3・市場2
         。値が高いほど「いま勢いがある」状態で、押し目の良さとは別の指標です。</p>
     </details>
 
@@ -1520,11 +1523,11 @@
       </div>
       <div class="kpi score-kpi">
         <span class="k">総合点（並び順）</span>
-        <span class="v big">68.8</span>
-        <span class="bar"><i class="mild" style="width: 68.8%"></i></span>
+        <span class="v big">67.1</span>
+        <span class="bar"><i class="mild" style="width: 67.1%"></i></span>
       </div>
     </div>
-    <p class="formula">総合点 ＝ 押し目スコア62.0 ＋ イベント点+6（TDnet）
+    <p class="formula">総合点 ＝ 押し目スコア62.2 ＋ イベント点+6（TDnet）
       
       <b>※地合いの減点 -15点を反映済み</b></p>
     
@@ -1549,8 +1552,8 @@
         <span class="bar mini"><i class="bull" style="width: 100%"></i></span></div>
       
       
-      <div class="sc"><span class="k">相対力・反発</span><span class="n">9.6<small>/12</small></span>
-        <span class="bar mini"><i class="bull" style="width: 80%"></i></span></div>
+      <div class="sc"><span class="k">相対力・反発</span><span class="n">9.8<small>/12</small></span>
+        <span class="bar mini"><i class="bull" style="width: 82%"></i></span></div>
       
       
       <div class="sc"><span class="k">保有のしやすさ</span><span class="n">5.3<small>/6</small></span>
@@ -1584,16 +1587,16 @@
     <section class="block pullback">
       <h4>【押し目状況】</h4>
       <ul>
-        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-5%（52週高値比）</li><li>✅ 50日線付近（乖離+3.7%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.70倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+6.4%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
+        <li>✅ 長期上昇トレンド（50日線＞200日線）</li><li>✅ 高値から-5%（52週高値比）</li><li>✅ 50日線付近（乖離+3.7%）</li><li>✅ 出来高縮小（直近10日が50日平均の0.70倍）</li><li>✅ 相対力が強い（直近60日でTOPIXを+7.2%上回る）</li><li>✅ 短期の下げ止まり（株価が5日線の上）</li>
       </ul>
     </section>
 
     
-    <section class="block lead lead-good">
-      <h4>【外部環境】<span class="lead-head">🟢 不動産・建設に追い風</span></h4>
+    <section class="block lead lead-flat">
+      <h4>【外部環境】<span class="lead-head">🟡 不動産・建設への影響は小さめ</span></h4>
       
       <ul>
-        <li class="ld-good">✅ 米10年債利回り下落（-7bp）</li><li class="ld-flat">➖ VNQ（米不動産）横ばい（+0.4%）</li>
+        <li class="ld-flat">➖ 米10年債利回り横ばい（-1bp）</li><li class="ld-bad">⚠ VNQ（米不動産）下落（-1.9%）</li>
       </ul>
       <p class="hint">直近の米国市場などの動きです。順位への影響はごく小さく、押し目・業績・開示の評価が主役です。</p>
       
@@ -1603,7 +1606,7 @@
     <section class="block earn earn-passed">
       <h4>【決算状況】<span class="earn-badge ok">✅ 決算通過済み</span></h4>
       <ul>
-        <li>決算通過後27営業日（10/30発表）</li>
+        <li>決算通過後28営業日（10/30発表）</li>
         
         <li>✅ 決算通過後の基本加点 +3／好材料：増配・自社株買い・最高益更新（点数は業績・還元とTDnetの項目に含まれています）</li>
       </ul>
@@ -1662,15 +1665,15 @@
     
     <ul class="mv-list">
       
-      <li><span class="mv-name">4401 ＡＤＥＫＡ</span>
+      <li><span class="mv-name">3099 三越伊勢丹ホールディングス</span>
         <span class="mv-rank">
-        圏外 → <b>4位</b>
+        圏外 → <b>6位</b>
         
         </span></li>
       
-      <li><span class="mv-name">3099 三越伊勢丹ホールディングス</span>
+      <li><span class="mv-name">4401 ＡＤＥＫＡ</span>
         <span class="mv-rank">
-        圏外 → <b>8位</b>
+        圏外 → <b>7位</b>
         
         </span></li>
       
@@ -1698,11 +1701,6 @@
         28位 → <b>20位</b>（+8）
         </span></li>
       
-      <li><span class="mv-name">4189 ＫＨネオケム</span>
-        <span class="mv-rank">
-        26位 → <b>21位</b>（+5）
-        </span></li>
-      
     </ul>
     
     
@@ -1715,19 +1713,9 @@
         15位 → <b>28位</b>（−13）
         </span></li>
       
-      <li><span class="mv-name">8084 ＲＹＯＤＥＮ</span>
+      <li><span class="mv-name">7236 ティラド</span>
         <span class="mv-rank">
-        12位 → <b>17位</b>（−5）
-        </span></li>
-      
-      <li><span class="mv-name">7272 ヤマハ発動機</span>
-        <span class="mv-rank">
-        13位 → <b>18位</b>（−5）
-        </span></li>
-      
-      <li><span class="mv-name">3034 クオールホールディングス</span>
-        <span class="mv-rank">
-        17位 → <b>22位</b>（−5）
+        23位 → <b>30位</b>（−7）
         </span></li>
       
       <li><span class="mv-name">4674 クレスコ</span>
@@ -1744,13 +1732,13 @@
       
       <li><span class="mv-name">7979 松風</span>
         <span class="mv-rank">
-        7位 → <b>11位</b>
+        7位 → <b>12位</b>
         
         </span></li>
       
       <li><span class="mv-name">4208 ＵＢＥ</span>
         <span class="mv-rank">
-        8位 → <b>12位</b>
+        8位 → <b>15位</b>
         
         </span></li>
       
@@ -1762,7 +1750,7 @@
       
       <li><span class="mv-name">4956 コニシ</span>
         <span class="mv-rank">
-        10位 → <b>14位</b>
+        10位 → <b>16位</b>
         
         </span></li>
       
@@ -1801,11 +1789,11 @@
       
       <li><span class="n">4</span>
         <div class="grow"><b>建設業</b><small>飛島ホールディングス・東鉄工業・高松コンストラクショングループ</small></div>
-        <div class="num"><span>31<small>点</small></span><small>252日高値 1社</small></div></li>
+        <div class="num"><span>32<small>点</small></span><small>252日高値 1社</small></div></li>
       
       <li><span class="n">5</span>
-        <div class="grow"><b>医薬品</b><small>キッセイ薬品工業・シンバイオ製薬・クリングルファーマ</small></div>
-        <div class="num"><span>29<small>点</small></span><small>252日高値 1社</small></div></li>
+        <div class="grow"><b>水産・農林業</b><small>ホクト・ニッスイ・Ｕｍｉｏｓ</small></div>
+        <div class="num"><span>30<small>点</small></span><small>252日高値 0社</small></div></li>
       
     </ol>
   </section>
@@ -1822,15 +1810,15 @@
       
       <li><span class="n">2</span>
         <div class="grow"><b>医薬・ヘルスケア</b><small>大塚ホールディングス・武田薬品工業・エーザイ</small></div>
-        <div class="num"><span>40<small>点</small></span><small>252日高値 0社</small></div></li>
+        <div class="num"><span>41<small>点</small></span><small>252日高値 0社</small></div></li>
       
       <li><span class="n">3</span>
-        <div class="grow"><b>ロボット・FA</b><small>椿本チエイン・キーエンス・ファナック</small></div>
-        <div class="num"><span>26<small>点</small></span><small>252日高値 0社</small></div></li>
-      
-      <li><span class="n">4</span>
         <div class="grow"><b>AI・データセンター</b><small>野村総合研究所・日本電気・富士通</small></div>
         <div class="num"><span>26<small>点</small></span><small>252日高値 1社</small></div></li>
+      
+      <li><span class="n">4</span>
+        <div class="grow"><b>ロボット・FA</b><small>椿本チエイン・キーエンス・ファナック</small></div>
+        <div class="num"><span>26<small>点</small></span><small>252日高値 0社</small></div></li>
       
       <li><span class="n">5</span>
         <div class="grow"><b>電力・インフラ</b><small>東京瓦斯・大林組・清水建設</small></div>
@@ -2098,8 +2086,8 @@
         <dt>RSI / MACD</dt><dd>買われすぎ（RSI70〜80超）や勢いの変化を見る指標です。</dd>
       </dl>
     </details>
-    <p class="hint">スキャン対象：3702銘柄のうち、株価100円以上・売買代金1億円以上・出来高など除外条件を通過した1514銘柄。
-      上位候補104銘柄の業績・配当を確認しています。</p>
+    <p class="hint">スキャン対象：3702銘柄のうち、株価100円以上・売買代金1億円以上・出来高など除外条件を通過した1515銘柄。
+      上位候補103銘柄の業績・配当を確認しています。</p>
   </section>
 
   <footer class="foot">
@@ -2125,7 +2113,7 @@ function toggleTV(b){
   if(window.TradingView){make();}else{var s=document.createElement('script');s.src='https://s3.tradingview.com/tv.js';s.onload=make;document.head.appendChild(s);}
 }
 
-(function(){var gen=new Date('2026-12-10T19:26+09:00');
+(function(){var gen=new Date('2026-12-11T06:47+09:00');
   if(!isNaN(gen)&&Date.now()-gen.getTime()>84*3600*1000){document.getElementById('staleBanner').hidden=false;}})();
 </script>
 <script>window.HOLDINGS_CFG = {"endpoint": "https://script.google.com/macros/s/AKfycbzjG548aNKEbuxKhw784JmIlhL8q8KwvxMiKgoQVo5fRyRrPVaS7HRSD8xXPv1Ll0PXfQ/exec", "namesUrl": "names.json", "statusUrl": "holdings_status.enc.json"};</script>
