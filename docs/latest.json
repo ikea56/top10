@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:48+09:00",
+ "generated_at": "2026-12-18T10:30+09:00",
  "data_date": "2026-12-17",
  "demo": false,
  "stance": {
@@ -11,7 +11,7 @@
    "rank": 1,
    "code": "7970",
    "name": "信越ポリマー",
-   "main": 77.1,
+   "main": 77.0,
    "pb_total": 66.2,
    "td_score": 8,
    "penalty": 0,
@@ -122,13 +122,13 @@
     "kind": "same",
     "prev": 1,
     "delta": 0,
-    "main_delta": 0.5999999999999943
+    "main_delta": 0.5
    },
    "main_base": 74.6,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 4.9,
+    "score": 4.7,
     "items": [
      {
       "label": "S&P500",
@@ -140,7 +140,7 @@
       "label": "WTI原油",
       "mark": "✅",
       "state": "good",
-      "text": "WTI原油上昇（+2.9%）"
+      "text": "WTI原油上昇（+2.7%）"
      }
     ],
     "verdict": "good",
@@ -149,13 +149,13 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 2.5
+   "lead_pts": 2.3
   },
   {
    "rank": 2,
    "code": "4220",
    "name": "リケンテクノス",
-   "main": 75.8,
+   "main": 75.7,
    "pb_total": 67.2,
    "td_score": 6,
    "penalty": 0,
@@ -262,13 +262,13 @@
     "kind": "up",
     "prev": 4,
     "delta": 2,
-    "main_delta": 2.299999999999997
+    "main_delta": 2.200000000000003
    },
    "main_base": 73.4,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 4.9,
+    "score": 4.7,
     "items": [
      {
       "label": "S&P500",
@@ -280,7 +280,7 @@
       "label": "WTI原油",
       "mark": "✅",
       "state": "good",
-      "text": "WTI原油上昇（+2.9%）"
+      "text": "WTI原油上昇（+2.7%）"
      }
     ],
     "verdict": "good",
@@ -289,7 +289,7 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 2.5
+   "lead_pts": 2.3
   },
   {
    "rank": 3,
@@ -412,7 +412,7 @@
    "rank": 4,
    "code": "6351",
    "name": "鶴見製作所",
-   "main": 73.7,
+   "main": 73.6,
    "pb_total": 66.5,
    "td_score": 6,
    "penalty": 0,
@@ -519,13 +519,13 @@
     "kind": "up",
     "prev": 7,
     "delta": 3,
-    "main_delta": 3.0
+    "main_delta": 2.8999999999999915
    },
    "main_base": 72.4,
    "lead": {
     "key": "electronics",
     "group": "電機・精密・機械",
-    "score": 2.7,
+    "score": 2.5,
     "items": [
      {
       "label": "SOX指数",
@@ -543,7 +543,7 @@
       "label": "ドル円",
       "mark": "⚠",
       "state": "bad",
-      "text": "ドル円下落（-0.4%）"
+      "text": "ドル円下落（-0.5%）"
      }
     ],
     "verdict": "good",
@@ -552,13 +552,13 @@
     "available": 3,
     "total": 3
    },
-   "lead_pts": 1.3
+   "lead_pts": 1.2
   },
   {
    "rank": 5,
    "code": "4206",
    "name": "アイカ工業",
-   "main": 73.2,
+   "main": 73.1,
    "pb_total": 65.7,
    "td_score": 5,
    "penalty": 0,
@@ -668,13 +668,13 @@
     "kind": "down",
     "prev": 2,
     "delta": -3,
-    "main_delta": -0.8999999999999915
+    "main_delta": -1.0
    },
    "main_base": 70.7,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 4.9,
+    "score": 4.7,
     "items": [
      {
       "label": "S&P500",
@@ -686,7 +686,7 @@
       "label": "WTI原油",
       "mark": "✅",
       "state": "good",
-      "text": "WTI原油上昇（+2.9%）"
+      "text": "WTI原油上昇（+2.7%）"
      }
     ],
     "verdict": "good",
@@ -695,13 +695,13 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 2.5
+   "lead_pts": 2.3
   },
   {
    "rank": 6,
    "code": "5142",
    "name": "アキレス",
-   "main": 73.0,
+   "main": 72.9,
    "pb_total": 62.9,
    "td_score": 8,
    "penalty": 0,
@@ -812,13 +812,13 @@
     "kind": "down",
     "prev": 5,
     "delta": -1,
-    "main_delta": 0.20000000000000284
+    "main_delta": 0.10000000000000853
    },
    "main_base": 70.6,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 4.9,
+    "score": 4.7,
     "items": [
      {
       "label": "S&P500",
@@ -830,7 +830,7 @@
       "label": "WTI原油",
       "mark": "✅",
       "state": "good",
-      "text": "WTI原油上昇（+2.9%）"
+      "text": "WTI原油上昇（+2.7%）"
      }
     ],
     "verdict": "good",
@@ -839,149 +839,13 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 2.5
+   "lead_pts": 2.3
   },
   {
    "rank": 7,
-   "code": "6098",
-   "name": "リクルートホールディングス",
-   "main": 72.6,
-   "pb_total": 66.6,
-   "td_score": 4,
-   "penalty": 0,
-   "parts": {
-    "trend": [
-     15.0,
-     15
-    ],
-    "drawdown": [
-     15.1,
-     16
-    ],
-    "ma50": [
-     6.0,
-     8
-    ],
-    "volume": [
-     4.2,
-     5
-    ],
-    "strength": [
-     10.3,
-     12
-    ],
-    "hold": [
-     1.1,
-     6
-    ],
-    "quality": [
-     27.0,
-     28
-    ],
-    "market": [
-     -15.0,
-     10
-    ]
-   },
-   "label": "押し目良好",
-   "close": 17020.0,
-   "strengths": [
-    {
-     "label": "最高益更新（直近12か月の営業利益が過去最高）",
-     "src": "実績"
-    },
-    {
-     "label": "増配（+4%）",
-     "src": "実績"
-    },
-    {
-     "label": "4年連続増配",
-     "src": "実績"
-    },
-    {
-     "label": "自社株買い（時価総額の3.5%）（TDnet 10/14）",
-     "src": "TDnet"
-    }
-   ],
-   "status": [
-    "長期上昇トレンド（50日線＞200日線）",
-    "高値から-11%（52週高値比）",
-    "50日線付近（乖離-3.8%）",
-    "出来高縮小（直近10日が50日平均の0.78倍）",
-    "相対力が強い（直近60日でTOPIXを+4.8%上回る）",
-    "短期の下げ止まり（株価が5日線の上）"
-   ],
-   "cautions": [
-    {
-     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
-     "level": "mid"
-    }
-   ],
-   "explain": "高値から-11%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・自社株買いなど業績・株主還元も良好。長期の上昇トレンドは継続。",
-   "legacy": {
-    "rank": 8,
-    "total": 33,
-    "base": 21,
-    "events_pts": 12,
-    "expected": 34.6,
-    "win_rate": 0.5248232087721045,
-    "win_known": true,
-    "liq": 1.0,
-    "trend": [
-     0,
-     50
-    ],
-    "demand": [
-     4,
-     25
-    ],
-    "earnings": [
-     15,
-     15
-    ],
-    "market": [
-     2,
-     10
-    ]
-   },
-   "rank_change": {
-    "kind": "up",
-    "prev": 10,
-    "delta": 3,
-    "main_delta": 3.0999999999999943
-   },
-   "main_base": 70.1,
-   "lead": {
-    "key": "tech_service",
-    "group": "情報・ソフトウェア",
-    "score": 5.0,
-    "items": [
-     {
-      "label": "NASDAQ",
-      "mark": "✅",
-      "state": "good",
-      "text": "NASDAQ上昇（+4.1%）"
-     },
-     {
-      "label": "IGV（米ソフトウェア）",
-      "mark": "✅",
-      "state": "good",
-      "text": "IGV（米ソフトウェア）上昇（+3.4%）"
-     }
-    ],
-    "verdict": "good",
-    "headline": "情報・ソフトウェアに追い風",
-    "icon": "🟢",
-    "available": 2,
-    "total": 2
-   },
-   "lead_pts": 2.5
-  },
-  {
-   "rank": 8,
    "code": "4401",
    "name": "ＡＤＥＫＡ",
-   "main": 72.2,
+   "main": 72.1,
    "pb_total": 62.1,
    "td_score": 8,
    "penalty": 0,
@@ -1086,14 +950,14 @@
    "rank_change": {
     "kind": "down",
     "prev": 6,
-    "delta": -2,
-    "main_delta": 1.5
+    "delta": -1,
+    "main_delta": 1.3999999999999915
    },
    "main_base": 69.8,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 4.9,
+    "score": 4.7,
     "items": [
      {
       "label": "S&P500",
@@ -1105,7 +969,7 @@
       "label": "WTI原油",
       "mark": "✅",
       "state": "good",
-      "text": "WTI原油上昇（+2.9%）"
+      "text": "WTI原油上昇（+2.7%）"
      }
     ],
     "verdict": "good",
@@ -1114,13 +978,149 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 2.5
+   "lead_pts": 2.3
+  },
+  {
+   "rank": 8,
+   "code": "6098",
+   "name": "リクルートホールディングス",
+   "main": 72.0,
+   "pb_total": 66.6,
+   "td_score": 4,
+   "penalty": 0,
+   "parts": {
+    "trend": [
+     15.0,
+     15
+    ],
+    "drawdown": [
+     15.1,
+     16
+    ],
+    "ma50": [
+     6.0,
+     8
+    ],
+    "volume": [
+     4.2,
+     5
+    ],
+    "strength": [
+     10.3,
+     12
+    ],
+    "hold": [
+     1.1,
+     6
+    ],
+    "quality": [
+     27.0,
+     28
+    ],
+    "market": [
+     -15.0,
+     10
+    ]
+   },
+   "label": "押し目良好",
+   "close": 17020.0,
+   "strengths": [
+    {
+     "label": "最高益更新（直近12か月の営業利益が過去最高）",
+     "src": "実績"
+    },
+    {
+     "label": "増配（+4%）",
+     "src": "実績"
+    },
+    {
+     "label": "4年連続増配",
+     "src": "実績"
+    },
+    {
+     "label": "自社株買い（時価総額の3.5%）（TDnet 10/14）",
+     "src": "TDnet"
+    }
+   ],
+   "status": [
+    "長期上昇トレンド（50日線＞200日線）",
+    "高値から-11%（52週高値比）",
+    "50日線付近（乖離-3.8%）",
+    "出来高縮小（直近10日が50日平均の0.78倍）",
+    "相対力が強い（直近60日でTOPIXを+4.8%上回る）",
+    "短期の下げ止まり（株価が5日線の上）"
+   ],
+   "cautions": [
+    {
+     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
+     "level": "mid"
+    }
+   ],
+   "explain": "高値から-11%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・自社株買いなど業績・株主還元も良好。長期の上昇トレンドは継続。",
+   "legacy": {
+    "rank": 8,
+    "total": 33,
+    "base": 21,
+    "events_pts": 12,
+    "expected": 34.6,
+    "win_rate": 0.5248232087721045,
+    "win_known": true,
+    "liq": 1.0,
+    "trend": [
+     0,
+     50
+    ],
+    "demand": [
+     4,
+     25
+    ],
+    "earnings": [
+     15,
+     15
+    ],
+    "market": [
+     2,
+     10
+    ]
+   },
+   "rank_change": {
+    "kind": "up",
+    "prev": 10,
+    "delta": 2,
+    "main_delta": 2.5
+   },
+   "main_base": 70.1,
+   "lead": {
+    "key": "tech_service",
+    "group": "情報・ソフトウェア",
+    "score": 3.8,
+    "items": [
+     {
+      "label": "NASDAQ",
+      "mark": "✅",
+      "state": "good",
+      "text": "NASDAQ上昇（+4.1%）"
+     },
+     {
+      "label": "IGV（米ソフトウェア）",
+      "mark": "✅",
+      "state": "good",
+      "text": "IGV（米ソフトウェア）上昇（+1.3%）"
+     }
+    ],
+    "verdict": "good",
+    "headline": "情報・ソフトウェアに追い風",
+    "icon": "🟢",
+    "available": 2,
+    "total": 2
+   },
+   "lead_pts": 1.9
   },
   {
    "rank": 9,
    "code": "6448",
    "name": "ブラザー工業",
-   "main": 71.3,
+   "main": 71.2,
    "pb_total": 66.4,
    "td_score": 4,
    "penalty": 0,
@@ -1223,13 +1223,13 @@
     "kind": "down",
     "prev": 8,
     "delta": -1,
-    "main_delta": 0.8999999999999915
+    "main_delta": 0.7999999999999972
    },
    "main_base": 69.9,
    "lead": {
     "key": "electronics",
     "group": "電機・精密・機械",
-    "score": 2.7,
+    "score": 2.5,
     "items": [
      {
       "label": "SOX指数",
@@ -1247,7 +1247,7 @@
       "label": "ドル円",
       "mark": "⚠",
       "state": "bad",
-      "text": "ドル円下落（-0.4%）"
+      "text": "ドル円下落（-0.5%）"
      }
     ],
     "verdict": "good",
@@ -1256,13 +1256,13 @@
     "available": 3,
     "total": 3
    },
-   "lead_pts": 1.3
+   "lead_pts": 1.2
   },
   {
    "rank": 10,
    "code": "6952",
    "name": "カシオ計算機",
-   "main": 70.2,
+   "main": 70.1,
    "pb_total": 66.5,
    "td_score": 2,
    "penalty": 0,
@@ -1375,7 +1375,7 @@
    "lead": {
     "key": "electronics",
     "group": "電機・精密・機械",
-    "score": 2.7,
+    "score": 2.5,
     "items": [
      {
       "label": "SOX指数",
@@ -1393,7 +1393,7 @@
       "label": "ドル円",
       "mark": "⚠",
       "state": "bad",
-      "text": "ドル円下落（-0.4%）"
+      "text": "ドル円下落（-0.5%）"
      }
     ],
     "verdict": "good",
@@ -1402,7 +1402,7 @@
     "available": 3,
     "total": 3
    },
-   "lead_pts": 1.3
+   "lead_pts": 1.2
   }
  ]
 }
