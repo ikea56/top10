@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:51+09:00",
+ "generated_at": "2026-12-23T11:17+09:00",
  "data_date": "2026-12-22",
  "demo": false,
  "stance": {
@@ -129,7 +129,7 @@
    "rank": 2,
    "code": "4220",
    "name": "リケンテクノス",
-   "main": 71.0,
+   "main": 70.9,
    "pb_total": 63.9,
    "td_score": 6,
    "penalty": 0,
@@ -236,13 +236,13 @@
     "kind": "up",
     "prev": 4,
     "delta": 2,
-    "main_delta": 0.09999999999999432
+    "main_delta": 0.0
    },
    "main_base": 70.1,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 1.8,
+    "score": 1.6,
     "items": [
      {
       "label": "S&P500",
@@ -254,7 +254,7 @@
       "label": "WTI原油",
       "mark": "✅",
       "state": "good",
-      "text": "WTI原油上昇（+3.1%）"
+      "text": "WTI原油上昇（+2.7%）"
      }
     ],
     "verdict": "good",
@@ -263,13 +263,13 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 0.9
+   "lead_pts": 0.8
   },
   {
    "rank": 3,
    "code": "7366",
    "name": "ＬＩＴＡＬＩＣＯ",
-   "main": 70.0,
+   "main": 70.6,
    "pb_total": 63.5,
    "td_score": 8,
    "penalty": 0,
@@ -377,13 +377,13 @@
     "kind": "down",
     "prev": 2,
     "delta": -1,
-    "main_delta": -1.9000000000000057
+    "main_delta": -1.3000000000000114
    },
    "main_base": 71.2,
    "lead": {
     "key": "tech_service",
     "group": "情報・ソフトウェア",
-    "score": -2.4,
+    "score": -1.2,
     "items": [
      {
       "label": "NASDAQ",
@@ -393,24 +393,24 @@
      },
      {
       "label": "IGV（米ソフトウェア）",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "IGV（米ソフトウェア）下落（-1.1%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "IGV（米ソフトウェア）横ばい（+0.2%）"
      }
     ],
-    "verdict": "bad",
-    "headline": "情報・ソフトウェアに逆風",
-    "icon": "🔴",
+    "verdict": "flat",
+    "headline": "情報・ソフトウェアへの影響は小さめ",
+    "icon": "🟡",
     "available": 2,
     "total": 2
    },
-   "lead_pts": -1.2
+   "lead_pts": -0.6
   },
   {
    "rank": 4,
    "code": "4956",
    "name": "コニシ",
-   "main": 69.3,
+   "main": 69.2,
    "pb_total": 60.7,
    "td_score": 8,
    "penalty": 0,
@@ -510,13 +510,13 @@
     "kind": "up",
     "prev": 7,
     "delta": 3,
-    "main_delta": 0.29999999999999716
+    "main_delta": 0.20000000000000284
    },
    "main_base": 68.4,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 1.8,
+    "score": 1.6,
     "items": [
      {
       "label": "S&P500",
@@ -528,7 +528,7 @@
       "label": "WTI原油",
       "mark": "✅",
       "state": "good",
-      "text": "WTI原油上昇（+3.1%）"
+      "text": "WTI原油上昇（+2.7%）"
      }
     ],
     "verdict": "good",
@@ -537,13 +537,13 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 0.9
+   "lead_pts": 0.8
   },
   {
    "rank": 5,
    "code": "4432",
    "name": "ウイングアーク１ｓｔ",
-   "main": 66.8,
+   "main": 67.4,
    "pb_total": 67.6,
    "td_score": 0,
    "penalty": 0,
@@ -651,13 +651,13 @@
     "kind": "up",
     "prev": 6,
     "delta": 1,
-    "main_delta": -2.6000000000000085
+    "main_delta": -2.0
    },
    "main_base": 68.0,
    "lead": {
     "key": "tech_service",
     "group": "情報・ソフトウェア",
-    "score": -2.4,
+    "score": -1.2,
     "items": [
      {
       "label": "NASDAQ",
@@ -667,154 +667,24 @@
      },
      {
       "label": "IGV（米ソフトウェア）",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "IGV（米ソフトウェア）下落（-1.1%）"
-     }
-    ],
-    "verdict": "bad",
-    "headline": "情報・ソフトウェアに逆風",
-    "icon": "🔴",
-    "available": 2,
-    "total": 2
-   },
-   "lead_pts": -1.2
-  },
-  {
-   "rank": 6,
-   "code": "4502",
-   "name": "武田薬品工業",
-   "main": 66.8,
-   "pb_total": 66.3,
-   "td_score": 0,
-   "penalty": 0,
-   "parts": {
-    "trend": [
-     15.0,
-     15
-    ],
-    "drawdown": [
-     13.2,
-     16
-    ],
-    "ma50": [
-     6.6,
-     8
-    ],
-    "volume": [
-     2.4,
-     5
-    ],
-    "strength": [
-     12.0,
-     12
-    ],
-    "hold": [
-     4.1,
-     6
-    ],
-    "quality": [
-     27.0,
-     28
-    ],
-    "market": [
-     -14.0,
-     10
-    ]
-   },
-   "label": "押し目候補",
-   "close": 6993.0,
-   "strengths": [
-    {
-     "label": "最高益更新（直近12か月の営業利益が過去最高）",
-     "src": "実績"
-    },
-    {
-     "label": "増配（+2%）",
-     "src": "実績"
-    },
-    {
-     "label": "3年連続増配",
-     "src": "実績"
-    },
-    {
-     "label": "自社株買いを実施（時価総額の0.5%）",
-     "src": "実績"
-    }
-   ],
-   "status": [
-    "長期上昇トレンド（50日線＞200日線）",
-    "高値から-6%（52週高値比）",
-    "50日線付近（乖離+3.1%）",
-    "相対力が強い（直近60日でTOPIXを+25.7%上回る）",
-    "短期の下げ止まり（株価が5日線の上）",
-    "地合いも良好（TOPIX中立・日経平均は50日線の上）"
-   ],
-   "cautions": [
-    {
-     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
-     "level": "mid"
-    }
-   ],
-   "explain": "高値から-6%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配など業績・株主還元も良好。日経平均は50日線の上。長期の上昇トレンドは継続。",
-   "legacy": {
-    "rank": 3,
-    "total": 39,
-    "base": 27,
-    "events_pts": 12,
-    "expected": 41.0,
-    "win_rate": 0.5250729060698542,
-    "win_known": true,
-    "liq": 1.0,
-    "trend": [
-     4,
-     50
-    ],
-    "demand": [
-     4,
-     25
-    ],
-    "earnings": [
-     15,
-     15
-    ],
-    "market": [
-     4,
-     10
-    ]
-   },
-   "rank_change": {
-    "kind": "new",
-    "prev": 11,
-    "delta": null,
-    "main_delta": 1.5999999999999943
-   },
-   "main_base": 66.3,
-   "lead": {
-    "key": "pharma",
-    "group": "医薬品",
-    "score": 0.9,
-    "items": [
-     {
-      "label": "XLV（米ヘルスケア）",
       "mark": "➖",
       "state": "flat",
-      "text": "XLV（米ヘルスケア）横ばい（+0.3%）"
+      "text": "IGV（米ソフトウェア）横ばい（+0.2%）"
      }
     ],
     "verdict": "flat",
-    "headline": "医薬品への影響は小さめ",
+    "headline": "情報・ソフトウェアへの影響は小さめ",
     "icon": "🟡",
-    "available": 1,
-    "total": 1
+    "available": 2,
+    "total": 2
    },
-   "lead_pts": 0.5
+   "lead_pts": -0.6
   },
   {
-   "rank": 7,
+   "rank": 6,
    "code": "6952",
    "name": "カシオ計算機",
-   "main": 66.7,
+   "main": 66.6,
    "pb_total": 65.6,
    "td_score": 2,
    "penalty": 0,
@@ -921,14 +791,14 @@
    "rank_change": {
     "kind": "down",
     "prev": 5,
-    "delta": -2,
-    "main_delta": -3.200000000000003
+    "delta": -1,
+    "main_delta": -3.3000000000000114
    },
    "main_base": 67.9,
    "lead": {
     "key": "electronics",
     "group": "電機・精密・機械",
-    "score": -2.5,
+    "score": -2.6,
     "items": [
      {
       "label": "SOX指数",
@@ -955,7 +825,137 @@
     "available": 3,
     "total": 3
    },
-   "lead_pts": -1.2
+   "lead_pts": -1.3
+  },
+  {
+   "rank": 7,
+   "code": "4502",
+   "name": "武田薬品工業",
+   "main": 66.3,
+   "pb_total": 66.3,
+   "td_score": 0,
+   "penalty": 0,
+   "parts": {
+    "trend": [
+     15.0,
+     15
+    ],
+    "drawdown": [
+     13.2,
+     16
+    ],
+    "ma50": [
+     6.6,
+     8
+    ],
+    "volume": [
+     2.4,
+     5
+    ],
+    "strength": [
+     12.0,
+     12
+    ],
+    "hold": [
+     4.1,
+     6
+    ],
+    "quality": [
+     27.0,
+     28
+    ],
+    "market": [
+     -14.0,
+     10
+    ]
+   },
+   "label": "押し目候補",
+   "close": 6993.0,
+   "strengths": [
+    {
+     "label": "最高益更新（直近12か月の営業利益が過去最高）",
+     "src": "実績"
+    },
+    {
+     "label": "増配（+2%）",
+     "src": "実績"
+    },
+    {
+     "label": "3年連続増配",
+     "src": "実績"
+    },
+    {
+     "label": "自社株買いを実施（時価総額の0.5%）",
+     "src": "実績"
+    }
+   ],
+   "status": [
+    "長期上昇トレンド（50日線＞200日線）",
+    "高値から-6%（52週高値比）",
+    "50日線付近（乖離+3.1%）",
+    "相対力が強い（直近60日でTOPIXを+25.7%上回る）",
+    "短期の下げ止まり（株価が5日線の上）",
+    "地合いも良好（TOPIX中立・日経平均は50日線の上）"
+   ],
+   "cautions": [
+    {
+     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
+     "level": "mid"
+    }
+   ],
+   "explain": "高値から-6%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配など業績・株主還元も良好。日経平均は50日線の上。長期の上昇トレンドは継続。",
+   "legacy": {
+    "rank": 3,
+    "total": 39,
+    "base": 27,
+    "events_pts": 12,
+    "expected": 41.0,
+    "win_rate": 0.5250729060698542,
+    "win_known": true,
+    "liq": 1.0,
+    "trend": [
+     4,
+     50
+    ],
+    "demand": [
+     4,
+     25
+    ],
+    "earnings": [
+     15,
+     15
+    ],
+    "market": [
+     4,
+     10
+    ]
+   },
+   "rank_change": {
+    "kind": "new",
+    "prev": 11,
+    "delta": null,
+    "main_delta": 1.0999999999999943
+   },
+   "main_base": 66.3,
+   "lead": {
+    "key": "pharma",
+    "group": "医薬品",
+    "score": 0.0,
+    "items": [
+     {
+      "label": "XLV（米ヘルスケア）",
+      "mark": "➖",
+      "state": "flat",
+      "text": "XLV（米ヘルスケア）横ばい（+0.0%）"
+     }
+    ],
+    "verdict": "flat",
+    "headline": "医薬品への影響は小さめ",
+    "icon": "🟡",
+    "available": 1,
+    "total": 1
+   },
+   "lead_pts": 0.0
   },
   {
    "rank": 8,
@@ -1072,6 +1072,143 @@
   },
   {
    "rank": 9,
+   "code": "3843",
+   "name": "フリービット",
+   "main": 65.1,
+   "pb_total": 65.7,
+   "td_score": 0,
+   "penalty": 0,
+   "parts": {
+    "trend": [
+     15.0,
+     15
+    ],
+    "drawdown": [
+     15.5,
+     16
+    ],
+    "ma50": [
+     6.4,
+     8
+    ],
+    "volume": [
+     4.5,
+     5
+    ],
+    "strength": [
+     12.0,
+     12
+    ],
+    "hold": [
+     1.4,
+     6
+    ],
+    "quality": [
+     21.9,
+     28
+    ],
+    "market": [
+     -14.0,
+     10
+    ]
+   },
+   "label": "押し目候補",
+   "close": 1864.0,
+   "strengths": [
+    {
+     "label": "上方修正（予想EPSが30日前より+6%）",
+     "src": "予想"
+    },
+    {
+     "label": "大幅増配（+51%）",
+     "src": "予想"
+    },
+    {
+     "label": "4年連続増配",
+     "src": "実績"
+    }
+   ],
+   "status": [
+    "長期上昇トレンド（50日線＞200日線）",
+    "高値から-11%（52週高値比）",
+    "50日線付近（乖離-3.4%）",
+    "出来高縮小（直近10日が50日平均の0.75倍）",
+    "相対力が強い（直近60日でTOPIXを+15.6%上回る）",
+    "短期の下げ止まり（株価が5日線の上）",
+    "地合いも良好（TOPIX中立・日経平均は50日線の上）"
+   ],
+   "cautions": [
+    {
+     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
+     "level": "mid"
+    },
+    {
+     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
+     "level": "low"
+    }
+   ],
+   "explain": "高値から-11%まで調整。50日線付近で推移。出来高は縮小。上方修正など業績・株主還元も良好。日経平均は50日線の上。長期の上昇トレンドは継続。",
+   "legacy": {
+    "rank": 9,
+    "total": 27,
+    "base": 13,
+    "events_pts": 14,
+    "expected": 19.8,
+    "win_rate": 0.5250729060698542,
+    "win_known": true,
+    "liq": 0.7,
+    "trend": [
+     0,
+     50
+    ],
+    "demand": [
+     0,
+     25
+    ],
+    "earnings": [
+     9,
+     15
+    ],
+    "market": [
+     4,
+     10
+    ]
+   },
+   "rank_change": {
+    "kind": "new",
+    "prev": null,
+    "delta": null,
+    "main_delta": null
+   },
+   "main_base": 65.7,
+   "lead": {
+    "key": "tech_service",
+    "group": "情報・ソフトウェア",
+    "score": -1.2,
+    "items": [
+     {
+      "label": "NASDAQ",
+      "mark": "⚠",
+      "state": "bad",
+      "text": "NASDAQ下落（-1.1%）"
+     },
+     {
+      "label": "IGV（米ソフトウェア）",
+      "mark": "➖",
+      "state": "flat",
+      "text": "IGV（米ソフトウェア）横ばい（+0.2%）"
+     }
+    ],
+    "verdict": "flat",
+    "headline": "情報・ソフトウェアへの影響は小さめ",
+    "icon": "🟡",
+    "available": 2,
+    "total": 2
+   },
+   "lead_pts": -0.6
+  },
+  {
+   "rank": 10,
    "code": "5195",
    "name": "バンドー化学",
    "main": 65.1,
@@ -1191,143 +1328,6 @@
    "main_base": 65.1,
    "lead": null,
    "lead_pts": 0.0
-  },
-  {
-   "rank": 10,
-   "code": "3843",
-   "name": "フリービット",
-   "main": 64.5,
-   "pb_total": 65.7,
-   "td_score": 0,
-   "penalty": 0,
-   "parts": {
-    "trend": [
-     15.0,
-     15
-    ],
-    "drawdown": [
-     15.5,
-     16
-    ],
-    "ma50": [
-     6.4,
-     8
-    ],
-    "volume": [
-     4.5,
-     5
-    ],
-    "strength": [
-     12.0,
-     12
-    ],
-    "hold": [
-     1.4,
-     6
-    ],
-    "quality": [
-     21.9,
-     28
-    ],
-    "market": [
-     -14.0,
-     10
-    ]
-   },
-   "label": "押し目候補",
-   "close": 1864.0,
-   "strengths": [
-    {
-     "label": "上方修正（予想EPSが30日前より+6%）",
-     "src": "予想"
-    },
-    {
-     "label": "大幅増配（+51%）",
-     "src": "予想"
-    },
-    {
-     "label": "4年連続増配",
-     "src": "実績"
-    }
-   ],
-   "status": [
-    "長期上昇トレンド（50日線＞200日線）",
-    "高値から-11%（52週高値比）",
-    "50日線付近（乖離-3.4%）",
-    "出来高縮小（直近10日が50日平均の0.75倍）",
-    "相対力が強い（直近60日でTOPIXを+15.6%上回る）",
-    "短期の下げ止まり（株価が5日線の上）",
-    "地合いも良好（TOPIX中立・日経平均は50日線の上）"
-   ],
-   "cautions": [
-    {
-     "label": "市場全体が下落基調（地合い減点で総合点が下がっています）",
-     "level": "mid"
-    },
-    {
-     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
-     "level": "low"
-    }
-   ],
-   "explain": "高値から-11%まで調整。50日線付近で推移。出来高は縮小。上方修正など業績・株主還元も良好。日経平均は50日線の上。長期の上昇トレンドは継続。",
-   "legacy": {
-    "rank": 9,
-    "total": 27,
-    "base": 13,
-    "events_pts": 14,
-    "expected": 19.8,
-    "win_rate": 0.5250729060698542,
-    "win_known": true,
-    "liq": 0.7,
-    "trend": [
-     0,
-     50
-    ],
-    "demand": [
-     0,
-     25
-    ],
-    "earnings": [
-     9,
-     15
-    ],
-    "market": [
-     4,
-     10
-    ]
-   },
-   "rank_change": {
-    "kind": "new",
-    "prev": null,
-    "delta": null,
-    "main_delta": null
-   },
-   "main_base": 65.7,
-   "lead": {
-    "key": "tech_service",
-    "group": "情報・ソフトウェア",
-    "score": -2.4,
-    "items": [
-     {
-      "label": "NASDAQ",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "NASDAQ下落（-1.1%）"
-     },
-     {
-      "label": "IGV（米ソフトウェア）",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "IGV（米ソフトウェア）下落（-1.1%）"
-     }
-    ],
-    "verdict": "bad",
-    "headline": "情報・ソフトウェアに逆風",
-    "icon": "🔴",
-    "available": 2,
-    "total": 2
-   },
-   "lead_pts": -1.2
   }
  ]
 }
