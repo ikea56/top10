@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:49+09:00",
+ "generated_at": "2026-12-28T11:06+09:00",
  "data_date": "2026-12-25",
  "demo": false,
  "stance": {
@@ -147,7 +147,7 @@
    "rank": 2,
    "code": "4206",
    "name": "アイカ工業",
-   "main": 69.9,
+   "main": 70.1,
    "pb_total": 64.6,
    "td_score": 5,
    "penalty": 0,
@@ -263,7 +263,7 @@
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 0.5,
+    "score": 1.0,
     "items": [
      {
       "label": "S&P500",
@@ -273,9 +273,9 @@
      },
      {
       "label": "WTI原油",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "WTI原油下落（-0.8%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "WTI原油横ばい（-0.2%）"
      }
     ],
     "verdict": "flat",
@@ -284,13 +284,13 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 0.2
+   "lead_pts": 0.5
   },
   {
    "rank": 3,
    "code": "4220",
    "name": "リケンテクノス",
-   "main": 69.5,
+   "main": 69.8,
    "pb_total": 63.1,
    "td_score": 6,
    "penalty": 0,
@@ -396,13 +396,13 @@
     "kind": "down",
     "prev": 1,
     "delta": -2,
-    "main_delta": -2.5
+    "main_delta": -2.200000000000003
    },
    "main_base": 69.3,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 0.5,
+    "score": 1.0,
     "items": [
      {
       "label": "S&P500",
@@ -412,9 +412,9 @@
      },
      {
       "label": "WTI原油",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "WTI原油下落（-0.8%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "WTI原油横ばい（-0.2%）"
      }
     ],
     "verdict": "flat",
@@ -423,7 +423,7 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 0.2
+   "lead_pts": 0.5
   },
   {
    "rank": 4,
@@ -545,7 +545,7 @@
    "rank": 5,
    "code": "4956",
    "name": "コニシ",
-   "main": 67.8,
+   "main": 68.0,
    "pb_total": 59.8,
    "td_score": 8,
    "penalty": 0,
@@ -644,13 +644,13 @@
     "kind": "same",
     "prev": 5,
     "delta": 0,
-    "main_delta": 0.3999999999999915
+    "main_delta": 0.5999999999999943
    },
    "main_base": 67.5,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": 0.5,
+    "score": 1.0,
     "items": [
      {
       "label": "S&P500",
@@ -660,9 +660,9 @@
      },
      {
       "label": "WTI原油",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "WTI原油下落（-0.8%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "WTI原油横ばい（-0.2%）"
      }
     ],
     "verdict": "flat",
@@ -671,7 +671,7 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": 0.2
+   "lead_pts": 0.5
   },
   {
    "rank": 6,
