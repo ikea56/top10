@@ -1,98 +1,98 @@
 {
- "generated_at": "2026-12-25T10:13+09:00",
- "trade_date": "2026-12-25",
- "ranking_data_date": "2026-12-24",
+ "generated_at": "2026-12-28T10:13+09:00",
+ "trade_date": "2026-12-28",
+ "ranking_data_date": "2026-12-25",
  "cutoff": "10:00",
  "status": "ok",
  "items": {
-  "4220": {
-   "code": "4220",
-   "key": "go",
-   "emoji": "🟢",
-   "label": "エントリー可",
-   "gap": 0.0,
-   "ret": -0.04,
-   "vr": 0.92,
-   "vol_label": "良好",
-   "reasons": [
-    "ギャップ+0.0%・寄付き後-0.0%で落ち着き、出来高も良好"
-   ],
-   "asof": "10:00",
-   "complete": true,
-   "price": 2440.0,
-   "open": 2441.0,
-   "rank": 1
-  },
   "4180": {
    "code": "4180",
    "key": "wait",
    "emoji": "🟡",
    "label": "様子見",
-   "gap": 1.41,
-   "ret": 0.28,
-   "vr": 0.59,
-   "vol_label": "やや少ない",
+   "gap": -0.34,
+   "ret": -0.9,
+   "vr": 0.74,
+   "vol_label": "良好",
    "reasons": [
-    "出来高が少ない（普段の0.6倍）"
+    "寄り付き後に下げている（-0.9%）。方向が定まらない"
    ],
    "asof": "10:00",
    "complete": true,
-   "price": 1439.0,
-   "open": 1435.0,
+   "price": 1435.0,
+   "open": 1448.0,
+   "rank": 1
+  },
+  "4206": {
+   "code": "4206",
+   "key": "go",
+   "emoji": "🟢",
+   "label": "エントリー可",
+   "gap": 0.13,
+   "ret": 0.2,
+   "vr": 0.78,
+   "vol_label": "良好",
+   "reasons": [
+    "ギャップ+0.1%・寄付き後+0.2%で落ち着き、出来高も良好"
+   ],
+   "asof": "10:00",
+   "complete": true,
+   "price": 3980.0,
+   "open": 3972.0,
    "rank": 2
+  },
+  "4220": {
+   "code": "4220",
+   "key": "wait",
+   "emoji": "🟡",
+   "label": "様子見",
+   "gap": -0.12,
+   "ret": -0.04,
+   "vr": 0.17,
+   "vol_label": "少ない",
+   "reasons": [
+    "出来高が少ない（普段の0.2倍）"
+   ],
+   "asof": "09:50",
+   "complete": false,
+   "price": 2424.0,
+   "open": 2425.0,
+   "rank": 3
   },
   "7867": {
    "code": "7867",
    "key": "wait",
    "emoji": "🟡",
    "label": "様子見",
-   "gap": 0.94,
-   "ret": -0.02,
-   "vr": 0.34,
-   "vol_label": "少ない",
+   "gap": 0.16,
+   "ret": -1.92,
+   "vr": 1.0,
+   "vol_label": "良好",
    "reasons": [
-    "出来高が少ない（普段の0.3倍）"
+    "寄り付き後に下げている（-1.9%）。方向が定まらない"
    ],
    "asof": "10:00",
    "complete": true,
-   "price": 5164.0,
-   "open": 5165.0,
-   "rank": 3
+   "price": 4994.0,
+   "open": 5092.0,
+   "rank": 4
   },
   "4956": {
    "code": "4956",
    "key": "wait",
    "emoji": "🟡",
    "label": "様子見",
-   "gap": 0.0,
-   "ret": 0.47,
-   "vr": 4.46,
-   "vol_label": "過熱",
-   "reasons": [
-    "出来高が多すぎる（普段の4.5倍）"
-   ],
-   "asof": "10:00",
-   "complete": true,
-   "price": 1510.0,
-   "open": 1503.0,
-   "rank": 4
-  },
-  "6952": {
-   "code": "6952",
-   "key": "wait",
-   "emoji": "🟡",
-   "label": "様子見",
-   "gap": -0.36,
-   "ret": -0.41,
-   "vr": 0.37,
+   "gap": -0.27,
+   "ret": 0.2,
+   "vr": 0.23,
    "vol_label": "少ない",
    "reasons": [
-    "出来高が少ない（普段の0.4倍）"
+    "出来高が少ない（普段の0.2倍）"
    ],
    "asof": "10:00",
    "complete": true,
-   "price": 2189.5,
-   "open": 2198.5,
+   "price": 1503.0,
+   "open": 1500.0,
    "rank": 5
   },
   "4502": {
@@ -100,35 +100,35 @@
    "key": "wait",
    "emoji": "🟡",
    "label": "様子見",
-   "gap": 0.31,
-   "ret": -0.65,
-   "vr": 0.32,
+   "gap": 0.0,
+   "ret": 0.13,
+   "vr": 0.36,
    "vol_label": "少ない",
    "reasons": [
-    "出来高が少ない（普段の0.3倍）"
+    "出来高が少ない（普段の0.4倍）"
    ],
    "asof": "10:00",
    "complete": true,
-   "price": 6994.0,
-   "open": 7040.0,
+   "price": 6971.0,
+   "open": 6962.0,
    "rank": 6
   },
   "7366": {
    "code": "7366",
-   "key": "wait",
-   "emoji": "🟡",
-   "label": "様子見",
-   "gap": 0.0,
-   "ret": 0.36,
-   "vr": 0.47,
-   "vol_label": "やや少ない",
+   "key": "go",
+   "emoji": "🟢",
+   "label": "エントリー可",
+   "gap": -0.16,
+   "ret": -0.36,
+   "vr": 0.96,
+   "vol_label": "良好",
    "reasons": [
-    "出来高が少ない（普段の0.5倍）"
+    "ギャップ-0.2%・寄付き後-0.4%で落ち着き、出来高も良好"
    ],
    "asof": "10:00",
    "complete": true,
-   "price": 1937.0,
-   "open": 1930.0,
+   "price": 1913.0,
+   "open": 1920.0,
    "rank": 7
   },
   "3843": {
@@ -137,64 +137,64 @@
    "emoji": "🟡",
    "label": "様子見",
    "gap": 0.0,
-   "ret": 0.68,
-   "vr": 0.35,
+   "ret": -0.47,
+   "vr": 0.16,
    "vol_label": "少ない",
    "reasons": [
-    "出来高が少ない（普段の0.3倍）"
+    "出来高が少ない（普段の0.2倍）"
    ],
    "asof": "10:00",
    "complete": true,
-   "price": 1933.0,
-   "open": 1920.0,
+   "price": 1906.0,
+   "open": 1915.0,
    "rank": 8
   },
-  "2492": {
-   "code": "2492",
-   "key": "go",
-   "emoji": "🟢",
-   "label": "エントリー可",
-   "gap": 0.67,
-   "ret": 1.33,
-   "vr": 2.3,
-   "vol_label": "良好",
-   "reasons": [
-    "ギャップ+0.7%・寄付き後+1.3%で落ち着き、出来高も良好"
-   ],
-   "asof": "10:00",
-   "complete": true,
-   "price": 760.0,
-   "open": 750.0,
-   "rank": 9
-  },
-  "7272": {
-   "code": "7272",
+  "7033": {
+   "code": "7033",
    "key": "wait",
    "emoji": "🟡",
    "label": "様子見",
-   "gap": 0.37,
-   "ret": -0.14,
-   "vr": 0.35,
-   "vol_label": "少ない",
+   "gap": 0.0,
+   "ret": -1.57,
+   "vr": 0.82,
+   "vol_label": "良好",
    "reasons": [
-    "出来高が少ない（普段の0.3倍）"
+    "寄り付き後に下げている（-1.6%）。方向が定まらない"
    ],
    "asof": "10:00",
    "complete": true,
-   "price": 1764.5,
-   "open": 1767.0,
+   "price": 1500.0,
+   "open": 1524.0,
+   "rank": 9
+  },
+  "4503": {
+   "code": "4503",
+   "key": "wait",
+   "emoji": "🟡",
+   "label": "様子見",
+   "gap": -0.26,
+   "ret": -0.04,
+   "vr": 0.4,
+   "vol_label": "少ない",
+   "reasons": [
+    "出来高が少ない（普段の0.4倍）"
+   ],
+   "asof": "10:00",
+   "complete": true,
+   "price": 2683.5,
+   "open": 2684.5,
    "rank": 10
   }
  },
  "market": {
   "key": "neutral",
   "label": "中立",
-  "score": -0.3333333333333333,
+  "score": 0.0,
   "items": [
    {
     "key": "topix",
     "label": "TOPIX",
-    "pct": 0.0,
+    "pct": 0.02,
     "asof": "10:00",
     "futures": false,
     "status": "neutral",
@@ -203,7 +203,7 @@
    {
     "key": "n225",
     "label": "日経平均",
-    "pct": -0.27,
+    "pct": -0.3,
     "asof": "10:00",
     "futures": false,
     "status": "neutral",
@@ -212,11 +212,11 @@
    {
     "key": "growth",
     "label": "グロース250",
-    "pct": -1.25,
+    "pct": 0.29,
     "asof": "10:00",
     "futures": false,
-    "status": "weak",
-    "status_label": "弱い"
+    "status": "neutral",
+    "status_label": "横ばい"
    },
    {
     "key": "n225f",
@@ -245,5 +245,5 @@
   "na": 0
  },
  "asof": "10:00",
- "seconds": 2.8
+ "seconds": 1.7
 }
