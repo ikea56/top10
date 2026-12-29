@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:49+09:00",
+ "generated_at": "2026-12-29T13:17+09:00",
  "data_date": "2026-12-28",
  "demo": false,
  "stance": {
@@ -271,7 +271,7 @@
    "rank": 3,
    "code": "4206",
    "name": "アイカ工業",
-   "main": 67.9,
+   "main": 68.3,
    "pb_total": 63.4,
    "td_score": 5,
    "penalty": 0,
@@ -353,10 +353,10 @@
    "explain": "高値から-9%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・上方修正など業績・株主還元も良好。長期の上昇トレンドは継続。",
    "legacy": {
     "rank": 7,
-    "total": 33,
-    "base": 17,
+    "total": 31,
+    "base": 15,
     "events_pts": 16,
-    "expected": 29.6,
+    "expected": 27.8,
     "win_rate": 0.5280504020768695,
     "win_known": true,
     "liq": 0.85,
@@ -373,7 +373,7 @@
      15
     ],
     "market": [
-     2,
+     0,
      10
     ]
    },
@@ -381,13 +381,13 @@
     "kind": "down",
     "prev": 2,
     "delta": -1,
-    "main_delta": -2.1999999999999886
+    "main_delta": -1.7999999999999972
    },
    "main_base": 68.4,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": -1.1,
+    "score": -0.3,
     "items": [
      {
       "label": "S&P500",
@@ -397,9 +397,9 @@
      },
      {
       "label": "WTI原油",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "WTI原油下落（-1.0%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "WTI原油横ばい（+0.0%）"
      }
     ],
     "verdict": "flat",
@@ -408,13 +408,13 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": -0.5
+   "lead_pts": -0.2
   },
   {
    "rank": 4,
    "code": "4220",
    "name": "リケンテクノス",
-   "main": 67.7,
+   "main": 68.1,
    "pb_total": 62.0,
    "td_score": 6,
    "penalty": 0,
@@ -492,10 +492,10 @@
    "explain": "高値から-14%まで調整。50日線付近で推移。出来高は縮小。最高益更新・上方修正・自社株買いなど業績・株主還元も良好。長期の上昇トレンドは継続。",
    "legacy": {
     "rank": 9,
-    "total": 35,
-    "base": 17,
+    "total": 33,
+    "base": 15,
     "events_pts": 18,
-    "expected": 25.9,
+    "expected": 24.4,
     "win_rate": 0.5280504020768695,
     "win_known": true,
     "liq": 0.7,
@@ -512,7 +512,7 @@
      15
     ],
     "market": [
-     2,
+     0,
      10
     ]
    },
@@ -520,13 +520,13 @@
     "kind": "down",
     "prev": 3,
     "delta": -1,
-    "main_delta": -2.0999999999999943
+    "main_delta": -1.7000000000000028
    },
    "main_base": 68.2,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": -1.1,
+    "score": -0.3,
     "items": [
      {
       "label": "S&P500",
@@ -536,9 +536,9 @@
      },
      {
       "label": "WTI原油",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "WTI原油下落（-1.0%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "WTI原油横ばい（+0.0%）"
      }
     ],
     "verdict": "flat",
@@ -547,7 +547,7 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": -0.5
+   "lead_pts": -0.2
   },
   {
    "rank": 5,
@@ -682,7 +682,7 @@
    "rank": 6,
    "code": "4956",
    "name": "コニシ",
-   "main": 64.8,
+   "main": 65.2,
    "pb_total": 57.6,
    "td_score": 8,
    "penalty": 0,
@@ -752,10 +752,10 @@
    "explain": "高値から-9%まで調整。50日線付近で推移。出来高は縮小。最高益更新・自社株買い・上方修正など業績・株主還元も良好。長期の上昇トレンドは継続。",
    "legacy": {
     "rank": 8,
-    "total": 37,
-    "base": 29,
+    "total": 35,
+    "base": 27,
     "events_pts": 8,
-    "expected": 27.4,
+    "expected": 25.9,
     "win_rate": 0.5280504020768695,
     "win_known": true,
     "liq": 0.7,
@@ -772,7 +772,7 @@
      15
     ],
     "market": [
-     2,
+     0,
      10
     ]
    },
@@ -780,13 +780,13 @@
     "kind": "down",
     "prev": 5,
     "delta": -1,
-    "main_delta": -3.200000000000003
+    "main_delta": -2.799999999999997
    },
    "main_base": 65.3,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": -1.1,
+    "score": -0.3,
     "items": [
      {
       "label": "S&P500",
@@ -796,9 +796,9 @@
      },
      {
       "label": "WTI原油",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "WTI原油下落（-1.0%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "WTI原油横ばい（+0.0%）"
      }
     ],
     "verdict": "flat",
@@ -807,7 +807,7 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": -0.5
+   "lead_pts": -0.2
   },
   {
    "rank": 7,
@@ -1205,7 +1205,7 @@
       "label": "ドル円",
       "mark": "➖",
       "state": "flat",
-      "text": "ドル円横ばい（+0.2%）"
+      "text": "ドル円横ばい（+0.1%）"
      }
     ],
     "verdict": "flat",
