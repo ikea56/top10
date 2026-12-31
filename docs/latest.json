@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:49+09:00",
+ "generated_at": "2026-12-31T11:35+09:00",
  "data_date": "2026-12-30",
  "demo": false,
  "stance": {
@@ -510,145 +510,9 @@
   },
   {
    "rank": 5,
-   "code": "7366",
-   "name": "ＬＩＴＡＬＩＣＯ",
-   "main": 85.4,
-   "pb_total": 77.8,
-   "td_score": 8,
-   "penalty": 0,
-   "parts": {
-    "trend": [
-     15.0,
-     15
-    ],
-    "drawdown": [
-     12.2,
-     16
-    ],
-    "ma50": [
-     7.2,
-     8
-    ],
-    "volume": [
-     3.1,
-     5
-    ],
-    "strength": [
-     10.9,
-     12
-    ],
-    "hold": [
-     3.8,
-     6
-    ],
-    "quality": [
-     21.6,
-     28
-    ],
-    "market": [
-     4.0,
-     10
-    ]
-   },
-   "label": "押し目良好",
-   "close": 2025.0,
-   "strengths": [
-    {
-     "label": "最高益更新（今期予想EPSが過去最高）",
-     "src": "予想"
-    },
-    {
-     "label": "増配（TDnet 11/02）",
-     "src": "TDnet"
-    },
-    {
-     "label": "3年連続増配",
-     "src": "実績"
-    },
-    {
-     "label": "上方修正（TDnet 11/02）",
-     "src": "TDnet"
-    }
-   ],
-   "status": [
-    "長期上昇トレンド（50日線＞200日線）",
-    "高値から-5%（52週高値比）",
-    "50日線付近（乖離+2.1%）",
-    "相対力が強い（直近60日でTOPIXを+7.3%上回る）",
-    "短期の下げ止まり（株価が5日線の上）",
-    "地合いも良好（TOPIX中立・日経平均は50日線の上）"
-   ],
-   "cautions": [
-    {
-     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
-     "level": "low"
-    }
-   ],
-   "explain": "高値から-5%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・上方修正など業績・株主還元も良好。日経平均は50日線の上。長期の上昇トレンドは継続。",
-   "legacy": {
-    "rank": 5,
-    "total": 69,
-    "base": 52,
-    "events_pts": 17,
-    "expected": 48.9,
-    "win_rate": 0.505807239251658,
-    "win_known": true,
-    "liq": 0.7,
-    "trend": [
-     19,
-     50
-    ],
-    "demand": [
-     15,
-     25
-    ],
-    "earnings": [
-     11,
-     15
-    ],
-    "market": [
-     7,
-     10
-    ]
-   },
-   "rank_change": {
-    "kind": "same",
-    "prev": 5,
-    "delta": 0,
-    "main_delta": -1.3999999999999915
-   },
-   "main_base": 85.5,
-   "lead": {
-    "key": "tech_service",
-    "group": "情報・ソフトウェア",
-    "score": -0.1,
-    "items": [
-     {
-      "label": "NASDAQ",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "NASDAQ下落（-0.8%）"
-     },
-     {
-      "label": "IGV（米ソフトウェア）",
-      "mark": "✅",
-      "state": "good",
-      "text": "IGV（米ソフトウェア）上昇（+0.9%）"
-     }
-    ],
-    "verdict": "flat",
-    "headline": "情報・ソフトウェアへの影響は小さめ",
-    "icon": "🟡",
-    "available": 2,
-    "total": 2
-   },
-   "lead_pts": -0.0
-  },
-  {
-   "rank": 6,
    "code": "4206",
    "name": "アイカ工業",
-   "main": 84.9,
+   "main": 85.7,
    "pb_total": 81.6,
    "td_score": 5,
    "penalty": 0,
@@ -752,16 +616,16 @@
     ]
    },
    "rank_change": {
-    "kind": "same",
+    "kind": "up",
     "prev": 6,
-    "delta": 0,
-    "main_delta": -1.5999999999999943
+    "delta": 1,
+    "main_delta": -0.7999999999999972
    },
    "main_base": 86.6,
    "lead": {
     "key": "chemical",
     "group": "化学",
-    "score": -3.4,
+    "score": -1.9,
     "items": [
      {
       "label": "S&P500",
@@ -771,9 +635,9 @@
      },
      {
       "label": "WTI原油",
-      "mark": "⚠",
-      "state": "bad",
-      "text": "WTI原油下落（-2.4%）"
+      "mark": "➖",
+      "state": "flat",
+      "text": "WTI原油横ばい（-0.6%）"
      }
     ],
     "verdict": "bad",
@@ -782,13 +646,149 @@
     "available": 2,
     "total": 2
    },
-   "lead_pts": -1.7
+   "lead_pts": -1.0
+  },
+  {
+   "rank": 6,
+   "code": "7366",
+   "name": "ＬＩＴＡＬＩＣＯ",
+   "main": 85.4,
+   "pb_total": 77.8,
+   "td_score": 8,
+   "penalty": 0,
+   "parts": {
+    "trend": [
+     15.0,
+     15
+    ],
+    "drawdown": [
+     12.2,
+     16
+    ],
+    "ma50": [
+     7.2,
+     8
+    ],
+    "volume": [
+     3.1,
+     5
+    ],
+    "strength": [
+     10.9,
+     12
+    ],
+    "hold": [
+     3.8,
+     6
+    ],
+    "quality": [
+     21.6,
+     28
+    ],
+    "market": [
+     4.0,
+     10
+    ]
+   },
+   "label": "押し目良好",
+   "close": 2025.0,
+   "strengths": [
+    {
+     "label": "最高益更新（今期予想EPSが過去最高）",
+     "src": "予想"
+    },
+    {
+     "label": "増配（TDnet 11/02）",
+     "src": "TDnet"
+    },
+    {
+     "label": "3年連続増配",
+     "src": "実績"
+    },
+    {
+     "label": "上方修正（TDnet 11/02）",
+     "src": "TDnet"
+    }
+   ],
+   "status": [
+    "長期上昇トレンド（50日線＞200日線）",
+    "高値から-5%（52週高値比）",
+    "50日線付近（乖離+2.1%）",
+    "相対力が強い（直近60日でTOPIXを+7.3%上回る）",
+    "短期の下げ止まり（株価が5日線の上）",
+    "地合いも良好（TOPIX中立・日経平均は50日線の上）"
+   ],
+   "cautions": [
+    {
+     "label": "強みの一部は会社・アナリストの予想に基づく（外れることがあります）",
+     "level": "low"
+    }
+   ],
+   "explain": "高値から-5%まで調整。50日線付近で推移。出来高は縮小。最高益更新・増配・上方修正など業績・株主還元も良好。日経平均は50日線の上。長期の上昇トレンドは継続。",
+   "legacy": {
+    "rank": 5,
+    "total": 69,
+    "base": 52,
+    "events_pts": 17,
+    "expected": 48.9,
+    "win_rate": 0.505807239251658,
+    "win_known": true,
+    "liq": 0.7,
+    "trend": [
+     19,
+     50
+    ],
+    "demand": [
+     15,
+     25
+    ],
+    "earnings": [
+     11,
+     15
+    ],
+    "market": [
+     7,
+     10
+    ]
+   },
+   "rank_change": {
+    "kind": "down",
+    "prev": 5,
+    "delta": -1,
+    "main_delta": -1.3999999999999915
+   },
+   "main_base": 85.5,
+   "lead": {
+    "key": "tech_service",
+    "group": "情報・ソフトウェア",
+    "score": -0.1,
+    "items": [
+     {
+      "label": "NASDAQ",
+      "mark": "⚠",
+      "state": "bad",
+      "text": "NASDAQ下落（-0.8%）"
+     },
+     {
+      "label": "IGV（米ソフトウェア）",
+      "mark": "✅",
+      "state": "good",
+      "text": "IGV（米ソフトウェア）上昇（+0.9%）"
+     }
+    ],
+    "verdict": "flat",
+    "headline": "情報・ソフトウェアへの影響は小さめ",
+    "icon": "🟡",
+    "available": 2,
+    "total": 2
+   },
+   "lead_pts": -0.0
   },
   {
    "rank": 7,
    "code": "7272",
    "name": "ヤマハ発動機",
-   "main": 84.3,
+   "main": 84.2,
    "pb_total": 78.4,
    "td_score": 6,
    "penalty": 0,
@@ -887,13 +887,13 @@
     "kind": "new",
     "prev": 12,
     "delta": null,
-    "main_delta": 2.0999999999999943
+    "main_delta": 2.0
    },
    "main_base": 84.3,
    "lead": {
     "key": "auto",
     "group": "自動車",
-    "score": -0.1,
+    "score": -0.2,
     "items": [
      {
       "label": "Tesla",
@@ -917,7 +917,7 @@
       "label": "ドル円",
       "mark": "➖",
       "state": "flat",
-      "text": "ドル円横ばい（-0.0%）"
+      "text": "ドル円横ばい（-0.1%）"
      }
     ],
     "verdict": "flat",
@@ -926,7 +926,7 @@
     "available": 4,
     "total": 4
    },
-   "lead_pts": -0.0
+   "lead_pts": -0.1
   },
   {
    "rank": 8,
@@ -1186,7 +1186,7 @@
       "label": "ドル円",
       "mark": "➖",
       "state": "flat",
-      "text": "ドル円横ばい（-0.0%）"
+      "text": "ドル円横ばい（-0.1%）"
      }
     ],
     "verdict": "bad",
