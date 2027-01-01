@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:05+09:00",
+ "generated_at": "2027-01-01T17:17+09:00",
  "trade_date": "2027-01-01",
  "ranking_data_date": "2026-12-30",
  "cutoff": "10:00",
@@ -205,5 +205,5 @@
   "na": 10
  },
  "asof": null,
- "seconds": 1.9
+ "seconds": 1.6
 }
