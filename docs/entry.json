@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T16:57+09:00",
- "trade_date": "2026-12-31",
+ "generated_at": "2027-01-01T10:27+09:00",
+ "trade_date": "2027-01-01",
  "ranking_data_date": "2026-12-30",
  "cutoff": "10:00",
  "status": "no_data",
@@ -33,8 +33,8 @@
    "vol_label": "不明",
    "rank": 2
   },
-  "4180": {
-   "code": "4180",
+  "2593": {
+   "code": "2593",
    "key": "na",
    "emoji": "⚪",
    "label": "判定不能",
@@ -46,20 +46,6 @@
    "vr": null,
    "vol_label": "不明",
    "rank": 3
-  },
-  "9960": {
-   "code": "9960",
-   "key": "na",
-   "emoji": "⚪",
-   "label": "判定不能",
-   "reasons": [
-    "本日の5分足がありません"
-   ],
-   "gap": null,
-   "ret": null,
-   "vr": null,
-   "vol_label": "不明",
-   "rank": 4
   },
   "4206": {
    "code": "4206",
@@ -73,10 +59,24 @@
    "ret": null,
    "vr": null,
    "vol_label": "不明",
+   "rank": 4
+  },
+  "9960": {
+   "code": "9960",
+   "key": "na",
+   "emoji": "⚪",
+   "label": "判定不能",
+   "reasons": [
+    "本日の5分足がありません"
+   ],
+   "gap": null,
+   "ret": null,
+   "vr": null,
+   "vol_label": "不明",
    "rank": 5
   },
-  "7366": {
-   "code": "7366",
+  "4180": {
+   "code": "4180",
    "key": "na",
    "emoji": "⚪",
    "label": "判定不能",
@@ -103,8 +103,8 @@
    "vol_label": "不明",
    "rank": 7
   },
-  "4502": {
-   "code": "4502",
+  "7366": {
+   "code": "7366",
    "key": "na",
    "emoji": "⚪",
    "label": "判定不能",
@@ -117,8 +117,8 @@
    "vol_label": "不明",
    "rank": 8
   },
-  "6952": {
-   "code": "6952",
+  "4956": {
+   "code": "4956",
    "key": "na",
    "emoji": "⚪",
    "label": "判定不能",
@@ -131,8 +131,8 @@
    "vol_label": "不明",
    "rank": 9
   },
-  "2579": {
-   "code": "2579",
+  "4502": {
+   "code": "4502",
    "key": "na",
    "emoji": "⚪",
    "label": "判定不能",
@@ -181,8 +181,8 @@
    {
     "key": "n225f",
     "label": "日経225先物",
-    "pct": -1.2,
-    "asof": "12/31 10:00",
+    "pct": -1.66,
+    "asof": "01/01 06:45",
     "futures": true,
     "status": "weak",
     "status_label": "弱い"
@@ -205,5 +205,5 @@
   "na": 10
  },
  "asof": null,
- "seconds": 1.6
+ "seconds": 845.1
 }
